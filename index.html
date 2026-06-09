@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>英検チャレンジ</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', sans-serif;
+    background: #f0f7f4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  #app {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
+  }
+
+  /* ヘッダー */
+  #header {
+    background: #2d6a4f;
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    gap: 8px;
+  }
+  #header .level-badge {
+    background: #52b788;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  #header .streak {
+    text-align: center;
+    flex: 1;
+  }
+  #header .streak span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd166;
+  }
+  #header .q-num {
+    font-size: 13px;
+    white-space: nowrap;
+    opacity: 0.9;
+  }
+
+  /* カード共通 */
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 12px rgba(45,106,79,0.10);
+    margin-bottom: 16px;
+  }
+
+  /* スタート画面 */
+  #screen-start { text-align: center; padding-top: 40px; }
+  #screen-start h1 {
+    font-size: 26px;
+    color: #2d6a4f;
+    margin-bottom: 8px;
+    font-weight: 800;
+  }
+  #screen-start p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .stat-box {
+    background: #f0f7f4;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+  }
+  .stat-box .stat-label { font-size: 12px; color: #888; margin-bottom: 4px; }
+  .stat-box .stat-val { font-size: 22px; font-weight: bold; color: #2d6a4f; }
+
+  /* ボタン */
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.1s;
+    line-height: 1;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary {
+    background: #2d6a4f;
+    color: #fff;
+  }
+  .btn-primary:hover { opacity: 0.92; }
+  .btn-secondary {
+    background: #e0f2e9;
+    color: #2d6a4f;
+    margin-top: 10px;
+  }
+  .btn-secondary:hover { opacity: 0.85; }
+  .btn-outline {
+    background: transparent;
+    color: #2d6a4f;
+    border: 2px solid #2d6a4f;
+    margin-top: 10px;
+  }
+
+  /* 問題エリア */
+  #question-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1b4332;
+    text-align: center;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+  }
+  #question-type-label {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 20px;
+  }
+
+  /* 4択ボタン */
+  #choices { display: flex; flex-direction: column; gap: 10px; }
+  .choice-btn {
+    padding: 15px 16px;
+    font-size: 16px;
+    font-weight: 500;
+    background: #f8fffe;
+    border: 2px solid #c8e6c9;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.15s, border-color 0.15s;
+    color: #1b4332;
+    line-height: 1.4;
+  }
+  .choice-btn:hover:not(:disabled) { background: #e0f2e9; border-color: #52b788; }
+  .choice-btn.correct { background: #b7e4c7; border-color: #52b788; color: #1b4332; }
+  .choice-btn.wrong   { background: #ffd6d6; border-color: #e63946; color: #7f0000; }
+  .choice-btn:disabled { cursor: default; }
+
+  /* 並び替えエリア */
+  #sort-area { }
+  #word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+    min-height: 48px;
+    padding: 10px;
+    background: #f0f7f4;
+    border-radius: 10px;
+    border: 2px dashed #a8dabd;
+  }
+  .word-btn {
+    padding: 10px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    background: #2d6a4f;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+    min-height: 44px;
+  }
+  .word-btn.used {
+    background: #ccc;
+    color: #888;
+    cursor: default;
+  }
+  .answer-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  #answer-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 56px;
+    padding: 10px;
+    background: #fff8e1;
+    border-radius: 10px;
+    border: 2px solid #f9c74f;
+    margin-bottom: 16px;
+    align-items: flex-start;
+  }
+  .answer-word {
+    padding: 10px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    background: #f9c74f;
+    color: #1b2b1e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    min-height: 44px;
+  }
+  #sort-check-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    background: #2d6a4f;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 4px;
+  }
+
+  /* フィードバック */
+  #feedback-area {
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 16px;
+    font-size: 15px;
+    line-height: 1.6;
+    display: none;
+  }
+  #feedback-area.correct-fb {
+    background: #b7e4c7;
+    border: 2px solid #52b788;
+    color: #1b4332;
+  }
+  #feedback-area.wrong-fb {
+    background: #ffd6d6;
+    border: 2px solid #e63946;
+    color: #7f0000;
+  }
+  #feedback-area .fb-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+  #feedback-area .fb-correct-answer {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  #feedback-area .fb-explanation {
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  #next-btn {
+    display: none;
+    width: 100%;
+    margin-top: 12px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #2d6a4f;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+
+  /* フラッシュオーバーレイ */
+  #flash-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s;
+    z-index: 100;
+  }
+  #flash-overlay.green { background: rgba(82,183,136,0.35); }
+  #flash-overlay.red   { background: rgba(230,57,70,0.25); }
+
+  /* 結果画面 */
+  #screen-result { text-align: center; }
+  #screen-result h2 {
+    font-size: 22px;
+    color: #1b4332;
+    margin-bottom: 6px;
+    font-weight: 800;
+  }
+  .result-score {
+    font-size: 52px;
+    font-weight: 900;
+    color: #2d6a4f;
+    line-height: 1;
+    margin: 10px 0 4px;
+  }
+  .result-rate {
+    font-size: 20px;
+    color: #52b788;
+    margin-bottom: 16px;
+    font-weight: bold;
+  }
+  .levelup-msg {
+    background: linear-gradient(135deg, #f9c74f, #f4a261);
+    color: #7f4f00;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+  .result-msg-normal {
+    background: #e0f2e9;
+    color: #1b4332;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+  .wrong-list { text-align: left; margin-top: 16px; }
+  .wrong-list h3 { font-size: 15px; color: #555; margin-bottom: 10px; }
+  .wrong-item {
+    border-left: 4px solid #e63946;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    background: #fff5f5;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .wrong-item .wi-q { font-weight: bold; color: #333; }
+  .wrong-item .wi-ans { color: #2d6a4f; }
+  .wrong-item .wi-exp { color: #777; font-size: 13px; }
+
+  /* スクリーン切り替え */
+  .screen { display: none; }
+  .screen.active { display: block; }
+
+  /* プログレスバー */
+  .progress-wrap {
+    background: #d8f3dc;
+    border-radius: 99px;
+    height: 6px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .progress-bar {
+    height: 100%;
+    background: #52b788;
+    border-radius: 99px;
+    transition: width 0.4s ease;
+  }
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- フラッシュオーバーレイ -->
+  <div id="flash-overlay"></div>
+
+  <!-- ヘッダー（問題中のみ表示） -->
+  <div id="header" style="display:none">
+    <div class="level-badge" id="hdr-level">英検5級</div>
+    <div class="streak">連続 <span id="hdr-streak">0</span>問正解</div>
+    <div class="q-num" id="hdr-qnum">1 / 10</div>
+  </div>
+
+  <!-- スタート画面 -->
+  <div id="screen-start" class="screen active card">
+    <h1>英検チャレンジ</h1>
+    <p>英検5級〜3級まで<br>段階的にレベルアップしよう！</p>
+    <div class="stats-grid" id="start-stats">
+      <div class="stat-box">
+        <div class="stat-label">現在レベル</div>
+        <div class="stat-val" id="stat-level">5級</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">連続正解</div>
+        <div class="stat-val" id="stat-streak">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">総正解数</div>
+        <div class="stat-val" id="stat-total">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">要復習</div>
+        <div class="stat-val" id="stat-review">0問</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" onclick="startSession()">セッション開始（10問）</button>
+    <button class="btn btn-outline" onclick="resetData()" style="margin-top:12px; font-size:13px; padding:10px;">データをリセット</button>
+  </div>
+
+  <!-- 問題画面 -->
+  <div id="screen-question" class="screen card">
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+    </div>
+    <div id="question-type-label">単語問題</div>
+    <div id="question-text">loading...</div>
+
+    <!-- 4択エリア -->
+    <div id="choices"></div>
+
+    <!-- 並び替えエリア -->
+    <div id="sort-area" style="display:none">
+      <div style="font-size:12px;color:#888;margin-bottom:8px;">単語をタップして文を作ろう</div>
+      <div id="word-bank"></div>
+      <div class="answer-label">回答欄（タップで取り消し）</div>
+      <div id="answer-box"></div>
+      <button id="sort-check-btn" onclick="checkSort()">確認する</button>
+    </div>
+
+    <!-- フィードバック -->
+    <div id="feedback-area"></div>
+    <button id="next-btn" onclick="nextQuestion()">次へ →</button>
+  </div>
+
+  <!-- 結果画面 -->
+  <div id="screen-result" class="screen card">
+    <h2>セッション完了！</h2>
+    <div class="result-score" id="res-score">0/10</div>
+    <div class="result-rate" id="res-rate">正解率 0%</div>
+    <div id="res-levelup"></div>
+    <div id="res-msg"></div>
+    <div class="wrong-list" id="res-wrong-list"></div>
+    <button class="btn btn-primary" style="margin-top:20px;" onclick="startSession()">次のセッションへ進む</button>
+    <button class="btn btn-secondary" onclick="showScreen('start')">タイトルに戻る</button>
+  </div>
+
+</div>
+
+<script>
+// ============================================================
+// 問題データ
+// ============================================================
+const QUESTIONS = {
+  5: {
+    word: [
+      { q:"apple",   a:"りんご",   opts:["りんご","みかん","バナナ","ぶどう"], exp:"appleはりんご。iPhoneの会社名にもなっている身近な単語。" },
+      { q:"cat",     a:"ねこ",     opts:["いぬ","ねこ","とり","さかな"], exp:"catはねこ。dogはいぬ。動物の基本単語。" },
+      { q:"book",    a:"本",       opts:["本","ペン","かばん","つくえ"], exp:"bookは本。「bookする」＝予約する、という意味もある。" },
+      { q:"school",  a:"学校",     opts:["学校","病院","公園","駅"], exp:"schoolは学校。go to school（学校へ行く）は頻出表現。" },
+      { q:"friend",  a:"友達",     opts:["家族","先生","友達","医者"], exp:"friendは友達。my best friend（親友）という使い方も覚えよう。" },
+      { q:"water",   a:"水",       opts:["水","ジュース","ミルク","お茶"], exp:"waterは水。「I want water.」は英検5級頻出。" },
+      { q:"happy",   a:"うれしい", opts:["かなしい","うれしい","おこった","こわい"], exp:"happyはうれしい・幸せ。I'm happy!（うれしい！）。" },
+      { q:"big",     a:"大きい",   opts:["小さい","大きい","長い","短い"], exp:"bigは大きい。反対語はsmall（小さい）。" },
+      { q:"run",     a:"走る",     opts:["走る","歩く","泳ぐ","跳ぶ"], exp:"runは走る。「run fast」（速く走る）という使い方も覚えよう。" },
+      { q:"sunny",   a:"晴れた",   opts:["雨の","晴れた","曇りの","雪の"], exp:"sunnyは晴れた。sun（太陽）から来ている形容詞。" },
+      { q:"mother",  a:"お母さん", opts:["お父さん","お母さん","お姉さん","おばあさん"], exp:"motherはお母さん。momとも言う。" },
+      { q:"red",     a:"赤",       opts:["赤","青","黄色","緑"], exp:"redは赤。blue（青）、yellow（黄）、green（緑）も一緒に覚えよう。" },
+      { q:"eat",     a:"食べる",   opts:["飲む","食べる","見る","聞く"], exp:"eatは食べる。drinkは飲む。「eat lunch」（昼食を食べる）。" },
+      { q:"dog",     a:"いぬ",     opts:["ねこ","いぬ","うさぎ","ハムスター"], exp:"dogはいぬ。catはねこ。英語では犬も猫も超基本単語。" },
+      { q:"like",    a:"好き",     opts:["嫌い","好き","欲しい","知っている"], exp:"likeは好き。「I like soccer.」（サッカーが好きだ。）。" },
+    ],
+    sort: [
+      { words:["I","am","happy"],            answer:"I am happy",            jp:"私はうれしいです。",       exp:"am はI（私）と一緒に使うbe動詞。" },
+      { words:["She","is","tall"],           answer:"She is tall",           jp:"彼女は背が高いです。",     exp:"isはshe/he/itと使うbe動詞。" },
+      { words:["I","like","cats"],           answer:"I like cats",           jp:"私はねこが好きです。",     exp:"likeは「好き」の動詞。catの複数形はcats。" },
+      { words:["This","is","a","book"],      answer:"This is a book",        jp:"これは本です。",           exp:"a bookの「a」は不定冠詞。1冊の本。" },
+      { words:["We","are","friends"],        answer:"We are friends",        jp:"私たちは友達です。",       exp:"areはwe/you/theyと使うbe動詞。" },
+      { words:["I","have","a","dog"],        answer:"I have a dog",          jp:"私はいぬを飼っています。", exp:"haveは「持っている・いる」という意味。" },
+      { words:["He","is","my","father"],     answer:"He is my father",       jp:"彼は私のお父さんです。",   exp:"myは「私の」という所有格。" },
+      { words:["I","can","swim"],            answer:"I can swim",            jp:"私は泳げます。",           exp:"canは「できる」を表す助動詞。" },
+      { words:["It","is","sunny","today"],   answer:"It is sunny today",     jp:"今日は晴れです。",         exp:"天気を言うときはItで始めるのがルール。" },
+      { words:["I","eat","lunch"],           answer:"I eat lunch",           jp:"私は昼食を食べます。",     exp:"eat lunchで「昼食を食べる」。" },
+      { words:["She","likes","music"],       answer:"She likes music",       jp:"彼女は音楽が好きです。",   exp:"三人称単数（she/he）の時はlikesとsをつける。" },
+      { words:["They","are","students"],     answer:"They are students",     jp:"彼らは学生です。",         exp:"studentsは複数形。1人ならstudent。" },
+      { words:["I","go","to","school"],      answer:"I go to school",        jp:"私は学校へ行きます。",     exp:"go to schoolは英検5級頻出表現。" },
+      { words:["He","runs","fast"],          answer:"He runs fast",          jp:"彼は速く走ります。",       exp:"三人称単数のrunはruns。fastは「速く」。" },
+      { words:["I","want","water"],          answer:"I want water",          jp:"私は水が欲しいです。",     exp:"wantは「欲しい」。I want ～.は基本表現。" },
+    ]
+  },
+  4: {
+    word: [
+      { q:"station",   a:"駅",         opts:["病院","駅","空港","図書館"], exp:"stationは駅。「train station」で電車の駅。" },
+      { q:"difficult", a:"難しい",     opts:["簡単な","難しい","面白い","退屈な"], exp:"difficultは難しい。反対はeasy（簡単）。" },
+      { q:"practice",  a:"練習する",   opts:["練習する","休む","遊ぶ","勉強する"], exp:"practiceは練習する。「practice English」で英語を練習する。" },
+      { q:"always",    a:"いつも",     opts:["いつも","時々","決して～しない","もう"], exp:"alwaysはいつも。sometimes（時々）と対で覚えよう。" },
+      { q:"delicious", a:"おいしい",   opts:["まずい","かわいい","おいしい","美しい"], exp:"deliciousはおいしい。「This is delicious!」頻出。" },
+      { q:"weather",   a:"天気",       opts:["天気","季節","気温","風"], exp:"weatherは天気。「How's the weather?」（天気はどうですか？）。" },
+      { q:"remember",  a:"覚えている", opts:["忘れる","覚えている","教える","知る"], exp:"rememberは覚えている。反対はforget（忘れる）。" },
+      { q:"together",  a:"一緒に",     opts:["一人で","一緒に","後で","先に"], exp:"togetherは一緒に。「Let's go together.」頻出。" },
+      { q:"send",      a:"送る",       opts:["送る","受け取る","買う","持ってくる"], exp:"sendは送る。「send an email」でメールを送る。" },
+      { q:"season",    a:"季節",       opts:["天気","月","季節","曜日"], exp:"seasonは季節。spring/summer/fall/winterの4つ。" },
+      { q:"concert",   a:"コンサート", opts:["コンサート","映画","試合","展覧会"], exp:"concertはコンサート。音楽の生演奏会のこと。" },
+      { q:"tired",     a:"疲れた",     opts:["眠い","空腹な","疲れた","元気な"], exp:"tiredは疲れた。「I'm tired.」（疲れた。）は頻出。" },
+      { q:"popular",   a:"人気のある", opts:["有名な","人気のある","古い","新しい"], exp:"popularは人気のある。「very popular」（とても人気）。" },
+      { q:"enjoy",     a:"楽しむ",     opts:["楽しむ","嫌う","続ける","始める"], exp:"enjoyは楽しむ。「enjoy swimming」のようにenjoy+動名詞で使う。" },
+      { q:"because",   a:"なぜなら",   opts:["しかし","なぜなら","そして","もし"], exp:"becauseはなぜなら。「I like it because it's fun.」。" },
+    ],
+    sort: [
+      { words:["I","went","to","the","park"],          answer:"I went to the park",          jp:"私は公園へ行きました。",         exp:"wentはgoの過去形。過去のことを話すときに使う。" },
+      { words:["She","is","very","kind"],               answer:"She is very kind",             jp:"彼女はとても親切です。",         exp:"veryは「とても」の意味。形容詞を強調する。" },
+      { words:["I","want","to","eat","sushi"],          answer:"I want to eat sushi",          jp:"私は寿司が食べたいです。",       exp:"want to+動詞の原形で「～したい」。" },
+      { words:["Can","you","help","me"],                answer:"Can you help me",              jp:"手伝ってくれますか？",           exp:"Can you ～?は「～してくれますか？」の依頼表現。" },
+      { words:["I","have","two","sisters"],             answer:"I have two sisters",           jp:"私には姉（妹）が2人います。",   exp:"haveで家族の人数を言える。sistersは複数形。" },
+      { words:["He","plays","soccer","every","day"],    answer:"He plays soccer every day",    jp:"彼は毎日サッカーをします。",     exp:"三人称単数のplayはplays。every dayは毎日。" },
+      { words:["It","was","very","cold","yesterday"],   answer:"It was very cold yesterday",   jp:"昨日はとても寒かったです。",     exp:"wasはisの過去形。yesterdayは昨日。" },
+      { words:["I","usually","get","up","early"],       answer:"I usually get up early",       jp:"私はたいていい早起きします。",   exp:"usuallyはたいてい。get upは起きる。" },
+      { words:["What","do","you","like"],               answer:"What do you like",             jp:"あなたは何が好きですか？",       exp:"What do you ～?は好きなものを聞く基本表現。" },
+      { words:["I","am","tired","today"],               answer:"I am tired today",             jp:"私は今日疲れています。",         exp:"tiredは疲れた。I am ～.で状態を表す。" },
+      { words:["Let's","go","to","the","library"],      answer:"Let's go to the library",      jp:"図書館へ行きましょう。",         exp:"Let's ～は「～しましょう」の提案表現。" },
+      { words:["I","study","English","at","home"],      answer:"I study English at home",      jp:"私は家で英語を勉強します。",     exp:"at homeは家で。studyは勉強する。" },
+      { words:["She","can","play","the","piano"],       answer:"She can play the piano",       jp:"彼女はピアノが弾けます。",       exp:"楽器にはtheをつける。play the pianoが正しい。" },
+      { words:["How","old","are","you"],                answer:"How old are you",              jp:"あなたは何歳ですか？",           exp:"How old ～?で年齢を聞く。頻出表現。" },
+      { words:["I","like","spring","the","best"],       answer:"I like spring the best",       jp:"私は春が一番好きです。",         exp:"like ～ the bestで「～が一番好き」を表す。" },
+    ]
+  },
+  3: {
+    word: [
+      { q:"environment", a:"環境",       opts:["環境","経済","政府","社会"], exp:"environmentは環境。environmental problemで環境問題。" },
+      { q:"experience",  a:"経験",       opts:["経験","実験","試験","観察"], exp:"experienceは経験。「I have experience in ～.」頻出。" },
+      { q:"improve",     a:"向上させる", opts:["向上させる","維持する","悪化させる","変える"], exp:"improveは向上させる。「improve your English」。" },
+      { q:"technology",  a:"技術",       opts:["技術","科学","数学","芸術"], exp:"technologyは技術・テクノロジー。high technologyで最先端技術。" },
+      { q:"opinion",     a:"意見",       opts:["意見","情報","知識","問題"], exp:"opinionは意見。「In my opinion,...」は作文頻出表現。" },
+      { q:"communicate", a:"伝える",     opts:["伝える","移動する","解決する","集める"], exp:"communicateは伝える・通じ合う。communicationは名詞。" },
+      { q:"reduce",      a:"減らす",     opts:["増やす","減らす","保つ","変える"], exp:"reduceは減らす。「reduce waste」でごみを減らす。" },
+      { q:"necessary",   a:"必要な",     opts:["必要な","十分な","可能な","重要な"], exp:"necessaryは必要な。It is necessary to ～.が頻出構文。" },
+      { q:"achieve",     a:"達成する",   opts:["達成する","失敗する","始める","続ける"], exp:"achieveは達成する。「achieve a goal」で目標を達成する。" },
+      { q:"society",     a:"社会",       opts:["社会","文化","歴史","地域"], exp:"societyは社会。「modern society」で現代社会。" },
+      { q:"protect",     a:"守る",       opts:["守る","攻撃する","支援する","離れる"], exp:"protectは守る。「protect the environment」環境を守る。" },
+      { q:"recently",    a:"最近",       opts:["最近","以前","将来","いつも"], exp:"recentlyは最近。現在完了形と一緒によく使う。" },
+      { q:"challenge",   a:"挑戦",       opts:["挑戦","失敗","成功","問題"], exp:"challengeは挑戦。動詞としても「challenge yourself」。" },
+      { q:"consider",    a:"考慮する",   opts:["考慮する","決める","忘れる","知らせる"], exp:"considerは考慮する。「consider ～ing」で「～することを考える」。" },
+      { q:"volunteer",   a:"ボランティア", opts:["ボランティア","リーダー","スポンサー","メンバー"], exp:"volunteerはボランティア。volunteer activityで봉사활동。" },
+    ],
+    sort: [
+      { words:["I","have","been","to","Canada"],              answer:"I have been to Canada",              jp:"私はカナダへ行ったことがあります。",         exp:"have been to ～で「～へ行ったことがある」現在完了。" },
+      { words:["She","has","studied","English","for","three","years"], answer:"She has studied English for three years", jp:"彼女は3年間英語を勉強しています。", exp:"have+過去分詞+for ～で「～間ずっと」の現在完了継続。" },
+      { words:["It","is","important","to","protect","nature"],  answer:"It is important to protect nature",  jp:"自然を守ることは大切です。",               exp:"It is ～ to ...構文。toは不定詞の名詞的用法。" },
+      { words:["I","think","that","English","is","useful"],     answer:"I think that English is useful",     jp:"私は英語は役立つと思います。",             exp:"I think that ～.は意見を述べる定番表現。" },
+      { words:["He","told","me","to","study","harder"],         answer:"He told me to study harder",         jp:"彼は私にもっと勉強するように言いました。", exp:"tell+人+to ～で「人に～するよう言う」。" },
+      { words:["We","should","reduce","plastic","waste"],       answer:"We should reduce plastic waste",     jp:"私たちはプラスチックごみを減らすべきです。", exp:"should ～で「～すべき」の義務・提案。" },
+      { words:["Have","you","ever","eaten","Thai","food"],      answer:"Have you ever eaten Thai food",      jp:"タイ料理を食べたことがありますか？",         exp:"Have you ever ～?で経験を聞く現在完了疑問文。" },
+      { words:["The","movie","was","so","exciting"],            answer:"The movie was so exciting",          jp:"その映画はとてもわくわくしました。",         exp:"excitingは「わくわくさせる」。soはveryより強い強調。" },
+      { words:["I","want","to","improve","my","English"],       answer:"I want to improve my English",       jp:"私は英語を向上させたいです。",             exp:"want to ～で「～したい」。improveは向上させる。" },
+      { words:["Technology","has","changed","our","lives"],     answer:"Technology has changed our lives",   jp:"技術は私たちの生活を変えました。",         exp:"現在完了のhas changed。ourは「私たちの」。" },
+      { words:["In","my","opinion","it","is","necessary"],      answer:"In my opinion it is necessary",      jp:"私の意見では、それは必要です。",           exp:"In my opinion, ～は英検作文で最頻出の書き出し。" },
+      { words:["I","have","never","been","abroad"],             answer:"I have never been abroad",           jp:"私は一度も海外へ行ったことがありません。",   exp:"have never ～で「一度も～ない」の経験否定。" },
+      { words:["She","is","interested","in","science"],         answer:"She is interested in science",       jp:"彼女は科学に興味があります。",             exp:"be interested in ～で「～に興味がある」。" },
+      { words:["Many","people","volunteer","in","this","town"], answer:"Many people volunteer in this town", jp:"この町では多くの人がボランティアをしています。", exp:"volunteerは動詞でも使える。many peopleは多くの人。" },
+      { words:["I","will","do","my","best","to","achieve","it"],answer:"I will do my best to achieve it",   jp:"私はそれを達成するために全力を尽くします。", exp:"do my bestは全力を尽くす。to achieveは目的の不定詞。" },
+    ]
+  }
+};
+
+const LEVEL_NAMES = { 5:"英検5級", 4:"英検4級", 3:"英検3級" };
+const LEVEL_ORDER = [5, 4, 3];
+
+// ============================================================
+// LocalStorage
+// ============================================================
+const STORAGE_KEY = "english_study_v1";
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch(e) {}
+  return {
+    level: 5,
+    streak: 0,
+    totalCorrect: 0,
+    reviewList: [],          // {level, type, idx}
+    sessionHistory: []       // 過去セッションの正解率（同レベル内）
+  };
+}
+
+function saveState(st) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(st));
+}
+
+// ============================================================
+// セッション変数
+// ============================================================
+let state = loadState();
+let session = null; // 現在のセッション情報
+
+function shuffleArray(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// ============================================================
+// 画面切り替え
+// ============================================================
+function showScreen(name) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById('screen-' + name).classList.add('active');
+  const showHdr = (name === 'question');
+  document.getElementById('header').style.display = showHdr ? 'flex' : 'none';
+}
+
+// ============================================================
+// スタート画面の統計更新
+// ============================================================
+function updateStartStats() {
+  document.getElementById('stat-level').textContent = state.level + '級';
+  document.getElementById('stat-streak').textContent = state.streak;
+  document.getElementById('stat-total').textContent = state.totalCorrect;
+  document.getElementById('stat-review').textContent = state.reviewList.length + '問';
+}
+
+// ============================================================
+// セッション開始
+// ============================================================
+function startSession() {
+  updateStartStats();
+
+  const level = state.level;
+  const wqs = QUESTIONS[level].word;
+  const sqs = QUESTIONS[level].sort;
+
+  // 全問題インデックスをシャッフル
+  const wordIdxs = shuffleArray([...Array(wqs.length).keys()]);
+  const sortIdxs = shuffleArray([...Array(sqs.length).keys()]);
+
+  // 通常問題8問を生成（単語4問、並び替え4問の比率）
+  const normalQs = [];
+  const wPick = wordIdxs.slice(0, 4);
+  const sPick = sortIdxs.slice(0, 4);
+  wPick.forEach(i => normalQs.push({ level, type:'word', idx:i }));
+  sPick.forEach(i => normalQs.push({ level, type:'sort', idx:i }));
+  const shuffledNormal = shuffleArray(normalQs);
+
+  // 要復習問題（最大2問）
+  let reviewQs = [];
+  if (state.reviewList.length > 0) {
+    const picks = shuffleArray(state.reviewList.slice()).slice(0, 2);
+    reviewQs = picks.map(r => ({ ...r, isReview: true }));
+  }
+
+  // 10問セットを組む：通常8問に復習を最大2問挿入
+  let qs = shuffledNormal.slice(0, 8);
+  reviewQs.forEach((rq, i) => {
+    const insertAt = Math.min(4 * (i + 1), qs.length);
+    qs.splice(insertAt, 0, rq);
+  });
+  qs = qs.slice(0, 10);
+
+  session = {
+    questions: qs,
+    current: 0,
+    correctCount: 0,
+    wrongItems: [],    // { qData, correctAns, isReview }
+    answeredWrong: []  // 今セッションで間違えた問題の review key
+  };
+
+  updateHeader();
+  showScreen('question');
+  renderQuestion();
+}
+
+// ============================================================
+// ヘッダー更新
+// ============================================================
+function updateHeader() {
+  document.getElementById('hdr-level').textContent = LEVEL_NAMES[state.level];
+  document.getElementById('hdr-streak').textContent = state.streak;
+  const cur = session ? session.current + 1 : 1;
+  const total = session ? session.questions.length : 10;
+  document.getElementById('hdr-qnum').textContent = cur + ' / ' + total;
+  const pct = session ? (session.current / session.questions.length) * 100 : 0;
+  document.getElementById('progress-bar').style.width = pct + '%';
+}
+
+// ============================================================
+// 問題描画
+// ============================================================
+function renderQuestion() {
+  if (!session || session.current >= session.questions.length) {
+    endSession();
+    return;
+  }
+
+  const qRef = session.questions[session.current];
+  const qData = QUESTIONS[qRef.level][qRef.type][qRef.idx];
+
+  // 共通リセット
+  document.getElementById('feedback-area').style.display = 'none';
+  document.getElementById('next-btn').style.display = 'none';
+
+  updateHeader();
+
+  if (qRef.type === 'word') {
+    renderWordQuestion(qRef, qData);
+  } else {
+    renderSortQuestion(qRef, qData);
+  }
+}
+
+function renderWordQuestion(qRef, qData) {
+  document.getElementById('question-type-label').textContent = '単語問題 — 日本語の意味を選んでください';
+  document.getElementById('question-text').textContent = qData.q;
+
+  document.getElementById('choices').style.display = 'flex';
+  document.getElementById('sort-area').style.display = 'none';
+
+  const opts = shuffleArray(qData.opts.slice());
+  const choicesDiv = document.getElementById('choices');
+  choicesDiv.innerHTML = '';
+  opts.forEach(opt => {
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.textContent = opt;
+    btn.onclick = () => answerWord(btn, opt, qData);
+    choicesDiv.appendChild(btn);
+  });
+}
+
+function renderSortQuestion(qRef, qData) {
+  document.getElementById('question-type-label').textContent = '並び替え問題 — 正しい順に並べてください';
+  document.getElementById('question-text').textContent = '「' + qData.jp + '」';
+
+  document.getElementById('choices').style.display = 'none';
+  document.getElementById('sort-area').style.display = 'block';
+
+  const shuffled = shuffleArray(qData.words.slice());
+  const bank = document.getElementById('word-bank');
+  bank.innerHTML = '';
+  shuffled.forEach((w, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'word-btn';
+    btn.textContent = w;
+    btn.dataset.idx = i;
+    btn.onclick = () => pickWord(btn, w, i);
+    bank.appendChild(btn);
+  });
+
+  const ansBox = document.getElementById('answer-box');
+  ansBox.innerHTML = '';
+  document.getElementById('sort-check-btn').disabled = false;
+  document.getElementById('sort-check-btn').textContent = '確認する';
+}
+
+// ============================================================
+// 単語問題の回答
+// ============================================================
+function answerWord(btn, chosen, qData) {
+  const allBtns = document.querySelectorAll('.choice-btn');
+  allBtns.forEach(b => b.disabled = true);
+
+  const correct = (chosen === qData.a);
+  if (correct) {
+    btn.classList.add('correct');
+    showFeedback(true, qData.a, qData.exp);
+    registerCorrect();
+  } else {
+    btn.classList.add('wrong');
+    // 正解ボタンをハイライト
+    allBtns.forEach(b => { if (b.textContent === qData.a) b.classList.add('correct'); });
+    showFeedback(false, qData.a, qData.exp);
+    registerWrong(qData.a);
+  }
+}
+
+// ============================================================
+// 並び替え問題
+// ============================================================
+function pickWord(btn, word, bankIdx) {
+  if (btn.classList.contains('used')) return;
+  btn.classList.add('used');
+
+  const ansBox = document.getElementById('answer-box');
+  const awBtn = document.createElement('button');
+  awBtn.className = 'answer-word';
+  awBtn.textContent = word;
+  awBtn.dataset.bankIdx = bankIdx;
+  awBtn.onclick = () => removeWord(awBtn, bankIdx);
+  ansBox.appendChild(awBtn);
+}
+
+function removeWord(awBtn, bankIdx) {
+  // bankのボタンを復活
+  const bankBtn = document.querySelector(`#word-bank .word-btn[data-idx="${bankIdx}"]`);
+  if (bankBtn) bankBtn.classList.remove('used');
+  awBtn.remove();
+}
+
+function checkSort() {
+  const qRef = session.questions[session.current];
+  const qData = QUESTIONS[qRef.level][qRef.type][qRef.idx];
+
+  const ansWords = Array.from(document.querySelectorAll('#answer-box .answer-word')).map(b => b.textContent);
+  const userAns = ansWords.join(' ');
+  const correct = (userAns === qData.answer);
+
+  document.getElementById('sort-check-btn').disabled = true;
+  // 単語バンクのボタンを無効化
+  document.querySelectorAll('#word-bank .word-btn').forEach(b => b.onclick = null);
+  document.querySelectorAll('#answer-box .answer-word').forEach(b => b.onclick = null);
+
+  if (correct) {
+    showFeedback(true, qData.answer, qData.exp);
+    registerCorrect();
+  } else {
+    showFeedback(false, qData.answer, qData.exp);
+    registerWrong(qData.answer);
+  }
+}
+
+// ============================================================
+// 正解・不正解共通処理
+// ============================================================
+function registerCorrect() {
+  session.correctCount++;
+  state.streak++;
+
+  // 要復習リストから除去（今問が復習問題だった場合）
+  const qRef = session.questions[session.current];
+  if (qRef.isReview) {
+    state.reviewList = state.reviewList.filter(
+      r => !(r.level === qRef.level && r.type === qRef.type && r.idx === qRef.idx)
+    );
+  }
+
+  saveState(state);
+  flash('green');
+}
+
+function registerWrong(correctAnswer) {
+  state.streak = 0;
+  const qRef = session.questions[session.current];
+  const qData = QUESTIONS[qRef.level][qRef.type][qRef.idx];
+
+  // 要復習リストへ登録（重複チェック）
+  const already = state.reviewList.some(
+    r => r.level === qRef.level && r.type === qRef.type && r.idx === qRef.idx
+  );
+  if (!already) {
+    state.reviewList.push({ level: qRef.level, type: qRef.type, idx: qRef.idx });
+  }
+
+  session.wrongItems.push({ qData, correctAns: correctAnswer, type: qRef.type, isReview: !!qRef.isReview });
+
+  saveState(state);
+  flash('red');
+}
+
+// ============================================================
+// フィードバック表示
+// ============================================================
+function showFeedback(isCorrect, correctAns, exp) {
+  const fa = document.getElementById('feedback-area');
+  fa.className = 'feedback-area ' + (isCorrect ? 'correct-fb' : 'wrong-fb');
+  if (isCorrect) {
+    fa.innerHTML = `<div class="fb-title">正解！</div><div class="fb-explanation">${exp}</div>`;
+    fa.style.display = 'block';
+    setTimeout(() => nextQuestion(), 1500);
+  } else {
+    fa.innerHTML = `<div class="fb-title">不正解</div><div class="fb-correct-answer">正解：${correctAns}</div><div class="fb-explanation">${exp}</div>`;
+    fa.style.display = 'block';
+    document.getElementById('next-btn').style.display = 'block';
+  }
+}
+
+function flash(color) {
+  const ov = document.getElementById('flash-overlay');
+  ov.className = color;
+  ov.style.opacity = '1';
+  setTimeout(() => { ov.style.opacity = '0'; }, 300);
+}
+
+// ============================================================
+// 次の問題
+// ============================================================
+function nextQuestion() {
+  session.current++;
+  if (session.current >= session.questions.length) {
+    endSession();
+  } else {
+    renderQuestion();
+  }
+}
+
+// ============================================================
+// セッション終了
+// ============================================================
+function endSession() {
+  const total = session.questions.length;
+  const correct = session.correctCount;
+  const rate = Math.round((correct / total) * 100);
+
+  state.totalCorrect += correct;
+
+  // レベルアップ判定
+  let leveledUp = false;
+  let newLevel = state.level;
+  if (rate >= 80) {
+    const curIdx = LEVEL_ORDER.indexOf(state.level);
+    if (curIdx < LEVEL_ORDER.length - 1) {
+      newLevel = LEVEL_ORDER[curIdx + 1];
+      leveledUp = true;
+      state.level = newLevel;
+    }
+  }
+
+  saveState(state);
+  showResultScreen(correct, total, rate, leveledUp, newLevel);
+  showScreen('result');
+}
+
+// ============================================================
+// 結果画面
+// ============================================================
+function showResultScreen(correct, total, rate, leveledUp, newLevel) {
+  document.getElementById('res-score').textContent = correct + ' / ' + total;
+  document.getElementById('res-rate').textContent = '正解率 ' + rate + '%';
+
+  const luDiv = document.getElementById('res-levelup');
+  const msgDiv = document.getElementById('res-msg');
+
+  if (leveledUp) {
+    luDiv.innerHTML = `<div class="levelup-msg">レベルアップ！<br>${LEVEL_NAMES[newLevel]}に昇格しました！<br>すごい！この調子で頑張ろう！</div>`;
+    msgDiv.innerHTML = '';
+  } else {
+    luDiv.innerHTML = '';
+    if (rate >= 80) {
+      msgDiv.innerHTML = `<div class="result-msg-normal">素晴らしい！正解率${rate}%です。<br>最高レベルに到達済みです。引き続き維持しましょう！</div>`;
+    } else if (rate >= 60) {
+      msgDiv.innerHTML = `<div class="result-msg-normal">もう少し！正解率${rate}%。<br>80%を目指してあと一息！</div>`;
+    } else {
+      msgDiv.innerHTML = `<div class="result-msg-normal">正解率${rate}%。復習問題を繰り返して頑張ろう！</div>`;
+    }
+  }
+
+  // 間違いリスト
+  const wl = document.getElementById('res-wrong-list');
+  if (session.wrongItems.length === 0) {
+    wl.innerHTML = '<div style="text-align:center;color:#52b788;font-weight:bold;padding:10px;">全問正解！完璧です！</div>';
+  } else {
+    let html = `<h3>間違えた問題（${session.wrongItems.length}問）</h3>`;
+    session.wrongItems.forEach(wi => {
+      if (wi.type === 'word') {
+        html += `<div class="wrong-item">
+          <div class="wi-q">Q: ${wi.qData.q}</div>
+          <div class="wi-ans">正解: ${wi.correctAns}</div>
+          <div class="wi-exp">${wi.qData.exp}</div>
+        </div>`;
+      } else {
+        html += `<div class="wrong-item">
+          <div class="wi-q">Q: 「${wi.qData.jp}」</div>
+          <div class="wi-ans">正解: ${wi.correctAns}</div>
+          <div class="wi-exp">${wi.qData.exp}</div>
+        </div>`;
+      }
+    });
+    wl.innerHTML = html;
+  }
+}
+
+// ============================================================
+// データリセット
+// ============================================================
+function resetData() {
+  if (!confirm('学習データをすべてリセットします。よろしいですか？')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  state = loadState();
+  updateStartStats();
+  alert('リセットしました。英検5級からスタートします。');
+}
+
+// ============================================================
+// 初期化
+// ============================================================
+updateStartStats();
+showScreen('start');
+</script>
+</body>
+</html>
