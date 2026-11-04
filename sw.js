@@ -1,7 +1,7 @@
 // 英検チャレンジ Service Worker
 // オフラインでも起動・プレイできるように、アプリ本体とアイコンをキャッシュする
 
-const CACHE_VERSION = 'eiken-challenge-v1';
+const CACHE_VERSION = 'eiken-challenge-v2';
 const CACHE_FILES = [
   './',
   './index.html',
@@ -45,6 +45,8 @@ self.addEventListener('activate', (event) => {
 // フェッチ時：キャッシュ優先、キャッシュになければネットワーク取得し、成功したらキャッシュに保存
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  // 聞き流しの音声（MP3）は大きいのでキャッシュせず、ブラウザに直接読ませる
+  if (event.request.url.includes('/listening/audio/')) return;
 
   event.respondWith(
     caches.match(event.request).then((cached) => {

@@ -1,0 +1,3370 @@
+[
+ {
+  "en": "environment",
+  "pos": "名詞",
+  "ja": "環境",
+  "def": "The environment is the air, water, and land around us.",
+  "ex": "We should do more to protect the environment.",
+  "exJa": "私たちは環境を守るためにもっと努力すべきだ。"
+ },
+ {
+  "en": "experience",
+  "pos": "名詞",
+  "ja": "経験、体験",
+  "def": "An experience is something that you have done or seen.",
+  "ex": "Studying in another country was a great experience for me.",
+  "exJa": "外国で勉強したことは私にとってすばらしい経験だった。"
+ },
+ {
+  "en": "improve",
+  "pos": "動詞",
+  "ja": "改善する、上達させる",
+  "def": "To improve something means to make it better.",
+  "ex": "My English has improved a lot since last year.",
+  "exJa": "私の英語は去年からとても上達した。"
+ },
+ {
+  "en": "technology",
+  "pos": "名詞",
+  "ja": "科学技術、テクノロジー",
+  "def": "Technology is the use of science to make useful things.",
+  "ex": "Technology has changed the way we live.",
+  "exJa": "科学技術は私たちの暮らし方を変えてきた。"
+ },
+ {
+  "en": "opinion",
+  "pos": "名詞",
+  "ja": "意見",
+  "def": "An opinion is what you think about something.",
+  "ex": "Can you tell me your opinion about this plan?",
+  "exJa": "この計画についてのあなたの意見を教えてくれますか。"
+ },
+ {
+  "en": "communicate",
+  "pos": "動詞",
+  "ja": "意思を伝え合う、連絡を取る",
+  "def": "To communicate means to share ideas or feelings with others.",
+  "ex": "People can communicate with each other easily by phone.",
+  "exJa": "人々は電話で簡単にお互いに連絡を取り合える。"
+ },
+ {
+  "en": "reduce",
+  "pos": "動詞",
+  "ja": "減らす",
+  "def": "To reduce something means to make it smaller or less.",
+  "ex": "We should reduce the amount of garbage we make.",
+  "exJa": "私たちは自分たちが出すごみの量を減らすべきだ。"
+ },
+ {
+  "en": "necessary",
+  "pos": "形容詞",
+  "ja": "必要な",
+  "def": "If something is necessary, you need it.",
+  "ex": "It is necessary to drink water on hot days.",
+  "exJa": "暑い日には水を飲むことが必要だ。"
+ },
+ {
+  "en": "achieve",
+  "pos": "動詞",
+  "ja": "達成する",
+  "def": "To achieve something means to succeed in doing it.",
+  "ex": "She worked hard to achieve her dream.",
+  "exJa": "彼女は夢を達成するために一生懸命努力した。"
+ },
+ {
+  "en": "society",
+  "pos": "名詞",
+  "ja": "社会",
+  "def": "Society is all the people living together in a country.",
+  "ex": "Old people play an important role in our society.",
+  "exJa": "お年寄りは私たちの社会で大切な役割を果たしている。"
+ },
+ {
+  "en": "protect",
+  "pos": "動詞",
+  "ja": "守る、保護する",
+  "def": "To protect something means to keep it safe from harm.",
+  "ex": "We must protect the forests for the future.",
+  "exJa": "私たちは未来のために森を守らなければならない。"
+ },
+ {
+  "en": "recently",
+  "pos": "副詞",
+  "ja": "最近",
+  "def": "Recently means a short time ago.",
+  "ex": "I have recently started learning the guitar.",
+  "exJa": "私は最近ギターを習い始めた。"
+ },
+ {
+  "en": "challenge",
+  "pos": "名詞",
+  "ja": "挑戦、難題",
+  "def": "A challenge is something new and difficult to do.",
+  "ex": "Climbing the mountain was a big challenge for us.",
+  "exJa": "その山に登ることは私たちにとって大きな挑戦だった。"
+ },
+ {
+  "en": "consider",
+  "pos": "動詞",
+  "ja": "よく考える、検討する",
+  "def": "To consider something means to think about it carefully.",
+  "ex": "Please consider my idea before you decide.",
+  "exJa": "決める前に私の考えをよく検討してください。"
+ },
+ {
+  "en": "volunteer",
+  "pos": "名詞",
+  "ja": "ボランティア",
+  "def": "A volunteer is a person who works for others without pay.",
+  "ex": "The volunteers who cleaned the beach were students.",
+  "exJa": "浜辺を掃除したボランティアは学生たちだった。"
+ },
+ {
+  "en": "increase",
+  "pos": "動詞",
+  "ja": "増える、増やす",
+  "def": "To increase means to become bigger in number or amount.",
+  "ex": "The number of tourists has increased this year.",
+  "exJa": "今年は観光客の数が増えた。"
+ },
+ {
+  "en": "effect",
+  "pos": "名詞",
+  "ja": "影響、効果",
+  "def": "An effect is a change that something causes.",
+  "ex": "This medicine had a good effect on me.",
+  "exJa": "この薬は私によく効いた。"
+ },
+ {
+  "en": "various",
+  "pos": "形容詞",
+  "ja": "さまざまな",
+  "def": "Various means many different kinds of things.",
+  "ex": "This shop sells various kinds of fruit.",
+  "exJa": "この店はさまざまな種類の果物を売っている。"
+ },
+ {
+  "en": "provide",
+  "pos": "動詞",
+  "ja": "提供する、与える",
+  "def": "To provide something means to give it to people who need it.",
+  "ex": "The hotel provides free breakfast for its guests.",
+  "exJa": "そのホテルは宿泊客に無料の朝食を提供している。"
+ },
+ {
+  "en": "purpose",
+  "pos": "名詞",
+  "ja": "目的",
+  "def": "A purpose is the reason why you do something.",
+  "ex": "What is the purpose of your visit?",
+  "exJa": "あなたの訪問の目的は何ですか。"
+ },
+ {
+  "en": "realize",
+  "pos": "動詞",
+  "ja": "気づく、実現する",
+  "def": "To realize something means to suddenly understand it.",
+  "ex": "I realized that I had left my bag on the train.",
+  "exJa": "私は電車にかばんを置き忘れたことに気づいた。"
+ },
+ {
+  "en": "complete",
+  "pos": "動詞",
+  "ja": "完成させる、終える",
+  "def": "To complete something means to finish it.",
+  "ex": "The new bridge will be completed next year.",
+  "exJa": "新しい橋は来年完成する予定だ。"
+ },
+ {
+  "en": "condition",
+  "pos": "名詞",
+  "ja": "状態、条件",
+  "def": "The condition of something is how good or bad it is.",
+  "ex": "This old car is still in good condition.",
+  "exJa": "この古い車はまだ良い状態だ。"
+ },
+ {
+  "en": "following",
+  "pos": "形容詞",
+  "ja": "次の、以下の",
+  "def": "Following means coming next or after something.",
+  "ex": "We met again on the following day.",
+  "exJa": "私たちはその翌日にまた会った。"
+ },
+ {
+  "en": "however",
+  "pos": "副詞",
+  "ja": "しかしながら",
+  "def": "However is used to say something different from before.",
+  "ex": "It was raining. However, we went out for a walk.",
+  "exJa": "雨が降っていた。しかし、私たちは散歩に出かけた。"
+ },
+ {
+  "en": "include",
+  "pos": "動詞",
+  "ja": "含む",
+  "def": "To include something means to have it as one part.",
+  "ex": "The price includes breakfast and dinner.",
+  "exJa": "その料金には朝食と夕食が含まれている。"
+ },
+ {
+  "en": "natural",
+  "pos": "形容詞",
+  "ja": "自然の、当然の",
+  "def": "Natural means made by nature, not by people.",
+  "ex": "This soap is made from natural materials.",
+  "exJa": "このせっけんは自然の材料から作られている。"
+ },
+ {
+  "en": "particular",
+  "pos": "形容詞",
+  "ja": "特定の、特別な",
+  "def": "Particular means one special thing, not others.",
+  "ex": "Is there a particular book you are looking for?",
+  "exJa": "あなたが探している特定の本はありますか。"
+ },
+ {
+  "en": "professional",
+  "pos": "形容詞",
+  "ja": "プロの、専門的な",
+  "def": "Professional means doing something as a job.",
+  "ex": "My brother wants to become a professional soccer player.",
+  "exJa": "兄はプロのサッカー選手になりたがっている。"
+ },
+ {
+  "en": "situation",
+  "pos": "名詞",
+  "ja": "状況、立場",
+  "def": "A situation is what is happening at a certain time.",
+  "ex": "We need to know more about the situation in that country.",
+  "exJa": "私たちはその国の状況についてもっと知る必要がある。"
+ },
+ {
+  "en": "pollution",
+  "pos": "名詞",
+  "ja": "汚染、公害",
+  "def": "Pollution is dirt that makes air, water, or land unclean.",
+  "ex": "Air pollution is a big problem in many cities.",
+  "exJa": "大気汚染は多くの都市で大きな問題だ。"
+ },
+ {
+  "en": "energy",
+  "pos": "名詞",
+  "ja": "エネルギー、元気",
+  "def": "Energy is power used to make machines work.",
+  "ex": "We should use more energy from the sun and wind.",
+  "exJa": "私たちは太陽や風からのエネルギーをもっと使うべきだ。"
+ },
+ {
+  "en": "garbage",
+  "pos": "名詞",
+  "ja": "ごみ",
+  "def": "Garbage is things you throw away because you do not need them.",
+  "ex": "Don't forget to take out the garbage on Monday.",
+  "exJa": "月曜日にごみを出すのを忘れないでね。"
+ },
+ {
+  "en": "climate",
+  "pos": "名詞",
+  "ja": "気候",
+  "def": "Climate is the usual weather of a place.",
+  "ex": "The climate of this island is warm all year.",
+  "exJa": "この島の気候は一年中暖かい。"
+ },
+ {
+  "en": "planet",
+  "pos": "名詞",
+  "ja": "惑星",
+  "def": "A planet is a large round object that moves around a star.",
+  "ex": "Earth is the only planet known to have life.",
+  "exJa": "地球は生命があると知られている唯一の惑星だ。"
+ },
+ {
+  "en": "wildlife",
+  "pos": "名詞",
+  "ja": "野生生物",
+  "def": "Wildlife is animals and plants living in nature.",
+  "ex": "Many people visit Africa to see its wildlife.",
+  "exJa": "多くの人が野生生物を見るためにアフリカを訪れる。"
+ },
+ {
+  "en": "population",
+  "pos": "名詞",
+  "ja": "人口",
+  "def": "The population is the number of people living in a place.",
+  "ex": "The population of this town is getting smaller.",
+  "exJa": "この町の人口は減ってきている。"
+ },
+ {
+  "en": "electricity",
+  "pos": "名詞",
+  "ja": "電気",
+  "def": "Electricity is power that makes lights and machines work.",
+  "ex": "Turn off the lights to save electricity.",
+  "exJa": "電気を節約するために明かりを消しなさい。"
+ },
+ {
+  "en": "fuel",
+  "pos": "名詞",
+  "ja": "燃料",
+  "def": "Fuel is something like oil or gas that is burned for energy.",
+  "ex": "Cars that use less fuel are popular now.",
+  "exJa": "燃料をあまり使わない車が今人気だ。"
+ },
+ {
+  "en": "plastic",
+  "pos": "名詞",
+  "ja": "プラスチック",
+  "def": "Plastic is a light material used to make bottles and bags.",
+  "ex": "Many plastic bottles are found on the beach.",
+  "exJa": "浜辺ではたくさんのプラスチックのボトルが見つかる。"
+ },
+ {
+  "en": "waste",
+  "pos": "名詞",
+  "ja": "むだ、ごみ",
+  "def": "Waste is something not needed that people throw away.",
+  "ex": "Watching TV all day is a waste of time.",
+  "exJa": "一日中テレビを見るのは時間のむだだ。"
+ },
+ {
+  "en": "material",
+  "pos": "名詞",
+  "ja": "材料、素材",
+  "def": "Material is what is used to make something.",
+  "ex": "This bag is made of a soft material.",
+  "exJa": "このかばんは柔らかい素材でできている。"
+ },
+ {
+  "en": "ocean",
+  "pos": "名詞",
+  "ja": "海、大洋",
+  "def": "An ocean is a very large area of salt water.",
+  "ex": "Many kinds of fish live in the deep ocean.",
+  "exJa": "深い海には多くの種類の魚がすんでいる。"
+ },
+ {
+  "en": "desert",
+  "pos": "名詞",
+  "ja": "砂漠",
+  "def": "A desert is a dry area with very little rain.",
+  "ex": "It is hard for plants to grow in the desert.",
+  "exJa": "砂漠で植物が育つのは難しい。"
+ },
+ {
+  "en": "coast",
+  "pos": "名詞",
+  "ja": "海岸、沿岸",
+  "def": "The coast is the land next to the sea.",
+  "ex": "We drove along the coast to see the sunset.",
+  "exJa": "私たちは夕日を見るために海岸沿いをドライブした。"
+ },
+ {
+  "en": "region",
+  "pos": "名詞",
+  "ja": "地域、地方",
+  "def": "A region is a large area of a country or the world.",
+  "ex": "This region is known for its delicious apples.",
+  "exJa": "この地方はおいしいりんごで知られている。"
+ },
+ {
+  "en": "crop",
+  "pos": "名詞",
+  "ja": "作物、収穫高",
+  "def": "A crop is a plant that farmers grow for food.",
+  "ex": "Rice is the main crop grown in this area.",
+  "exJa": "米はこの地域で育てられている主な作物だ。"
+ },
+ {
+  "en": "harvest",
+  "pos": "名詞",
+  "ja": "収穫",
+  "def": "The harvest is when farmers gather fruit and vegetables.",
+  "ex": "The whole village helps with the rice harvest in autumn.",
+  "exJa": "秋には村全体で米の収穫を手伝う。"
+ },
+ {
+  "en": "disaster",
+  "pos": "名詞",
+  "ja": "災害、大惨事",
+  "def": "A disaster is a terrible event that causes a lot of damage.",
+  "ex": "We should be prepared for natural disasters.",
+  "exJa": "私たちは自然災害に備えておくべきだ。"
+ },
+ {
+  "en": "earthquake",
+  "pos": "名詞",
+  "ja": "地震",
+  "def": "An earthquake is a sudden shaking of the ground.",
+  "ex": "Many houses were destroyed by the earthquake.",
+  "exJa": "その地震で多くの家が壊された。"
+ },
+ {
+  "en": "flood",
+  "pos": "名詞",
+  "ja": "洪水",
+  "def": "A flood is when a lot of water covers dry land.",
+  "ex": "The heavy rain caused a flood in the town.",
+  "exJa": "大雨がその町に洪水を引き起こした。"
+ },
+ {
+  "en": "damage",
+  "pos": "名詞",
+  "ja": "損害、被害",
+  "def": "Damage is harm done to something.",
+  "ex": "The typhoon did a lot of damage to the farms.",
+  "exJa": "その台風は農場に大きな被害を与えた。"
+ },
+ {
+  "en": "recycle",
+  "pos": "動詞",
+  "ja": "再利用する、リサイクルする",
+  "def": "To recycle means to use old things again to make new ones.",
+  "ex": "Cans and bottles should be recycled.",
+  "exJa": "缶やびんはリサイクルされるべきだ。"
+ },
+ {
+  "en": "prevent",
+  "pos": "動詞",
+  "ja": "防ぐ",
+  "def": "To prevent something means to stop it from happening.",
+  "ex": "Washing your hands helps prevent colds.",
+  "exJa": "手を洗うことはかぜを防ぐのに役立つ。"
+ },
+ {
+  "en": "destroy",
+  "pos": "動詞",
+  "ja": "破壊する",
+  "def": "To destroy something means to damage it so badly it cannot be used.",
+  "ex": "The forest was destroyed by a big fire.",
+  "exJa": "その森は大きな火事で破壊された。"
+ },
+ {
+  "en": "disappear",
+  "pos": "動詞",
+  "ja": "消える、姿を消す",
+  "def": "To disappear means to go away so you cannot see it.",
+  "ex": "Some kinds of animals may disappear in the future.",
+  "exJa": "将来、ある種類の動物は姿を消すかもしれない。"
+ },
+ {
+  "en": "survive",
+  "pos": "動詞",
+  "ja": "生き残る",
+  "def": "To survive means to stay alive after something dangerous.",
+  "ex": "Few plants can survive in such a cold place.",
+  "exJa": "そんなに寒い場所で生き残れる植物はほとんどない。"
+ },
+ {
+  "en": "exist",
+  "pos": "動詞",
+  "ja": "存在する",
+  "def": "To exist means to be real or to be alive.",
+  "ex": "Do you think that life exists on other planets?",
+  "exJa": "ほかの惑星に生命が存在すると思いますか。"
+ },
+ {
+  "en": "environmental",
+  "pos": "形容詞",
+  "ja": "環境の",
+  "def": "Environmental means about the air, water, and land around us.",
+  "ex": "Our class talked about environmental problems today.",
+  "exJa": "私たちのクラスは今日、環境問題について話し合った。"
+ },
+ {
+  "en": "global",
+  "pos": "形容詞",
+  "ja": "地球規模の、世界的な",
+  "def": "Global means about the whole world.",
+  "ex": "Global warming is a serious problem for everyone.",
+  "exJa": "地球温暖化はすべての人にとって深刻な問題だ。"
+ },
+ {
+  "en": "rescue",
+  "pos": "動詞",
+  "ja": "救助する",
+  "def": "To rescue someone means to save them from danger.",
+  "ex": "The dog was rescued by a firefighter.",
+  "exJa": "その犬は消防士に救助された。"
+ },
+ {
+  "en": "harmful",
+  "pos": "形容詞",
+  "ja": "有害な",
+  "def": "Harmful means bad for people or things.",
+  "ex": "Smoking is harmful to your health.",
+  "exJa": "喫煙は健康に有害だ。"
+ },
+ {
+  "en": "forever",
+  "pos": "副詞",
+  "ja": "永遠に",
+  "def": "Forever means for all time.",
+  "ex": "I will remember this trip forever.",
+  "exJa": "私はこの旅行を永遠に忘れないだろう。"
+ },
+ {
+  "en": "government",
+  "pos": "名詞",
+  "ja": "政府",
+  "def": "A government is the group of people who rule a country.",
+  "ex": "The government is trying to help young families.",
+  "exJa": "政府は若い家族を助けようとしている。"
+ },
+ {
+  "en": "community",
+  "pos": "名詞",
+  "ja": "地域社会、共同体",
+  "def": "A community is a group of people living in the same place.",
+  "ex": "Our community holds a festival every summer.",
+  "exJa": "私たちの地域では毎年夏に祭りを開いている。"
+ },
+ {
+  "en": "citizen",
+  "pos": "名詞",
+  "ja": "市民、国民",
+  "def": "A citizen is a person who lives in a town or country.",
+  "ex": "Every citizen should follow the rules of the town.",
+  "exJa": "すべての市民は町の決まりを守るべきだ。"
+ },
+ {
+  "en": "tradition",
+  "pos": "名詞",
+  "ja": "伝統、しきたり",
+  "def": "A tradition is something people have done for a long time.",
+  "ex": "Our family has a tradition of eating out on birthdays.",
+  "exJa": "私たちの家族には誕生日に外食するしきたりがある。"
+ },
+ {
+  "en": "custom",
+  "pos": "名詞",
+  "ja": "習慣、慣習",
+  "def": "A custom is a usual way of doing things in a place.",
+  "ex": "Taking off your shoes at home is a Japanese custom.",
+  "exJa": "家で靴を脱ぐことは日本の習慣だ。"
+ },
+ {
+  "en": "ceremony",
+  "pos": "名詞",
+  "ja": "式、儀式",
+  "def": "A ceremony is a special event for an important day.",
+  "ex": "The graduation ceremony will be held in March.",
+  "exJa": "卒業式は3月に行われる。"
+ },
+ {
+  "en": "law",
+  "pos": "名詞",
+  "ja": "法律",
+  "def": "A law is a rule made by the government.",
+  "ex": "Everyone must follow the law.",
+  "exJa": "誰もが法律に従わなければならない。"
+ },
+ {
+  "en": "peace",
+  "pos": "名詞",
+  "ja": "平和",
+  "def": "Peace is a time when there is no war.",
+  "ex": "We all hope for world peace.",
+  "exJa": "私たちはみな世界平和を願っている。"
+ },
+ {
+  "en": "war",
+  "pos": "名詞",
+  "ja": "戦争",
+  "def": "A war is a fight between countries.",
+  "ex": "My grandmother told me about her life during the war.",
+  "exJa": "祖母は戦争中の暮らしについて私に話してくれた。"
+ },
+ {
+  "en": "freedom",
+  "pos": "名詞",
+  "ja": "自由",
+  "def": "Freedom means being able to do what you want.",
+  "ex": "Students have the freedom to choose their own club.",
+  "exJa": "生徒には自分の部活を選ぶ自由がある。"
+ },
+ {
+  "en": "poverty",
+  "pos": "名詞",
+  "ja": "貧困",
+  "def": "Poverty is the state of being very poor.",
+  "ex": "Many children in the world still live in poverty.",
+  "exJa": "世界の多くの子どもたちが今も貧困の中で暮らしている。"
+ },
+ {
+  "en": "charity",
+  "pos": "名詞",
+  "ja": "慈善、慈善団体",
+  "def": "A charity is a group that helps people in need.",
+  "ex": "She gave some money to a charity for sick children.",
+  "exJa": "彼女は病気の子どもたちのための慈善団体にお金を寄付した。"
+ },
+ {
+  "en": "donation",
+  "pos": "名詞",
+  "ja": "寄付",
+  "def": "A donation is money or things you give to help others.",
+  "ex": "The school collected donations for people hit by the flood.",
+  "exJa": "学校は洪水の被害を受けた人々のために寄付を集めた。"
+ },
+ {
+  "en": "donate",
+  "pos": "動詞",
+  "ja": "寄付する",
+  "def": "To donate means to give money or things to help people.",
+  "ex": "He donated his old books to the library.",
+  "exJa": "彼は古い本を図書館に寄付した。"
+ },
+ {
+  "en": "stranger",
+  "pos": "名詞",
+  "ja": "見知らぬ人",
+  "def": "A stranger is a person you do not know.",
+  "ex": "A stranger asked me the way to the station.",
+  "exJa": "見知らぬ人が私に駅への道をたずねた。"
+ },
+ {
+  "en": "generation",
+  "pos": "名詞",
+  "ja": "世代",
+  "def": "A generation is all the people born around the same time.",
+  "ex": "This song is loved by people of every generation.",
+  "exJa": "この歌はあらゆる世代の人々に愛されている。"
+ },
+ {
+  "en": "century",
+  "pos": "名詞",
+  "ja": "世紀、百年",
+  "def": "A century is a period of one hundred years.",
+  "ex": "This temple was built in the 17th century.",
+  "exJa": "この寺は17世紀に建てられた。"
+ },
+ {
+  "en": "elderly",
+  "pos": "形容詞",
+  "ja": "年配の、高齢の",
+  "def": "Elderly is a polite word for old.",
+  "ex": "I gave my seat to an elderly woman on the bus.",
+  "exJa": "私はバスで年配の女性に席をゆずった。"
+ },
+ {
+  "en": "public",
+  "pos": "形容詞",
+  "ja": "公共の、公の",
+  "def": "Public means for everyone to use.",
+  "ex": "You can't smoke in public places.",
+  "exJa": "公共の場所でたばこを吸ってはいけない。"
+ },
+ {
+  "en": "private",
+  "pos": "形容詞",
+  "ja": "私的な、私立の",
+  "def": "Private means only for one person or group.",
+  "ex": "My sister goes to a private high school.",
+  "exJa": "姉は私立の高校に通っている。"
+ },
+ {
+  "en": "social",
+  "pos": "形容詞",
+  "ja": "社会の、社交的な",
+  "def": "Social means about people and how they live together.",
+  "ex": "Social media has become popular among young people.",
+  "exJa": "SNSは若者の間で人気になった。"
+ },
+ {
+  "en": "equal",
+  "pos": "形容詞",
+  "ja": "等しい、平等な",
+  "def": "Equal means the same in size, number, or value.",
+  "ex": "All people should have equal rights.",
+  "exJa": "すべての人が平等な権利を持つべきだ。"
+ },
+ {
+  "en": "fair",
+  "pos": "形容詞",
+  "ja": "公平な",
+  "def": "Fair means treating everyone in the same right way.",
+  "ex": "It's not fair that only he got a present.",
+  "exJa": "彼だけがプレゼントをもらったのは不公平だ。"
+ },
+ {
+  "en": "safety",
+  "pos": "名詞",
+  "ja": "安全",
+  "def": "Safety is being free from danger.",
+  "ex": "Wear a helmet for your safety when you ride a bike.",
+  "exJa": "自転車に乗るときは安全のためにヘルメットをかぶりなさい。"
+ },
+ {
+  "en": "emergency",
+  "pos": "名詞",
+  "ja": "緊急事態",
+  "def": "An emergency is a sudden dangerous situation that needs quick action.",
+  "ex": "In an emergency, call this number at once.",
+  "exJa": "緊急時には、すぐにこの番号に電話してください。"
+ },
+ {
+  "en": "traffic",
+  "pos": "名詞",
+  "ja": "交通、交通量",
+  "def": "Traffic is all the cars and buses on the road.",
+  "ex": "We were late because the traffic was heavy.",
+  "exJa": "交通が混んでいたので私たちは遅れた。"
+ },
+ {
+  "en": "local",
+  "pos": "形容詞",
+  "ja": "地元の、その地方の",
+  "def": "Local means of the area where you live.",
+  "ex": "We bought some honey made by local farmers.",
+  "exJa": "私たちは地元の農家が作ったはちみつを買った。"
+ },
+ {
+  "en": "international",
+  "pos": "形容詞",
+  "ja": "国際的な",
+  "def": "International means between two or more countries.",
+  "ex": "An international meeting was held in our city last week.",
+  "exJa": "先週、私たちの市で国際会議が開かれた。"
+ },
+ {
+  "en": "support",
+  "pos": "動詞",
+  "ja": "支える、支援する",
+  "def": "To support someone means to help them.",
+  "ex": "My parents always support my dreams.",
+  "exJa": "両親はいつも私の夢を応援してくれる。"
+ },
+ {
+  "en": "respect",
+  "pos": "動詞",
+  "ja": "尊敬する、尊重する",
+  "def": "To respect someone means to think highly of them.",
+  "ex": "We should respect other people's opinions.",
+  "exJa": "私たちは他の人の意見を尊重すべきだ。"
+ },
+ {
+  "en": "belong",
+  "pos": "動詞",
+  "ja": "所属する、属する",
+  "def": "To belong to something means to be a member of it.",
+  "ex": "Which club do you belong to?",
+  "exJa": "あなたはどの部に所属していますか。"
+ },
+ {
+  "en": "announce",
+  "pos": "動詞",
+  "ja": "発表する、知らせる",
+  "def": "To announce means to tell news to many people.",
+  "ex": "The winner of the contest will be announced tomorrow.",
+  "exJa": "コンテストの優勝者は明日発表される。"
+ },
+ {
+  "en": "vote",
+  "pos": "動詞",
+  "ja": "投票する",
+  "def": "To vote means to show your choice, often by raising your hand.",
+  "ex": "We voted for our class leader yesterday.",
+  "exJa": "私たちは昨日、学級委員に投票した。"
+ },
+ {
+  "en": "health",
+  "pos": "名詞",
+  "ja": "健康",
+  "def": "Health is the condition of your body and mind.",
+  "ex": "Getting enough sleep is important for your health.",
+  "exJa": "十分な睡眠をとることは健康にとって大切だ。"
+ },
+ {
+  "en": "illness",
+  "pos": "名詞",
+  "ja": "病気",
+  "def": "An illness is a sickness in your body or mind.",
+  "ex": "He was absent from school because of a serious illness.",
+  "exJa": "彼は重い病気のために学校を休んだ。"
+ },
+ {
+  "en": "disease",
+  "pos": "名詞",
+  "ja": "病気、疾患",
+  "def": "A disease is a sickness that is often serious.",
+  "ex": "This disease can be cured with the right medicine.",
+  "exJa": "この病気は適切な薬で治すことができる。"
+ },
+ {
+  "en": "patient",
+  "pos": "名詞",
+  "ja": "患者",
+  "def": "A patient is a person who is cared for by a doctor.",
+  "ex": "The doctor has seen fifty patients today.",
+  "exJa": "その医師は今日50人の患者を診察した。"
+ },
+ {
+  "en": "pain",
+  "pos": "名詞",
+  "ja": "痛み",
+  "def": "Pain is the feeling you have when you are hurt.",
+  "ex": "I have a pain in my back.",
+  "exJa": "私は背中が痛い。"
+ },
+ {
+  "en": "fever",
+  "pos": "名詞",
+  "ja": "熱、発熱",
+  "def": "A fever is when your body is hotter than usual.",
+  "ex": "She stayed home because she had a high fever.",
+  "exJa": "彼女は高い熱があったので家にいた。"
+ },
+ {
+  "en": "diet",
+  "pos": "名詞",
+  "ja": "食事、ダイエット",
+  "def": "Your diet is the food you usually eat.",
+  "ex": "A healthy diet includes lots of vegetables.",
+  "exJa": "健康的な食事にはたくさんの野菜が含まれる。"
+ },
+ {
+  "en": "recover",
+  "pos": "動詞",
+  "ja": "回復する",
+  "def": "To recover means to get well again after being sick.",
+  "ex": "He has fully recovered from his cold.",
+  "exJa": "彼はかぜからすっかり回復した。"
+ },
+ {
+  "en": "breathe",
+  "pos": "動詞",
+  "ja": "呼吸する",
+  "def": "To breathe means to take air in and out of your body.",
+  "ex": "It was hard to breathe at the top of the mountain.",
+  "exJa": "山の頂上では息をするのが苦しかった。"
+ },
+ {
+  "en": "injure",
+  "pos": "動詞",
+  "ja": "けがをさせる、傷つける",
+  "def": "To injure someone means to hurt their body.",
+  "ex": "Two people were injured in the accident.",
+  "exJa": "その事故で2人がけがをした。"
+ },
+ {
+  "en": "suffer",
+  "pos": "動詞",
+  "ja": "苦しむ、悩む",
+  "def": "To suffer means to feel pain or have a hard time.",
+  "ex": "Many people suffer from hay fever in spring.",
+  "exJa": "春には多くの人が花粉症に苦しむ。"
+ },
+ {
+  "en": "physical",
+  "pos": "形容詞",
+  "ja": "身体の、物理的な",
+  "def": "Physical means about your body.",
+  "ex": "Swimming is good for your physical health.",
+  "exJa": "水泳は体の健康によい。"
+ },
+ {
+  "en": "mental",
+  "pos": "形容詞",
+  "ja": "心の、精神的な",
+  "def": "Mental means about your mind.",
+  "ex": "Talking with friends is good for your mental health.",
+  "exJa": "友達と話すことは心の健康によい。"
+ },
+ {
+  "en": "medical",
+  "pos": "形容詞",
+  "ja": "医療の、医学の",
+  "def": "Medical means about doctors and helping sick people.",
+  "ex": "She wants to study at a medical school.",
+  "exJa": "彼女は医学部で勉強したいと思っている。"
+ },
+ {
+  "en": "calm",
+  "pos": "形容詞",
+  "ja": "落ち着いた、穏やかな",
+  "def": "Calm means quiet and not worried or excited.",
+  "ex": "Try to stay calm when an earthquake happens.",
+  "exJa": "地震が起きたときは落ち着くようにしなさい。"
+ },
+ {
+  "en": "disappointed",
+  "pos": "形容詞",
+  "ja": "がっかりした",
+  "def": "Disappointed means sad because something was not as good as you hoped.",
+  "ex": "We were disappointed to hear that the game was canceled.",
+  "exJa": "私たちは試合が中止になったと聞いてがっかりした。"
+ },
+ {
+  "en": "satisfied",
+  "pos": "形容詞",
+  "ja": "満足した",
+  "def": "Satisfied means happy because you got what you wanted.",
+  "ex": "Are you satisfied with your test result?",
+  "exJa": "あなたはテストの結果に満足していますか。"
+ },
+ {
+  "en": "impressed",
+  "pos": "形容詞",
+  "ja": "感動した、感心した",
+  "def": "Impressed means feeling that something is very good.",
+  "ex": "I was impressed by her beautiful voice.",
+  "exJa": "私は彼女の美しい声に感動した。"
+ },
+ {
+  "en": "confused",
+  "pos": "形容詞",
+  "ja": "混乱した、困惑した",
+  "def": "Confused means not able to understand something.",
+  "ex": "The students looked confused by the new rule.",
+  "exJa": "生徒たちは新しい規則に困惑しているようだった。"
+ },
+ {
+  "en": "confident",
+  "pos": "形容詞",
+  "ja": "自信のある",
+  "def": "Confident means sure that you can do something well.",
+  "ex": "He is confident that his team will win.",
+  "exJa": "彼は自分のチームが勝つと自信を持っている。"
+ },
+ {
+  "en": "curious",
+  "pos": "形容詞",
+  "ja": "好奇心の強い",
+  "def": "Curious means wanting to know or learn about something.",
+  "ex": "Children are curious about everything around them.",
+  "exJa": "子どもたちは身の回りのあらゆることに興味津々だ。"
+ },
+ {
+  "en": "brave",
+  "pos": "形容詞",
+  "ja": "勇敢な",
+  "def": "Brave means not afraid of danger.",
+  "ex": "The brave boy saved a cat from the river.",
+  "exJa": "その勇敢な少年は川からねこを救った。"
+ },
+ {
+  "en": "shy",
+  "pos": "形容詞",
+  "ja": "恥ずかしがりの、内気な",
+  "def": "Shy means nervous about talking to other people.",
+  "ex": "She was too shy to speak in front of the class.",
+  "exJa": "彼女はとても恥ずかしがりなので、クラスの前で話せなかった。"
+ },
+ {
+  "en": "polite",
+  "pos": "形容詞",
+  "ja": "礼儀正しい",
+  "def": "Polite means kind and showing good manners.",
+  "ex": "It is polite to say thank you when someone helps you.",
+  "exJa": "誰かに助けてもらったらお礼を言うのが礼儀だ。"
+ },
+ {
+  "en": "rude",
+  "pos": "形容詞",
+  "ja": "失礼な、無礼な",
+  "def": "Rude means not polite.",
+  "ex": "It is rude to talk loudly on the train.",
+  "exJa": "電車の中で大声で話すのは失礼だ。"
+ },
+ {
+  "en": "honest",
+  "pos": "形容詞",
+  "ja": "正直な",
+  "def": "Honest means always telling the truth.",
+  "ex": "Thank you for being honest with me.",
+  "exJa": "正直に話してくれてありがとう。"
+ },
+ {
+  "en": "serious",
+  "pos": "形容詞",
+  "ja": "深刻な、真剣な",
+  "def": "Serious means very bad, or not joking.",
+  "ex": "Air pollution has become a serious problem.",
+  "exJa": "大気汚染は深刻な問題になっている。"
+ },
+ {
+  "en": "habit",
+  "pos": "名詞",
+  "ja": "習慣、癖",
+  "def": "A habit is something you do often without thinking.",
+  "ex": "Reading before bed is a good habit.",
+  "exJa": "寝る前に読書をするのはよい習慣だ。"
+ },
+ {
+  "en": "behavior",
+  "pos": "名詞",
+  "ja": "振る舞い、行動",
+  "def": "Behavior is the way a person acts.",
+  "ex": "The teacher praised the student for his good behavior.",
+  "exJa": "先生はその生徒のよい振る舞いをほめた。"
+ },
+ {
+  "en": "manners",
+  "pos": "名詞",
+  "ja": "行儀、作法",
+  "def": "Manners are polite ways of acting with other people.",
+  "ex": "My parents taught me good table manners.",
+  "exJa": "両親は私に正しい食事の作法を教えてくれた。"
+ },
+ {
+  "en": "education",
+  "pos": "名詞",
+  "ja": "教育",
+  "def": "Education is teaching and learning, mostly at school.",
+  "ex": "Every child has the right to receive an education.",
+  "exJa": "すべての子どもには教育を受ける権利がある。"
+ },
+ {
+  "en": "knowledge",
+  "pos": "名詞",
+  "ja": "知識",
+  "def": "Knowledge is what you know or have learned.",
+  "ex": "He has a lot of knowledge about birds.",
+  "exJa": "彼は鳥について多くの知識を持っている。"
+ },
+ {
+  "en": "skill",
+  "pos": "名詞",
+  "ja": "技能、腕前",
+  "def": "A skill is the ability to do something well.",
+  "ex": "You need special skills to become a pilot.",
+  "exJa": "パイロットになるには特別な技能が必要だ。"
+ },
+ {
+  "en": "ability",
+  "pos": "名詞",
+  "ja": "能力",
+  "def": "Ability is the power or skill to do something.",
+  "ex": "She has the ability to speak four languages.",
+  "exJa": "彼女は4か国語を話す能力がある。"
+ },
+ {
+  "en": "talent",
+  "pos": "名詞",
+  "ja": "才能",
+  "def": "Talent is a natural skill to do something well.",
+  "ex": "He has a great talent for drawing.",
+  "exJa": "彼には絵をかくすばらしい才能がある。"
+ },
+ {
+  "en": "report",
+  "pos": "名詞",
+  "ja": "報告書、レポート",
+  "def": "A report is writing or a talk that gives facts about something.",
+  "ex": "I have to write a report about my summer trip.",
+  "exJa": "私は夏の旅行についてレポートを書かなければならない。"
+ },
+ {
+  "en": "research",
+  "pos": "名詞",
+  "ja": "研究、調査",
+  "def": "Research is careful study to learn new facts.",
+  "ex": "She is doing research on wild birds.",
+  "exJa": "彼女は野鳥の研究をしている。"
+ },
+ {
+  "en": "survey",
+  "pos": "名詞",
+  "ja": "調査、アンケート",
+  "def": "A survey is a set of questions asked to many people.",
+  "ex": "The survey shows that most students like their school.",
+  "exJa": "その調査によると、ほとんどの生徒が自分の学校を気に入っている。"
+ },
+ {
+  "en": "result",
+  "pos": "名詞",
+  "ja": "結果",
+  "def": "A result is what happens because of something else.",
+  "ex": "I was happy with the results of the exam.",
+  "exJa": "私は試験の結果に満足した。"
+ },
+ {
+  "en": "article",
+  "pos": "名詞",
+  "ja": "記事",
+  "def": "An article is a piece of writing in a newspaper or magazine.",
+  "ex": "I read an interesting article about space travel.",
+  "exJa": "私は宇宙旅行についての面白い記事を読んだ。"
+ },
+ {
+  "en": "author",
+  "pos": "名詞",
+  "ja": "著者、作家",
+  "def": "An author is a person who writes books.",
+  "ex": "The author of this book lives in my town.",
+  "exJa": "この本の作者は私の町に住んでいる。"
+ },
+ {
+  "en": "character",
+  "pos": "名詞",
+  "ja": "登場人物、性格",
+  "def": "A character is a person in a story, movie, or game.",
+  "ex": "My favorite character in the movie is the little robot.",
+  "exJa": "その映画で私の好きな登場人物は小さなロボットだ。"
+ },
+ {
+  "en": "title",
+  "pos": "名詞",
+  "ja": "題名、タイトル",
+  "def": "A title is the name of a book, song, or movie.",
+  "ex": "Do you know the title of this song?",
+  "exJa": "この歌の題名を知っていますか。"
+ },
+ {
+  "en": "advice",
+  "pos": "名詞",
+  "ja": "助言、アドバイス",
+  "def": "Advice is words that help someone decide what to do.",
+  "ex": "My teacher gave me some good advice about studying.",
+  "exJa": "先生は勉強について私によいアドバイスをくれた。"
+ },
+ {
+  "en": "decision",
+  "pos": "名詞",
+  "ja": "決定、決心",
+  "def": "A decision is a choice that you make.",
+  "ex": "It was a hard decision to leave my hometown.",
+  "exJa": "故郷を離れるのはつらい決断だった。"
+ },
+ {
+  "en": "choice",
+  "pos": "名詞",
+  "ja": "選択",
+  "def": "A choice is the act of picking one thing from many.",
+  "ex": "I think you made the right choice.",
+  "exJa": "あなたは正しい選択をしたと思う。"
+ },
+ {
+  "en": "fact",
+  "pos": "名詞",
+  "ja": "事実",
+  "def": "A fact is something that is true.",
+  "ex": "It is a fact that the earth goes around the sun.",
+  "exJa": "地球が太陽の周りを回っているのは事実だ。"
+ },
+ {
+  "en": "memory",
+  "pos": "名詞",
+  "ja": "記憶、思い出",
+  "def": "A memory is something you remember from the past.",
+  "ex": "I have many happy memories of my school trip.",
+  "exJa": "私には修学旅行の楽しい思い出がたくさんある。"
+ },
+ {
+  "en": "truth",
+  "pos": "名詞",
+  "ja": "真実",
+  "def": "The truth is what really happened.",
+  "ex": "Please tell me the truth.",
+  "exJa": "本当のことを教えてください。"
+ },
+ {
+  "en": "solution",
+  "pos": "名詞",
+  "ja": "解決策、答え",
+  "def": "A solution is a way to fix a problem.",
+  "ex": "We need to find a solution to this problem.",
+  "exJa": "私たちはこの問題の解決策を見つける必要がある。"
+ },
+ {
+  "en": "difference",
+  "pos": "名詞",
+  "ja": "違い、差",
+  "def": "A difference is the way two things are not the same.",
+  "ex": "Can you tell the difference between these two pictures?",
+  "exJa": "この2枚の絵の違いがわかりますか。"
+ },
+ {
+  "en": "describe",
+  "pos": "動詞",
+  "ja": "描写する、説明する",
+  "def": "To describe something means to say what it is like.",
+  "ex": "Can you describe the man you saw?",
+  "exJa": "あなたが見た男の人の特徴を説明できますか。"
+ },
+ {
+  "en": "express",
+  "pos": "動詞",
+  "ja": "表現する",
+  "def": "To express means to show your feelings or ideas.",
+  "ex": "It's hard to express my feelings in English.",
+  "exJa": "英語で自分の気持ちを表現するのは難しい。"
+ },
+ {
+  "en": "suggest",
+  "pos": "動詞",
+  "ja": "提案する",
+  "def": "To suggest means to give someone an idea to think about.",
+  "ex": "My friend suggested going to the beach.",
+  "exJa": "友達が浜辺に行こうと提案した。"
+ },
+ {
+  "en": "compare",
+  "pos": "動詞",
+  "ja": "比べる",
+  "def": "To compare means to look at how things are alike or different.",
+  "ex": "Compared with last year, it is warmer this winter.",
+  "exJa": "去年と比べて、今年の冬は暖かい。"
+ },
+ {
+  "en": "discuss",
+  "pos": "動詞",
+  "ja": "話し合う",
+  "def": "To discuss means to talk about something with others.",
+  "ex": "We discussed the plan for the school festival.",
+  "exJa": "私たちは文化祭の計画について話し合った。"
+ },
+ {
+  "en": "discussion",
+  "pos": "名詞",
+  "ja": "話し合い、議論",
+  "def": "A discussion is a talk about something between people.",
+  "ex": "We had a long discussion about the rules.",
+  "exJa": "私たちは規則について長い話し合いをした。"
+ },
+ {
+  "en": "conversation",
+  "pos": "名詞",
+  "ja": "会話",
+  "def": "A conversation is a talk between two or more people.",
+  "ex": "I enjoyed having a conversation with the exchange student.",
+  "exJa": "私は留学生との会話を楽しんだ。"
+ },
+ {
+  "en": "presentation",
+  "pos": "名詞",
+  "ja": "発表、プレゼンテーション",
+  "def": "A presentation is a talk to show and explain something.",
+  "ex": "Our group will give a presentation about recycling.",
+  "exJa": "私たちのグループはリサイクルについて発表をする予定だ。"
+ },
+ {
+  "en": "imagine",
+  "pos": "動詞",
+  "ja": "想像する",
+  "def": "To imagine means to make a picture in your mind.",
+  "ex": "Can you imagine life without smartphones?",
+  "exJa": "スマートフォンのない生活を想像できますか。"
+ },
+ {
+  "en": "doubt",
+  "pos": "動詞",
+  "ja": "疑う",
+  "def": "To doubt means to not believe that something is true.",
+  "ex": "I doubt that he will come on time.",
+  "exJa": "彼が時間通りに来るかは疑わしい。"
+ },
+ {
+  "en": "wonder",
+  "pos": "動詞",
+  "ja": "不思議に思う、疑問に思う",
+  "def": "To wonder means to want to know something.",
+  "ex": "I wonder what she will say.",
+  "exJa": "彼女は何と言うだろうか。"
+ },
+ {
+  "en": "trust",
+  "pos": "動詞",
+  "ja": "信頼する",
+  "def": "To trust someone means to believe they are honest.",
+  "ex": "You can trust him because he never lies.",
+  "exJa": "彼は決してうそをつかないので信頼していいよ。"
+ },
+ {
+  "en": "notice",
+  "pos": "動詞",
+  "ja": "気づく",
+  "def": "To notice means to see or find something.",
+  "ex": "Did you notice that she cut her hair?",
+  "exJa": "彼女が髪を切ったことに気づいた？"
+ },
+ {
+  "en": "recognize",
+  "pos": "動詞",
+  "ja": "見てわかる、認める",
+  "def": "To recognize someone means to know them because you saw them before.",
+  "ex": "I didn't recognize my old friend at first.",
+  "exJa": "私は最初、旧友だとわからなかった。"
+ },
+ {
+  "en": "translate",
+  "pos": "動詞",
+  "ja": "翻訳する",
+  "def": "To translate means to change words into another language.",
+  "ex": "This book has been translated into many languages.",
+  "exJa": "この本は多くの言語に翻訳されてきた。"
+ },
+ {
+  "en": "graduate",
+  "pos": "動詞",
+  "ja": "卒業する",
+  "def": "To graduate means to finish your studies at a school.",
+  "ex": "My sister will graduate from college next spring.",
+  "exJa": "姉は来年の春に大学を卒業する。"
+ },
+ {
+  "en": "attend",
+  "pos": "動詞",
+  "ja": "出席する、通う",
+  "def": "To attend means to go to an event or school.",
+  "ex": "More than a hundred people attended the meeting.",
+  "exJa": "100人以上がその会議に出席した。"
+ },
+ {
+  "en": "participate",
+  "pos": "動詞",
+  "ja": "参加する",
+  "def": "To participate means to join in an activity.",
+  "ex": "All students participated in the cleaning event.",
+  "exJa": "全生徒が清掃活動に参加した。"
+ },
+ {
+  "en": "organize",
+  "pos": "動詞",
+  "ja": "企画する、整理する",
+  "def": "To organize means to plan and prepare an event.",
+  "ex": "Our class organized a party for our teacher.",
+  "exJa": "私たちのクラスは先生のためにパーティーを企画した。"
+ },
+ {
+  "en": "perform",
+  "pos": "動詞",
+  "ja": "演じる、演奏する",
+  "def": "To perform means to act, sing, or play music for people.",
+  "ex": "The band performed in front of a large audience.",
+  "exJa": "そのバンドは大勢の観客の前で演奏した。"
+ },
+ {
+  "en": "performance",
+  "pos": "名詞",
+  "ja": "演技、公演",
+  "def": "A performance is a show of acting, music, or dance.",
+  "ex": "Their dance performance was amazing.",
+  "exJa": "彼らのダンスの演技はすばらしかった。"
+ },
+ {
+  "en": "compete",
+  "pos": "動詞",
+  "ja": "競争する、競う",
+  "def": "To compete means to try to win against others.",
+  "ex": "Twenty teams will compete in the tournament.",
+  "exJa": "20チームがその大会で競い合う。"
+ },
+ {
+  "en": "competition",
+  "pos": "名詞",
+  "ja": "競争、競技会",
+  "def": "A competition is an event where people try to win.",
+  "ex": "She won first prize in the piano competition.",
+  "exJa": "彼女はピアノコンクールで1位になった。"
+ },
+ {
+  "en": "tournament",
+  "pos": "名詞",
+  "ja": "大会、トーナメント",
+  "def": "A tournament is a series of games to find the best team.",
+  "ex": "Our team lost in the first round of the tournament.",
+  "exJa": "私たちのチームは大会の1回戦で負けた。"
+ },
+ {
+  "en": "award",
+  "pos": "名詞",
+  "ja": "賞",
+  "def": "An award is a prize given for doing something well.",
+  "ex": "The movie won an award for the best music.",
+  "exJa": "その映画は最優秀音楽賞を受賞した。"
+ },
+ {
+  "en": "medal",
+  "pos": "名詞",
+  "ja": "メダル",
+  "def": "A medal is a round metal prize for winning.",
+  "ex": "She has won three gold medals so far.",
+  "exJa": "彼女はこれまでに金メダルを3つ獲得している。"
+ },
+ {
+  "en": "success",
+  "pos": "名詞",
+  "ja": "成功",
+  "def": "Success is getting the result you wanted.",
+  "ex": "The school festival was a great success.",
+  "exJa": "文化祭は大成功だった。"
+ },
+ {
+  "en": "succeed",
+  "pos": "動詞",
+  "ja": "成功する",
+  "def": "To succeed means to do what you tried to do.",
+  "ex": "He succeeded in passing the exam.",
+  "exJa": "彼は試験に合格することに成功した。"
+ },
+ {
+  "en": "fail",
+  "pos": "動詞",
+  "ja": "失敗する、不合格になる",
+  "def": "To fail means to not do what you tried to do.",
+  "ex": "He failed the test because he didn't study.",
+  "exJa": "彼は勉強しなかったのでテストに落ちた。"
+ },
+ {
+  "en": "effort",
+  "pos": "名詞",
+  "ja": "努力",
+  "def": "Effort is hard work to do something.",
+  "ex": "Thanks to your efforts, we won the game.",
+  "exJa": "あなたの努力のおかげで、私たちは試合に勝った。"
+ },
+ {
+  "en": "opportunity",
+  "pos": "名詞",
+  "ja": "機会",
+  "def": "An opportunity is a good chance to do something.",
+  "ex": "I had an opportunity to talk with a famous singer.",
+  "exJa": "私は有名な歌手と話す機会があった。"
+ },
+ {
+  "en": "audience",
+  "pos": "名詞",
+  "ja": "聴衆、観客",
+  "def": "An audience is the people watching or listening to a show.",
+  "ex": "The audience clapped loudly after the concert.",
+  "exJa": "コンサートの後、観客は大きな拍手をした。"
+ },
+ {
+  "en": "exhibition",
+  "pos": "名詞",
+  "ja": "展覧会、展示",
+  "def": "An exhibition is a show of art or other things.",
+  "ex": "We went to see an exhibition of old photos.",
+  "exJa": "私たちは古い写真の展覧会を見に行った。"
+ },
+ {
+  "en": "gallery",
+  "pos": "名詞",
+  "ja": "美術館、画廊",
+  "def": "A gallery is a place where people can see art.",
+  "ex": "Her paintings are shown in a small gallery.",
+  "exJa": "彼女の絵は小さな画廊で展示されている。"
+ },
+ {
+  "en": "scene",
+  "pos": "名詞",
+  "ja": "場面、光景",
+  "def": "A scene is one part of a movie, play, or story.",
+  "ex": "The last scene of the movie made me cry.",
+  "exJa": "その映画の最後の場面で私は泣いた。"
+ },
+ {
+  "en": "celebrate",
+  "pos": "動詞",
+  "ja": "祝う",
+  "def": "To celebrate means to have a party for a special day.",
+  "ex": "We celebrated my grandmother's 80th birthday.",
+  "exJa": "私たちは祖母の80歳の誕生日を祝った。"
+ },
+ {
+  "en": "allow",
+  "pos": "動詞",
+  "ja": "許す、許可する",
+  "def": "To allow means to let someone do something.",
+  "ex": "Students are not allowed to use phones in class.",
+  "exJa": "生徒は授業中に電話を使うことを許されていない。"
+ },
+ {
+  "en": "accept",
+  "pos": "動詞",
+  "ja": "受け入れる、受け取る",
+  "def": "To accept means to take something or say yes to it.",
+  "ex": "She accepted his invitation to dinner.",
+  "exJa": "彼女は彼の夕食の招待を受けた。"
+ },
+ {
+  "en": "refuse",
+  "pos": "動詞",
+  "ja": "断る、拒む",
+  "def": "To refuse means to say no to something.",
+  "ex": "He refused to answer the question.",
+  "exJa": "彼はその質問に答えるのを拒んだ。"
+ },
+ {
+  "en": "forgive",
+  "pos": "動詞",
+  "ja": "許す",
+  "def": "To forgive means to stop being angry with someone.",
+  "ex": "Please forgive me for breaking your cup.",
+  "exJa": "あなたのカップを割ってしまったことを許してください。"
+ },
+ {
+  "en": "promise",
+  "pos": "動詞",
+  "ja": "約束する",
+  "def": "To promise means to say you will surely do something.",
+  "ex": "I promise to call you tonight.",
+  "exJa": "今夜あなたに電話すると約束します。"
+ },
+ {
+  "en": "disagree",
+  "pos": "動詞",
+  "ja": "反対する、意見が合わない",
+  "def": "To disagree means to have a different opinion.",
+  "ex": "I disagree with you on this point.",
+  "exJa": "この点については私はあなたと意見が違う。"
+ },
+ {
+  "en": "argue",
+  "pos": "動詞",
+  "ja": "言い争う、主張する",
+  "def": "To argue means to speak angrily with someone who thinks differently.",
+  "ex": "My brother and I often argue about small things.",
+  "exJa": "兄と私はよくささいなことで言い争う。"
+ },
+ {
+  "en": "repeat",
+  "pos": "動詞",
+  "ja": "繰り返す",
+  "def": "To repeat means to say or do something again.",
+  "ex": "Could you repeat that, please?",
+  "exJa": "もう一度言っていただけますか。"
+ },
+ {
+  "en": "continue",
+  "pos": "動詞",
+  "ja": "続ける、続く",
+  "def": "To continue means to keep doing something.",
+  "ex": "The rain continued for three days.",
+  "exJa": "雨は3日間降り続いた。"
+ },
+ {
+  "en": "remain",
+  "pos": "動詞",
+  "ja": "残る、とどまる",
+  "def": "To remain means to stay in the same place or state.",
+  "ex": "Please remain in your seats until the bus stops.",
+  "exJa": "バスが止まるまで席に座ったままでいてください。"
+ },
+ {
+  "en": "appear",
+  "pos": "動詞",
+  "ja": "現れる、思われる",
+  "def": "To appear means to come into sight.",
+  "ex": "A rainbow appeared after the rain.",
+  "exJa": "雨の後に虹が現れた。"
+ },
+ {
+  "en": "company",
+  "pos": "名詞",
+  "ja": "会社",
+  "def": "A company is a business that makes or sells things.",
+  "ex": "My father works for a car company.",
+  "exJa": "父は自動車会社で働いている。"
+ },
+ {
+  "en": "business",
+  "pos": "名詞",
+  "ja": "商売、事業",
+  "def": "Business is the work of buying and selling things.",
+  "ex": "He started his own business at the age of thirty.",
+  "exJa": "彼は30歳で自分の事業を始めた。"
+ },
+ {
+  "en": "customer",
+  "pos": "名詞",
+  "ja": "客、顧客",
+  "def": "A customer is a person who buys things at a store.",
+  "ex": "The shop was full of customers on Sunday.",
+  "exJa": "日曜日、その店は客でいっぱいだった。"
+ },
+ {
+  "en": "product",
+  "pos": "名詞",
+  "ja": "製品、商品",
+  "def": "A product is something that is made to be sold.",
+  "ex": "This company's products are sold all over the world.",
+  "exJa": "この会社の製品は世界中で売られている。"
+ },
+ {
+  "en": "service",
+  "pos": "名詞",
+  "ja": "サービス、業務",
+  "def": "Service is the help given to customers in a store.",
+  "ex": "The service at this restaurant is very good.",
+  "exJa": "このレストランのサービスはとてもよい。"
+ },
+ {
+  "en": "price",
+  "pos": "名詞",
+  "ja": "値段、価格",
+  "def": "The price is how much money you pay for something.",
+  "ex": "The price of vegetables has gone up recently.",
+  "exJa": "最近、野菜の値段が上がった。"
+ },
+ {
+  "en": "employee",
+  "pos": "名詞",
+  "ja": "従業員、社員",
+  "def": "An employee is a person who works for a company.",
+  "ex": "This company has about five hundred employees.",
+  "exJa": "この会社には約500人の社員がいる。"
+ },
+ {
+  "en": "salary",
+  "pos": "名詞",
+  "ja": "給料",
+  "def": "A salary is money you get every month for your work.",
+  "ex": "He is happy with his new salary.",
+  "exJa": "彼は新しい給料に満足している。"
+ },
+ {
+  "en": "career",
+  "pos": "名詞",
+  "ja": "職業、経歴",
+  "def": "A career is the job you do for a long time.",
+  "ex": "She chose a career in medicine.",
+  "exJa": "彼女は医療の仕事を職業に選んだ。"
+ },
+ {
+  "en": "interview",
+  "pos": "名詞",
+  "ja": "面接、インタビュー",
+  "def": "An interview is a meeting where someone asks you questions.",
+  "ex": "I have a job interview tomorrow morning.",
+  "exJa": "私は明日の朝、就職の面接がある。"
+ },
+ {
+  "en": "project",
+  "pos": "名詞",
+  "ja": "計画、プロジェクト",
+  "def": "A project is a planned piece of work.",
+  "ex": "Our class is working on a project about local history.",
+  "exJa": "私たちのクラスは地元の歴史についての課題に取り組んでいる。"
+ },
+ {
+  "en": "earn",
+  "pos": "動詞",
+  "ja": "稼ぐ、得る",
+  "def": "To earn means to get money for your work.",
+  "ex": "She earns money by teaching piano.",
+  "exJa": "彼女はピアノを教えてお金を稼いでいる。"
+ },
+ {
+  "en": "deliver",
+  "pos": "動詞",
+  "ja": "配達する、届ける",
+  "def": "To deliver means to take things to a person or place.",
+  "ex": "The pizza was delivered in twenty minutes.",
+  "exJa": "ピザは20分で配達された。"
+ },
+ {
+  "en": "manage",
+  "pos": "動詞",
+  "ja": "管理する、経営する",
+  "def": "To manage means to be in charge of a business or group.",
+  "ex": "My aunt manages a small hotel by the sea.",
+  "exJa": "おばは海辺の小さなホテルを経営している。"
+ },
+ {
+  "en": "lead",
+  "pos": "動詞",
+  "ja": "導く、率いる",
+  "def": "To lead means to go first and show the way.",
+  "ex": "The captain led his team to victory.",
+  "exJa": "キャプテンはチームを勝利に導いた。"
+ },
+ {
+  "en": "control",
+  "pos": "動詞",
+  "ja": "管理する、操作する",
+  "def": "To control means to make something do what you want.",
+  "ex": "This robot is controlled by a smartphone.",
+  "exJa": "このロボットはスマートフォンで操作される。"
+ },
+ {
+  "en": "hire",
+  "pos": "動詞",
+  "ja": "雇う",
+  "def": "To hire means to give someone a job.",
+  "ex": "The shop hired three new workers last month.",
+  "exJa": "その店は先月、新しい従業員を3人雇った。"
+ },
+ {
+  "en": "retire",
+  "pos": "動詞",
+  "ja": "退職する、引退する",
+  "def": "To retire means to stop working because you are old.",
+  "ex": "My grandfather retired at the age of sixty-five.",
+  "exJa": "祖父は65歳で退職した。"
+ },
+ {
+  "en": "produce",
+  "pos": "動詞",
+  "ja": "生産する、生み出す",
+  "def": "To produce means to make or grow something.",
+  "ex": "This area produces a lot of rice.",
+  "exJa": "この地域はたくさんの米を生産している。"
+ },
+ {
+  "en": "create",
+  "pos": "動詞",
+  "ja": "創造する、作り出す",
+  "def": "To create means to make something new.",
+  "ex": "The artist created a huge picture on the wall.",
+  "exJa": "その画家は壁に巨大な絵を描き上げた。"
+ },
+ {
+  "en": "design",
+  "pos": "動詞",
+  "ja": "設計する、デザインする",
+  "def": "To design means to draw a plan for making something.",
+  "ex": "This building was designed by a famous artist.",
+  "exJa": "この建物は有名な芸術家によって設計された。"
+ },
+ {
+  "en": "develop",
+  "pos": "動詞",
+  "ja": "発達させる、開発する",
+  "def": "To develop means to grow or make something better.",
+  "ex": "The company is developing a new type of car.",
+  "exJa": "その会社は新しい型の車を開発している。"
+ },
+ {
+  "en": "publish",
+  "pos": "動詞",
+  "ja": "出版する",
+  "def": "To publish means to print and sell a book or magazine.",
+  "ex": "Her first book was published last year.",
+  "exJa": "彼女の最初の本は去年出版された。"
+ },
+ {
+  "en": "exchange",
+  "pos": "動詞",
+  "ja": "交換する",
+  "def": "To exchange means to give something and get something back.",
+  "ex": "Let's exchange email addresses.",
+  "exJa": "メールアドレスを交換しよう。"
+ },
+ {
+  "en": "replace",
+  "pos": "動詞",
+  "ja": "取り替える",
+  "def": "To replace means to put a new thing where an old one was.",
+  "ex": "We need to replace the old battery.",
+  "exJa": "古い電池を取り替える必要がある。"
+ },
+ {
+  "en": "repair",
+  "pos": "動詞",
+  "ja": "修理する",
+  "def": "To repair means to fix something that is broken.",
+  "ex": "I had my bike repaired at the shop.",
+  "exJa": "私は店で自転車を修理してもらった。"
+ },
+ {
+  "en": "connect",
+  "pos": "動詞",
+  "ja": "つなぐ、接続する",
+  "def": "To connect means to join two things together.",
+  "ex": "The two towns are connected by a long bridge.",
+  "exJa": "その2つの町は長い橋で結ばれている。"
+ },
+ {
+  "en": "contain",
+  "pos": "動詞",
+  "ja": "含む",
+  "def": "To contain means to have something inside.",
+  "ex": "This drink contains a lot of sugar.",
+  "exJa": "この飲み物には砂糖がたくさん含まれている。"
+ },
+ {
+  "en": "measure",
+  "pos": "動詞",
+  "ja": "測る",
+  "def": "To measure means to find the size or amount of something.",
+  "ex": "The nurse measured my height and weight.",
+  "exJa": "看護師が私の身長と体重を測った。"
+ },
+ {
+  "en": "cause",
+  "pos": "動詞",
+  "ja": "引き起こす",
+  "def": "To cause something means to make it happen.",
+  "ex": "Strong winds caused damage to many houses.",
+  "exJa": "強風が多くの家に被害をもたらした。"
+ },
+ {
+  "en": "affect",
+  "pos": "動詞",
+  "ja": "影響を与える",
+  "def": "To affect means to change or have an effect on something.",
+  "ex": "Lack of sleep can affect your health.",
+  "exJa": "睡眠不足は健康に影響を与えることがある。"
+ },
+ {
+  "en": "influence",
+  "pos": "名詞",
+  "ja": "影響、影響力",
+  "def": "Influence is the power to change what people do or think.",
+  "ex": "My teacher had a big influence on my life.",
+  "exJa": "先生は私の人生に大きな影響を与えた。"
+ },
+ {
+  "en": "solve",
+  "pos": "動詞",
+  "ja": "解決する、解く",
+  "def": "To solve means to find the answer to a problem.",
+  "ex": "Nobody could solve this difficult puzzle.",
+  "exJa": "この難しいパズルを解ける人は誰もいなかった。"
+ },
+ {
+  "en": "reach",
+  "pos": "動詞",
+  "ja": "着く、届く",
+  "def": "To reach means to arrive at a place.",
+  "ex": "We reached the top of the mountain at noon.",
+  "exJa": "私たちは正午に山頂に着いた。"
+ },
+ {
+  "en": "search",
+  "pos": "動詞",
+  "ja": "探す、捜索する",
+  "def": "To search means to look carefully for something.",
+  "ex": "They searched the whole house for the lost key.",
+  "exJa": "彼らはなくした鍵を探して家中をさがした。"
+ },
+ {
+  "en": "explore",
+  "pos": "動詞",
+  "ja": "探検する、調べる",
+  "def": "To explore means to travel around a place to learn about it.",
+  "ex": "We spent the day exploring the old town.",
+  "exJa": "私たちはその古い町を探索して一日を過ごした。"
+ },
+ {
+  "en": "escape",
+  "pos": "動詞",
+  "ja": "逃げる、脱出する",
+  "def": "To escape means to get away from a place or danger.",
+  "ex": "The bird escaped from its cage.",
+  "exJa": "その鳥はかごから逃げ出した。"
+ },
+ {
+  "en": "raise",
+  "pos": "動詞",
+  "ja": "上げる、育てる",
+  "def": "To raise means to lift something up, or to bring up children.",
+  "ex": "Raise your hand if you know the answer.",
+  "exJa": "答えがわかったら手を挙げなさい。"
+ },
+ {
+  "en": "feed",
+  "pos": "動詞",
+  "ja": "えさをやる、食べ物を与える",
+  "def": "To feed means to give food to a person or animal.",
+  "ex": "Don't forget to feed the cat.",
+  "exJa": "ねこにえさをやるのを忘れないでね。"
+ },
+ {
+  "en": "serve",
+  "pos": "動詞",
+  "ja": "料理を出す、仕える",
+  "def": "To serve means to give food or drinks to people.",
+  "ex": "Lunch is served from twelve to two.",
+  "exJa": "昼食は12時から2時まで出されます。"
+ },
+ {
+  "en": "mix",
+  "pos": "動詞",
+  "ja": "混ぜる",
+  "def": "To mix means to put different things together.",
+  "ex": "Mix the eggs and sugar in a bowl.",
+  "exJa": "ボウルの中で卵と砂糖を混ぜなさい。"
+ },
+ {
+  "en": "wrap",
+  "pos": "動詞",
+  "ja": "包む",
+  "def": "To wrap means to cover something with paper or cloth.",
+  "ex": "She wrapped the present in pretty paper.",
+  "exJa": "彼女はプレゼントをきれいな紙で包んだ。"
+ },
+ {
+  "en": "journey",
+  "pos": "名詞",
+  "ja": "旅、旅行",
+  "def": "A journey is a trip from one place to another.",
+  "ex": "It was a long journey by train.",
+  "exJa": "それは列車での長い旅だった。"
+ },
+ {
+  "en": "passenger",
+  "pos": "名詞",
+  "ja": "乗客",
+  "def": "A passenger is a person traveling in a car, bus, or plane.",
+  "ex": "All passengers must wear seat belts.",
+  "exJa": "乗客は全員シートベルトを締めなければならない。"
+ },
+ {
+  "en": "flight",
+  "pos": "名詞",
+  "ja": "便、飛行",
+  "def": "A flight is a trip on a plane.",
+  "ex": "Our flight was delayed because of the snow.",
+  "exJa": "私たちの便は雪のために遅れた。"
+ },
+ {
+  "en": "passport",
+  "pos": "名詞",
+  "ja": "パスポート、旅券",
+  "def": "A passport is a document you need to visit other countries.",
+  "ex": "You need a passport to travel abroad.",
+  "exJa": "海外旅行をするにはパスポートが必要だ。"
+ },
+ {
+  "en": "destination",
+  "pos": "名詞",
+  "ja": "目的地、行き先",
+  "def": "A destination is the place you are going to.",
+  "ex": "We finally arrived at our destination after six hours.",
+  "exJa": "私たちは6時間後にようやく目的地に着いた。"
+ },
+ {
+  "en": "tourist",
+  "pos": "名詞",
+  "ja": "観光客",
+  "def": "A tourist is a person who travels for fun.",
+  "ex": "This temple is visited by many tourists every year.",
+  "exJa": "この寺には毎年多くの観光客が訪れる。"
+ },
+ {
+  "en": "reservation",
+  "pos": "名詞",
+  "ja": "予約",
+  "def": "A reservation is asking a hotel or shop to keep a place for you.",
+  "ex": "I'd like to make a reservation for two people.",
+  "exJa": "2名で予約をしたいのですが。"
+ },
+ {
+  "en": "luggage",
+  "pos": "名詞",
+  "ja": "手荷物",
+  "def": "Luggage is the bags you take on a trip.",
+  "ex": "How much luggage can I take on the plane?",
+  "exJa": "飛行機にはどのくらいの手荷物を持ち込めますか。"
+ },
+ {
+  "en": "crowd",
+  "pos": "名詞",
+  "ja": "群衆、人混み",
+  "def": "A crowd is a large group of people in one place.",
+  "ex": "There was a big crowd at the station.",
+  "exJa": "駅には大勢の人がいた。"
+ },
+ {
+  "en": "crowded",
+  "pos": "形容詞",
+  "ja": "混雑した",
+  "def": "Crowded means full of people.",
+  "ex": "The train was so crowded that I couldn't sit down.",
+  "exJa": "電車はとても混んでいたので座れなかった。"
+ },
+ {
+  "en": "distance",
+  "pos": "名詞",
+  "ja": "距離",
+  "def": "Distance is how far it is between two places.",
+  "ex": "What is the distance from here to the airport?",
+  "exJa": "ここから空港までの距離はどれくらいですか。"
+ },
+ {
+  "en": "direction",
+  "pos": "名詞",
+  "ja": "方向、指示",
+  "def": "A direction is the way that someone or something goes.",
+  "ex": "I think we are going in the wrong direction.",
+  "exJa": "私たちは間違った方向に進んでいると思う。"
+ },
+ {
+  "en": "host",
+  "pos": "名詞",
+  "ja": "主人、主催者",
+  "def": "A host is a person who invites guests.",
+  "ex": "I stayed with a kind host family during my homestay.",
+  "exJa": "私はホームステイ中、親切なホストファミリーの家に滞在した。"
+ },
+ {
+  "en": "ingredient",
+  "pos": "名詞",
+  "ja": "材料、原料",
+  "def": "An ingredient is one of the foods used to make a dish.",
+  "ex": "What ingredients do I need to make this cake?",
+  "exJa": "このケーキを作るにはどんな材料が必要ですか。"
+ },
+ {
+  "en": "flavor",
+  "pos": "名詞",
+  "ja": "味、風味",
+  "def": "Flavor is the taste of food or drink.",
+  "ex": "Which flavor of ice cream do you like best?",
+  "exJa": "アイスクリームはどの味がいちばん好きですか。"
+ },
+ {
+  "en": "convenient",
+  "pos": "形容詞",
+  "ja": "便利な、都合のよい",
+  "def": "Convenient means easy and useful for you.",
+  "ex": "This hotel is convenient because it is near the station.",
+  "exJa": "このホテルは駅に近いので便利だ。"
+ },
+ {
+  "en": "comfortable",
+  "pos": "形容詞",
+  "ja": "快適な、心地よい",
+  "def": "Comfortable means making you feel relaxed and good.",
+  "ex": "These shoes are very comfortable to walk in.",
+  "exJa": "この靴はとても歩きやすい。"
+ },
+ {
+  "en": "device",
+  "pos": "名詞",
+  "ja": "装置、機器",
+  "def": "A device is a machine or tool made for a special use.",
+  "ex": "This small device tells you how far you have walked.",
+  "exJa": "この小さな機器は、あなたがどれだけ歩いたかを教えてくれる。"
+ },
+ {
+  "en": "robot",
+  "pos": "名詞",
+  "ja": "ロボット",
+  "def": "A robot is a machine that can move and do jobs.",
+  "ex": "Robots that can talk with people are becoming popular.",
+  "exJa": "人と話せるロボットが人気になってきている。"
+ },
+ {
+  "en": "internet",
+  "pos": "名詞",
+  "ja": "インターネット",
+  "def": "The internet connects computers around the world.",
+  "ex": "I often use the internet to look up words.",
+  "exJa": "私は単語を調べるのによくインターネットを使う。"
+ },
+ {
+  "en": "smartphone",
+  "pos": "名詞",
+  "ja": "スマートフォン",
+  "def": "A smartphone is a phone that works like a small computer.",
+  "ex": "Almost all high school students have smartphones now.",
+  "exJa": "今ではほとんどすべての高校生がスマートフォンを持っている。"
+ },
+ {
+  "en": "invention",
+  "pos": "名詞",
+  "ja": "発明、発明品",
+  "def": "An invention is a new thing that someone has made.",
+  "ex": "The telephone was a great invention.",
+  "exJa": "電話はすばらしい発明だった。"
+ },
+ {
+  "en": "invent",
+  "pos": "動詞",
+  "ja": "発明する",
+  "def": "To invent means to make something new for the first time.",
+  "ex": "Who invented the airplane?",
+  "exJa": "飛行機を発明したのは誰ですか。"
+ },
+ {
+  "en": "inventor",
+  "pos": "名詞",
+  "ja": "発明家",
+  "def": "An inventor is a person who makes new things.",
+  "ex": "The inventor got the idea while taking a walk.",
+  "exJa": "その発明家は散歩中にそのアイデアを思いついた。"
+ },
+ {
+  "en": "experiment",
+  "pos": "名詞",
+  "ja": "実験",
+  "def": "An experiment is a test to find out something new.",
+  "ex": "We did an interesting experiment in science class.",
+  "exJa": "私たちは理科の授業で面白い実験をした。"
+ },
+ {
+  "en": "discovery",
+  "pos": "名詞",
+  "ja": "発見",
+  "def": "A discovery is finding something for the first time.",
+  "ex": "The discovery of a new star surprised everyone.",
+  "exJa": "新しい星の発見はみんなを驚かせた。"
+ },
+ {
+  "en": "universe",
+  "pos": "名詞",
+  "ja": "宇宙",
+  "def": "The universe is all of space, with all stars and planets.",
+  "ex": "There are many stars in the universe that we cannot see.",
+  "exJa": "宇宙には私たちが見ることのできない星がたくさんある。"
+ },
+ {
+  "en": "electric",
+  "pos": "形容詞",
+  "ja": "電気の、電動の",
+  "def": "Electric means working with power from a battery or a power line.",
+  "ex": "I'm thinking of buying an electric bike.",
+  "exJa": "私は電動自転車を買おうかと考えている。"
+ },
+ {
+  "en": "digital",
+  "pos": "形容詞",
+  "ja": "デジタルの",
+  "def": "Digital means using computers to keep and show information.",
+  "ex": "I take pictures with a digital camera.",
+  "exJa": "私はデジタルカメラで写真を撮る。"
+ },
+ {
+  "en": "modern",
+  "pos": "形容詞",
+  "ja": "現代の、最新の",
+  "def": "Modern means new and of the present time.",
+  "ex": "This city has many modern buildings.",
+  "exJa": "この都市には現代的な建物がたくさんある。"
+ },
+ {
+  "en": "ancient",
+  "pos": "形容詞",
+  "ja": "古代の、大昔の",
+  "def": "Ancient means very, very old.",
+  "ex": "We visited an ancient temple built over a thousand years ago.",
+  "exJa": "私たちは千年以上前に建てられた古代の寺を訪れた。"
+ },
+ {
+  "en": "traditional",
+  "pos": "形容詞",
+  "ja": "伝統的な",
+  "def": "Traditional means done the same way for a long time.",
+  "ex": "She wore a traditional kimono at the festival.",
+  "exJa": "彼女は祭りで伝統的な着物を着た。"
+ },
+ {
+  "en": "excellent",
+  "pos": "形容詞",
+  "ja": "優れた、すばらしい",
+  "def": "Excellent means very, very good.",
+  "ex": "Your speech was excellent.",
+  "exJa": "あなたのスピーチはすばらしかった。"
+ },
+ {
+  "en": "amazing",
+  "pos": "形容詞",
+  "ja": "驚くべき、すごい",
+  "def": "Amazing means very surprising and wonderful.",
+  "ex": "The view from the top was amazing.",
+  "exJa": "頂上からの眺めはすばらしかった。"
+ },
+ {
+  "en": "huge",
+  "pos": "形容詞",
+  "ja": "巨大な",
+  "def": "Huge means very big.",
+  "ex": "A huge fish was caught in the lake.",
+  "exJa": "その湖で巨大な魚が釣れた。"
+ },
+ {
+  "en": "tiny",
+  "pos": "形容詞",
+  "ja": "とても小さい",
+  "def": "Tiny means very small.",
+  "ex": "A tiny bird was singing in the tree.",
+  "exJa": "小さな鳥が木の上で歌っていた。"
+ },
+ {
+  "en": "wide",
+  "pos": "形容詞",
+  "ja": "広い、幅の広い",
+  "def": "Wide means large from one side to the other.",
+  "ex": "The river is about fifty meters wide.",
+  "exJa": "その川は幅が約50メートルある。"
+ },
+ {
+  "en": "narrow",
+  "pos": "形容詞",
+  "ja": "狭い、細い",
+  "def": "Narrow means small from one side to the other.",
+  "ex": "Be careful when you drive on this narrow road.",
+  "exJa": "この狭い道を運転するときは気をつけて。"
+ },
+ {
+  "en": "deep",
+  "pos": "形容詞",
+  "ja": "深い",
+  "def": "Deep means going far down from the top.",
+  "ex": "The lake is so deep that you can't see the bottom.",
+  "exJa": "その湖はとても深いので底が見えない。"
+ },
+ {
+  "en": "noisy",
+  "pos": "形容詞",
+  "ja": "騒がしい、うるさい",
+  "def": "Noisy means making a lot of loud sounds.",
+  "ex": "It was too noisy to study in the classroom.",
+  "exJa": "教室はうるさすぎて勉強できなかった。"
+ },
+ {
+  "en": "valuable",
+  "pos": "形容詞",
+  "ja": "高価な、貴重な",
+  "def": "Valuable means worth a lot of money or very useful.",
+  "ex": "Time is more valuable than money.",
+  "exJa": "時間はお金より貴重だ。"
+ },
+ {
+  "en": "helpful",
+  "pos": "形容詞",
+  "ja": "助けになる、親切な",
+  "def": "Helpful means giving help to others.",
+  "ex": "The staff at the hotel were very helpful.",
+  "exJa": "そのホテルのスタッフはとても親切だった。"
+ },
+ {
+  "en": "effective",
+  "pos": "形容詞",
+  "ja": "効果的な",
+  "def": "Effective means working well to get the result you want.",
+  "ex": "Reading aloud is an effective way to learn English.",
+  "exJa": "音読は英語を学ぶ効果的な方法だ。"
+ },
+ {
+  "en": "independent",
+  "pos": "形容詞",
+  "ja": "自立した、独立した",
+  "def": "Independent means not needing help from others.",
+  "ex": "She became independent after she started working.",
+  "exJa": "彼女は働き始めてから自立した。"
+ },
+ {
+  "en": "responsible",
+  "pos": "形容詞",
+  "ja": "責任のある",
+  "def": "Responsible means having the job of taking care of something.",
+  "ex": "Who is responsible for feeding the fish?",
+  "exJa": "魚にえさをやる係は誰ですか。"
+ },
+ {
+  "en": "active",
+  "pos": "形容詞",
+  "ja": "活動的な、積極的な",
+  "def": "Active means busy and moving a lot.",
+  "ex": "My grandmother is still active at the age of eighty.",
+  "exJa": "祖母は80歳になってもまだ活動的だ。"
+ },
+ {
+  "en": "positive",
+  "pos": "形容詞",
+  "ja": "前向きな、肯定的な",
+  "def": "Positive means hopeful and thinking about good things.",
+  "ex": "Try to keep a positive attitude.",
+  "exJa": "前向きな態度を保つようにしなさい。"
+ },
+ {
+  "en": "negative",
+  "pos": "形容詞",
+  "ja": "否定的な、悪い",
+  "def": "Negative means bad, or thinking about bad things.",
+  "ex": "Using phones late at night can have negative effects on sleep.",
+  "exJa": "夜遅くに電話を使うと睡眠に悪い影響が出ることがある。"
+ },
+ {
+  "en": "major",
+  "pos": "形容詞",
+  "ja": "主要な、大きな",
+  "def": "Major means very important or big.",
+  "ex": "Traffic is a major problem in big cities.",
+  "exJa": "交通は大都市の大きな問題だ。"
+ },
+ {
+  "en": "recent",
+  "pos": "形容詞",
+  "ja": "最近の",
+  "def": "Recent means happening a short time ago.",
+  "ex": "Prices have gone up in recent years.",
+  "exJa": "ここ数年で物価が上がった。"
+ },
+ {
+  "en": "current",
+  "pos": "形容詞",
+  "ja": "現在の",
+  "def": "Current means happening now.",
+  "ex": "What is the current temperature outside?",
+  "exJa": "外の現在の気温は何度ですか。"
+ },
+ {
+  "en": "ordinary",
+  "pos": "形容詞",
+  "ja": "普通の、平凡な",
+  "def": "Ordinary means usual and not special.",
+  "ex": "It was just an ordinary day at school.",
+  "exJa": "それは学校でのただの普通の一日だった。"
+ },
+ {
+  "en": "certain",
+  "pos": "形容詞",
+  "ja": "確かな、確信して",
+  "def": "Certain means sure, with no doubt.",
+  "ex": "I am certain that she will pass the exam.",
+  "exJa": "彼女はきっと試験に合格すると私は確信している。"
+ },
+ {
+  "en": "clear",
+  "pos": "形容詞",
+  "ja": "明らかな、晴れた",
+  "def": "Clear means easy to see or understand.",
+  "ex": "The teacher's explanation was very clear.",
+  "exJa": "先生の説明はとてもわかりやすかった。"
+ },
+ {
+  "en": "correct",
+  "pos": "形容詞",
+  "ja": "正しい",
+  "def": "Correct means right, with no mistakes.",
+  "ex": "Choose the correct answer from the four choices.",
+  "exJa": "4つの選択肢から正しい答えを選びなさい。"
+ },
+ {
+  "en": "regular",
+  "pos": "形容詞",
+  "ja": "規則正しい、定期的な",
+  "def": "Regular means happening at the same time again and again.",
+  "ex": "Regular exercise keeps your body strong.",
+  "exJa": "定期的な運動は体を丈夫に保つ。"
+ },
+ {
+  "en": "daily",
+  "pos": "形容詞",
+  "ja": "毎日の、日常の",
+  "def": "Daily means happening every day.",
+  "ex": "Smartphones are now a part of our daily lives.",
+  "exJa": "スマートフォンは今や私たちの日常生活の一部だ。"
+ },
+ {
+  "en": "average",
+  "pos": "名詞",
+  "ja": "平均",
+  "def": "The average is the usual or middle amount.",
+  "ex": "My test score was above the class average.",
+  "exJa": "私のテストの点数はクラスの平均より上だった。"
+ },
+ {
+  "en": "whole",
+  "pos": "形容詞",
+  "ja": "全体の、全部の",
+  "def": "Whole means all of something.",
+  "ex": "I spent the whole day cleaning my room.",
+  "exJa": "私は一日中部屋の掃除をして過ごした。"
+ },
+ {
+  "en": "several",
+  "pos": "形容詞",
+  "ja": "いくつかの",
+  "def": "Several means more than two but not many.",
+  "ex": "I have read this book several times.",
+  "exJa": "私はこの本を何度か読んだことがある。"
+ },
+ {
+  "en": "familiar",
+  "pos": "形容詞",
+  "ja": "よく知っている、なじみのある",
+  "def": "Familiar means known to you because you have seen it before.",
+  "ex": "This song sounds familiar to me.",
+  "exJa": "この歌は聞き覚えがある。"
+ },
+ {
+  "en": "similar",
+  "pos": "形容詞",
+  "ja": "似ている",
+  "def": "Similar means almost the same.",
+  "ex": "My bag is similar to yours.",
+  "exJa": "私のかばんはあなたのものと似ている。"
+ },
+ {
+  "en": "common",
+  "pos": "形容詞",
+  "ja": "よくある、共通の",
+  "def": "Common means happening often or shared by many.",
+  "ex": "It is common for students to have smartphones now.",
+  "exJa": "今では学生がスマートフォンを持つのはよくあることだ。"
+ },
+ {
+  "en": "rare",
+  "pos": "形容詞",
+  "ja": "まれな、珍しい",
+  "def": "Rare means not seen or found very often.",
+  "ex": "This rare bird is protected by law.",
+  "exJa": "この珍しい鳥は法律で保護されている。"
+ },
+ {
+  "en": "unique",
+  "pos": "形容詞",
+  "ja": "独特な、唯一の",
+  "def": "Unique means different from everything else.",
+  "ex": "Each person has a unique way of thinking.",
+  "exJa": "人はそれぞれ独自の考え方を持っている。"
+ },
+ {
+  "en": "possible",
+  "pos": "形容詞",
+  "ja": "可能な",
+  "def": "Possible means able to happen or be done.",
+  "ex": "Is it possible to finish this work by tomorrow?",
+  "exJa": "明日までにこの仕事を終えることは可能ですか。"
+ },
+ {
+  "en": "impossible",
+  "pos": "形容詞",
+  "ja": "不可能な",
+  "def": "Impossible means not able to happen or be done.",
+  "ex": "It is impossible to see the whole museum in one day.",
+  "exJa": "1日で博物館全体を見るのは不可能だ。"
+ },
+ {
+  "en": "personal",
+  "pos": "形容詞",
+  "ja": "個人的な",
+  "def": "Personal means about one person and their own life.",
+  "ex": "Please don't ask personal questions.",
+  "exJa": "個人的な質問はしないでください。"
+ },
+ {
+  "en": "amount",
+  "pos": "名詞",
+  "ja": "量、額",
+  "def": "An amount is how much of something there is.",
+  "ex": "Babies need a large amount of sleep.",
+  "exJa": "赤ちゃんはたくさんの睡眠が必要だ。"
+ },
+ {
+  "en": "actually",
+  "pos": "副詞",
+  "ja": "実際に、実は",
+  "def": "Actually means really, or in fact.",
+  "ex": "He looks young, but he is actually fifty.",
+  "exJa": "彼は若く見えるが、実は50歳だ。"
+ },
+ {
+  "en": "perhaps",
+  "pos": "副詞",
+  "ja": "もしかすると、たぶん",
+  "def": "Perhaps means maybe.",
+  "ex": "Perhaps she has already gone home.",
+  "exJa": "もしかすると彼女はもう家に帰ったのかもしれない。"
+ },
+ {
+  "en": "nearly",
+  "pos": "副詞",
+  "ja": "ほとんど、もう少しで",
+  "def": "Nearly means almost.",
+  "ex": "It's nearly time for dinner.",
+  "exJa": "もうすぐ夕食の時間だ。"
+ },
+ {
+  "en": "though",
+  "pos": "接続詞",
+  "ja": "けれども",
+  "def": "Though is used to show that two ideas are different.",
+  "ex": "Though it was cold, the children played outside.",
+  "exJa": "寒かったけれども、子どもたちは外で遊んだ。"
+ },
+ {
+  "en": "although",
+  "pos": "接続詞",
+  "ja": "にもかかわらず、けれども",
+  "def": "Although means even though something is true.",
+  "ex": "Although he was tired, he finished his homework.",
+  "exJa": "彼は疲れていたにもかかわらず、宿題を終えた。"
+ },
+ {
+  "en": "unless",
+  "pos": "接続詞",
+  "ja": "しない限り、でなければ",
+  "def": "Unless means if not.",
+  "ex": "You will miss the bus unless you hurry.",
+  "exJa": "急がないとバスに乗り遅れるよ。"
+ },
+ {
+  "en": "whether",
+  "pos": "接続詞",
+  "ja": "かどうか",
+  "def": "Whether is used when there are two possible choices.",
+  "ex": "I don't know whether he will come or not.",
+  "exJa": "彼が来るかどうか私はわからない。"
+ },
+ {
+  "en": "against",
+  "pos": "前置詞",
+  "ja": "反対して、逆らって",
+  "def": "Against means not agreeing with something.",
+  "ex": "Many people are against the new plan.",
+  "exJa": "多くの人がその新しい計画に反対している。"
+ },
+ {
+  "en": "except",
+  "pos": "前置詞",
+  "ja": "以外は、を除いて",
+  "def": "Except means not including.",
+  "ex": "The shop is open every day except Monday.",
+  "exJa": "その店は月曜日以外は毎日開いている。"
+ },
+ {
+  "en": "anymore",
+  "pos": "副詞",
+  "ja": "もはや、これ以上",
+  "def": "Anymore means not now, though it was true before.",
+  "ex": "I don't play the piano anymore.",
+  "exJa": "私はもうピアノを弾かない。"
+ },
+ {
+  "en": "quite",
+  "pos": "副詞",
+  "ja": "かなり、まったく",
+  "def": "Quite means very, or more than a little.",
+  "ex": "The test was quite difficult.",
+  "exJa": "そのテストはかなり難しかった。"
+ },
+ {
+  "en": "exactly",
+  "pos": "副詞",
+  "ja": "正確に、まさに",
+  "def": "Exactly means just right, with no mistake.",
+  "ex": "The train arrived at exactly ten o'clock.",
+  "exJa": "列車はちょうど10時に到着した。"
+ },
+ {
+  "en": "completely",
+  "pos": "副詞",
+  "ja": "完全に",
+  "def": "Completely means in every way.",
+  "ex": "I completely forgot about the meeting.",
+  "exJa": "私は会議のことをすっかり忘れていた。"
+ },
+ {
+  "en": "be proud of",
+  "pos": "熟語",
+  "ja": "誇りに思う",
+  "def": "To be proud of means to feel happy about something good.",
+  "ex": "I am proud of my sister who won the race.",
+  "exJa": "私はレースで優勝した姉を誇りに思う。"
+ },
+ {
+  "en": "get along with",
+  "pos": "熟語",
+  "ja": "仲良くやる",
+  "def": "To get along with means to be friendly with someone.",
+  "ex": "She gets along well with her classmates.",
+  "exJa": "彼女はクラスメートと仲良くやっている。"
+ },
+ {
+  "en": "take part in",
+  "pos": "熟語",
+  "ja": "参加する",
+  "def": "To take part in means to join an activity.",
+  "ex": "Over three hundred runners took part in the race.",
+  "exJa": "300人以上のランナーがそのレースに参加した。"
+ },
+ {
+  "en": "because of",
+  "pos": "熟語",
+  "ja": "が原因で、のために",
+  "def": "Because of tells the reason why something happens.",
+  "ex": "The game was stopped because of the rain.",
+  "exJa": "試合は雨のために中断された。"
+ },
+ {
+  "en": "instead of",
+  "pos": "熟語",
+  "ja": "の代わりに",
+  "def": "Instead of means in place of something else.",
+  "ex": "Let's walk instead of taking a bus.",
+  "exJa": "バスに乗る代わりに歩こう。"
+ },
+ {
+  "en": "thanks to",
+  "pos": "熟語",
+  "ja": "のおかげで",
+  "def": "Thanks to means because of help from someone or something.",
+  "ex": "Thanks to my friends, I enjoyed my school life.",
+  "exJa": "友達のおかげで、私は学校生活を楽しめた。"
+ },
+ {
+  "en": "according to",
+  "pos": "熟語",
+  "ja": "によると",
+  "def": "According to means as said by someone or something.",
+  "ex": "According to the news, it will snow tonight.",
+  "exJa": "ニュースによると、今夜は雪が降るそうだ。"
+ },
+ {
+  "en": "as soon as",
+  "pos": "熟語",
+  "ja": "するとすぐに",
+  "def": "As soon as means right after something happens.",
+  "ex": "Call me as soon as you get home.",
+  "exJa": "家に着いたらすぐに電話して。"
+ },
+ {
+  "en": "come true",
+  "pos": "熟語",
+  "ja": "実現する、かなう",
+  "def": "To come true means to become real.",
+  "ex": "I hope your dream will come true.",
+  "exJa": "あなたの夢がかなうといいですね。"
+ },
+ {
+  "en": "find out",
+  "pos": "熟語",
+  "ja": "わかる、調べて知る",
+  "def": "To find out means to learn something you did not know.",
+  "ex": "Let's find out what time the shop opens.",
+  "exJa": "その店が何時に開くか調べよう。"
+ },
+ {
+  "en": "be covered with",
+  "pos": "熟語",
+  "ja": "覆われている",
+  "def": "To be covered with means to have something all over the top.",
+  "ex": "The mountain was covered with snow.",
+  "exJa": "山は雪で覆われていた。"
+ },
+ {
+  "en": "put off",
+  "pos": "熟語",
+  "ja": "延期する",
+  "def": "To put off means to do something later than planned.",
+  "ex": "The meeting was put off until next week.",
+  "exJa": "会議は来週まで延期された。"
+ },
+ {
+  "en": "run out of",
+  "pos": "熟語",
+  "ja": "使い果たす、切らす",
+  "def": "To run out of means to use all of something.",
+  "ex": "We have run out of milk.",
+  "exJa": "牛乳を切らしてしまった。"
+ },
+ {
+  "en": "depend on",
+  "pos": "熟語",
+  "ja": "頼る、次第である",
+  "def": "To depend on means to need someone or something.",
+  "ex": "Whether we go or not depends on the weather.",
+  "exJa": "行くかどうかは天気次第だ。"
+ },
+ {
+  "en": "be afraid of",
+  "pos": "熟語",
+  "ja": "を怖がる",
+  "def": "To be afraid of means to feel fear about something.",
+  "ex": "My little sister is afraid of dogs.",
+  "exJa": "妹は犬を怖がる。"
+ },
+ {
+  "en": "be different from",
+  "pos": "熟語",
+  "ja": "と異なる",
+  "def": "To be different from means to be not the same as something.",
+  "ex": "My opinion is different from yours.",
+  "exJa": "私の意見はあなたの意見とは違う。"
+ },
+ {
+  "en": "make friends with",
+  "pos": "熟語",
+  "ja": "友達になる",
+  "def": "To make friends with means to become someone's friend.",
+  "ex": "I made friends with a new student in my class.",
+  "exJa": "私はクラスの転入生と友達になった。"
+ },
+ {
+  "en": "by mistake",
+  "pos": "熟語",
+  "ja": "間違って、うっかり",
+  "def": "By mistake means doing something wrong without meaning to.",
+  "ex": "I took my brother's umbrella by mistake.",
+  "exJa": "私は間違えて兄のかさを持ってきてしまった。"
+ },
+ {
+  "en": "on time",
+  "pos": "熟語",
+  "ja": "時間通りに",
+  "def": "On time means at the right time, not late.",
+  "ex": "The bus arrived on time.",
+  "exJa": "バスは時間通りに到着した。"
+ },
+ {
+  "en": "as well as",
+  "pos": "熟語",
+  "ja": "だけでなく、と同様に",
+  "def": "As well as means and also.",
+  "ex": "She speaks French as well as English.",
+  "exJa": "彼女は英語だけでなくフランス語も話す。"
+ },
+ {
+  "en": "more and more",
+  "pos": "熟語",
+  "ja": "ますます多くの",
+  "def": "More and more means a number that keeps growing.",
+  "ex": "More and more people are working from home.",
+  "exJa": "在宅で働く人がますます増えている。"
+ },
+ {
+  "en": "pick up",
+  "pos": "熟語",
+  "ja": "拾う、迎えに行く",
+  "def": "To pick up means to lift something, or to go and get someone.",
+  "ex": "My father will pick me up at the station.",
+  "exJa": "父が駅まで私を迎えに来てくれる。"
+ },
+ {
+  "en": "throw away",
+  "pos": "熟語",
+  "ja": "捨てる",
+  "def": "To throw away means to put something in the garbage.",
+  "ex": "Don't throw away bottles that can be recycled.",
+  "exJa": "リサイクルできるびんを捨ててはいけない。"
+ },
+ {
+  "en": "keep in touch with",
+  "pos": "熟語",
+  "ja": "連絡を取り合う",
+  "def": "To keep in touch with means to keep talking or writing to someone.",
+  "ex": "I still keep in touch with my old classmates.",
+  "exJa": "私は今も昔のクラスメートと連絡を取り合っている。"
+ },
+ {
+  "en": "be worried about",
+  "pos": "熟語",
+  "ja": "心配している",
+  "def": "To be worried about means to feel nervous about something.",
+  "ex": "She is worried about her test tomorrow.",
+  "exJa": "彼女は明日のテストを心配している。"
+ },
+ {
+  "en": "be ready for",
+  "pos": "熟語",
+  "ja": "準備ができている",
+  "def": "To be ready for means to be prepared for something.",
+  "ex": "Are you ready for the trip?",
+  "exJa": "旅行の準備はできていますか。"
+ },
+ {
+  "en": "get better",
+  "pos": "熟語",
+  "ja": "良くなる、回復する",
+  "def": "To get better means to become healthier or improve.",
+  "ex": "I hope you get better soon.",
+  "exJa": "早く良くなるといいですね。"
+ },
+ {
+  "en": "at the same time",
+  "pos": "熟語",
+  "ja": "同時に",
+  "def": "At the same time means together at one moment.",
+  "ex": "Two people started speaking at the same time.",
+  "exJa": "2人が同時に話し始めた。"
+ },
+ {
+  "en": "avoid",
+  "pos": "動詞",
+  "ja": "避ける",
+  "def": "To avoid something means to stay away from it.",
+  "ex": "You should avoid eating too much sugar.",
+  "exJa": "砂糖をとりすぎるのは避けたほうがいい。"
+ },
+ {
+  "en": "receive",
+  "pos": "動詞",
+  "ja": "受け取る",
+  "def": "To receive something means to get it from someone.",
+  "ex": "I received a letter from my aunt yesterday.",
+  "exJa": "私は昨日おばから手紙を受け取った。"
+ },
+ {
+  "en": "reply",
+  "pos": "動詞",
+  "ja": "返事をする",
+  "def": "To reply means to answer someone.",
+  "ex": "She hasn't replied to my email yet.",
+  "exJa": "彼女はまだ私のメールに返事をしていない。"
+ },
+ {
+  "en": "attract",
+  "pos": "動詞",
+  "ja": "引きつける、魅了する",
+  "def": "To attract means to make people want to come or look.",
+  "ex": "The beautiful beach attracts many visitors every summer.",
+  "exJa": "その美しい浜辺は毎年夏に多くの観光客を引きつける。"
+ },
+ {
+  "en": "admire",
+  "pos": "動詞",
+  "ja": "感心する、尊敬する",
+  "def": "To admire someone means to think they are very good.",
+  "ex": "I admire my mother for working so hard.",
+  "exJa": "私は一生懸命働く母を尊敬している。"
+ },
+ {
+  "en": "apply",
+  "pos": "動詞",
+  "ja": "申し込む、当てはまる",
+  "def": "To apply means to ask for a job or a place formally.",
+  "ex": "My brother applied for a job at a bank.",
+  "exJa": "兄は銀行の仕事に応募した。"
+ },
+ {
+  "en": "behave",
+  "pos": "動詞",
+  "ja": "振る舞う、行儀よくする",
+  "def": "To behave means to act in a certain way.",
+  "ex": "The children behaved very well at the concert.",
+  "exJa": "子どもたちはコンサートでとても行儀よくしていた。"
+ },
+ {
+  "en": "contact",
+  "pos": "動詞",
+  "ja": "連絡する",
+  "def": "To contact someone means to call or write to them.",
+  "ex": "Please contact me if you have any questions.",
+  "exJa": "質問があれば私に連絡してください。"
+ },
+ {
+  "en": "confirm",
+  "pos": "動詞",
+  "ja": "確認する",
+  "def": "To confirm means to make sure that something is true.",
+  "ex": "I called the hotel to confirm my reservation.",
+  "exJa": "私は予約を確認するためにホテルに電話した。"
+ },
+ {
+  "en": "gather",
+  "pos": "動詞",
+  "ja": "集まる、集める",
+  "def": "To gather means to come or bring together in one place.",
+  "ex": "Many people gathered in the park to watch the fireworks.",
+  "exJa": "花火を見るために多くの人が公園に集まった。"
+ },
+ {
+  "en": "react",
+  "pos": "動詞",
+  "ja": "反応する",
+  "def": "To react means to do or say something because of what happened.",
+  "ex": "How did your parents react to the news?",
+  "exJa": "ご両親はその知らせにどう反応しましたか。"
+ },
+ {
+  "en": "select",
+  "pos": "動詞",
+  "ja": "選ぶ、選び出す",
+  "def": "To select means to choose something carefully.",
+  "ex": "She was selected as the captain of the team.",
+  "exJa": "彼女はチームのキャプテンに選ばれた。"
+ },
+ {
+  "en": "separate",
+  "pos": "動詞",
+  "ja": "分ける、離す",
+  "def": "To separate means to divide things into groups.",
+  "ex": "Please separate the cans from the bottles.",
+  "exJa": "缶とびんを分けてください。"
+ },
+ {
+  "en": "spread",
+  "pos": "動詞",
+  "ja": "広がる、広げる",
+  "def": "To spread means to move to more places or people.",
+  "ex": "The news spread quickly around the school.",
+  "exJa": "その知らせはすぐに学校中に広まった。"
+ },
+ {
+  "en": "steal",
+  "pos": "動詞",
+  "ja": "盗む",
+  "def": "To steal means to take something that is not yours.",
+  "ex": "My bike was stolen while I was shopping.",
+  "exJa": "買い物をしている間に自転車を盗まれた。"
+ },
+ {
+  "en": "suppose",
+  "pos": "動詞",
+  "ja": "思う、推測する",
+  "def": "To suppose means to think that something is probably true.",
+  "ex": "I suppose he is busy with his work now.",
+  "exJa": "彼は今、仕事で忙しいのだと思う。"
+ },
+ {
+  "en": "warn",
+  "pos": "動詞",
+  "ja": "警告する、注意する",
+  "def": "To warn means to tell someone about a danger.",
+  "ex": "The teacher warned us not to swim in the river.",
+  "exJa": "先生は川で泳がないよう私たちに注意した。"
+ },
+ {
+  "en": "weigh",
+  "pos": "動詞",
+  "ja": "重さがある、重さを量る",
+  "def": "To weigh means to have a certain heaviness.",
+  "ex": "This box weighs about ten kilograms.",
+  "exJa": "この箱は約10キロの重さがある。"
+ },
+ {
+  "en": "cancel",
+  "pos": "動詞",
+  "ja": "中止する、取り消す",
+  "def": "To cancel means to decide that a plan will not happen.",
+  "ex": "The trip was canceled because of the typhoon.",
+  "exJa": "台風のために旅行は中止になった。"
+ },
+ {
+  "en": "divide",
+  "pos": "動詞",
+  "ja": "分ける、分割する",
+  "def": "To divide means to cut or separate something into parts.",
+  "ex": "The teacher divided the class into four groups.",
+  "exJa": "先生はクラスを4つのグループに分けた。"
+ },
+ {
+  "en": "pollute",
+  "pos": "動詞",
+  "ja": "汚染する",
+  "def": "To pollute means to make air, water, or land dirty.",
+  "ex": "Factories that pollute rivers must pay a large fine.",
+  "exJa": "川を汚染する工場は多額の罰金を払わなければならない。"
+ },
+ {
+  "en": "remove",
+  "pos": "動詞",
+  "ja": "取り除く、外す",
+  "def": "To remove means to take something away from a place.",
+  "ex": "Please remove your shoes before you enter the room.",
+  "exJa": "部屋に入る前に靴を脱いでください。"
+ },
+ {
+  "en": "reuse",
+  "pos": "動詞",
+  "ja": "再利用する",
+  "def": "To reuse means to use something again.",
+  "ex": "We can reuse these paper bags many times.",
+  "exJa": "私たちはこれらの紙袋を何度も再利用できる。"
+ },
+ {
+  "en": "admit",
+  "pos": "動詞",
+  "ja": "認める",
+  "def": "To admit means to agree that something bad is true.",
+  "ex": "He admitted that he had made a mistake.",
+  "exJa": "彼は自分が間違えたことを認めた。"
+ },
+ {
+  "en": "advantage",
+  "pos": "名詞",
+  "ja": "利点、有利な点",
+  "def": "An advantage is something that helps you do better.",
+  "ex": "Living near the station has many advantages.",
+  "exJa": "駅の近くに住むことには多くの利点がある。"
+ },
+ {
+  "en": "disadvantage",
+  "pos": "名詞",
+  "ja": "不利な点、欠点",
+  "def": "A disadvantage is something that makes things harder for you.",
+  "ex": "One disadvantage of this car is its high price.",
+  "exJa": "この車の欠点の一つは値段が高いことだ。"
+ },
+ {
+  "en": "attention",
+  "pos": "名詞",
+  "ja": "注意、注目",
+  "def": "Attention is carefully watching, listening, or thinking about something.",
+  "ex": "Please pay attention to the teacher.",
+  "exJa": "先生の話に注意を払ってください。"
+ },
+ {
+  "en": "balance",
+  "pos": "名詞",
+  "ja": "釣り合い、バランス",
+  "def": "Balance is a good mix where no part is too much.",
+  "ex": "It is important to keep a balance between work and rest.",
+  "exJa": "仕事と休息のバランスを保つことが大切だ。"
+ },
+ {
+  "en": "lack",
+  "pos": "名詞",
+  "ja": "不足、欠如",
+  "def": "A lack of something means there is not enough of it.",
+  "ex": "Many trees died because of a lack of rain.",
+  "exJa": "雨不足のために多くの木が枯れた。"
+ },
+ {
+  "en": "belief",
+  "pos": "名詞",
+  "ja": "信念、信じること",
+  "def": "A belief is something that you think is true.",
+  "ex": "People have different beliefs about life.",
+  "exJa": "人々は人生について異なる信念を持っている。"
+ },
+ {
+  "en": "comment",
+  "pos": "名詞",
+  "ja": "意見、コメント",
+  "def": "A comment is something you say or write about a topic.",
+  "ex": "Thank you for your kind comments on my blog.",
+  "exJa": "私のブログに温かいコメントをありがとう。"
+ },
+ {
+  "en": "crime",
+  "pos": "名詞",
+  "ja": "犯罪",
+  "def": "A crime is an act that is against the law.",
+  "ex": "The number of crimes in this city has decreased.",
+  "exJa": "この市の犯罪の数は減った。"
+ },
+ {
+  "en": "detail",
+  "pos": "名詞",
+  "ja": "詳細、細かい点",
+  "def": "A detail is a small fact or part of something.",
+  "ex": "Please tell me more details about your plan.",
+  "exJa": "あなたの計画についてもっと詳しく教えてください。"
+ },
+ {
+  "en": "emotion",
+  "pos": "名詞",
+  "ja": "感情",
+  "def": "An emotion is a strong feeling like love or anger.",
+  "ex": "Music can express emotions that words cannot.",
+  "exJa": "音楽は言葉では表せない感情を表現できる。"
+ },
+ {
+  "en": "factory",
+  "pos": "名詞",
+  "ja": "工場",
+  "def": "A factory is a building where things are made by machines.",
+  "ex": "This factory produces parts for cars.",
+  "exJa": "この工場は自動車の部品を生産している。"
+ },
+ {
+  "en": "graph",
+  "pos": "名詞",
+  "ja": "グラフ",
+  "def": "A graph is a picture that shows numbers with lines or bars.",
+  "ex": "The graph shows how the population has changed.",
+  "exJa": "そのグラフは人口がどう変化したかを示している。"
+ },
+ {
+  "en": "height",
+  "pos": "名詞",
+  "ja": "高さ、身長",
+  "def": "Height is how tall someone or something is.",
+  "ex": "The height of this tower is about three hundred meters.",
+  "exJa": "この塔の高さは約300メートルだ。"
+ },
+ {
+  "en": "image",
+  "pos": "名詞",
+  "ja": "印象、画像",
+  "def": "An image is a picture, or an idea people have about something.",
+  "ex": "The city wants to improve its image as a safe place.",
+  "exJa": "その市は安全な場所というイメージを高めたいと考えている。"
+ },
+ {
+  "en": "industry",
+  "pos": "名詞",
+  "ja": "産業、工業",
+  "def": "Industry is the work of making goods in factories.",
+  "ex": "Tourism is an important industry in this region.",
+  "exJa": "観光業はこの地域の重要な産業だ。"
+ },
+ {
+  "en": "method",
+  "pos": "名詞",
+  "ja": "方法",
+  "def": "A method is a way of doing something.",
+  "ex": "This is a new method of teaching English.",
+  "exJa": "これは英語を教える新しい方法だ。"
+ },
+ {
+  "en": "nation",
+  "pos": "名詞",
+  "ja": "国家、国民",
+  "def": "A nation is a country and the people living in it.",
+  "ex": "Leaders from many nations met to talk about peace.",
+  "exJa": "多くの国の指導者が平和について話し合うために集まった。"
+ },
+ {
+  "en": "organization",
+  "pos": "名詞",
+  "ja": "組織、団体",
+  "def": "An organization is a group of people working together for a purpose.",
+  "ex": "She works for an organization that helps poor children.",
+  "exJa": "彼女は貧しい子どもたちを助ける団体で働いている。"
+ },
+ {
+  "en": "quality",
+  "pos": "名詞",
+  "ja": "質、品質",
+  "def": "Quality is how good or bad something is.",
+  "ex": "The quality of these shoes is very high.",
+  "exJa": "この靴の品質はとても高い。"
+ },
+ {
+  "en": "role",
+  "pos": "名詞",
+  "ja": "役割、役",
+  "def": "A role is the job or part someone has.",
+  "ex": "Parents play an important role in a child's education.",
+  "exJa": "親は子どもの教育で重要な役割を果たす。"
+ },
+ {
+  "en": "shortage",
+  "pos": "名詞",
+  "ja": "不足",
+  "def": "A shortage is when there is not enough of something.",
+  "ex": "There is a shortage of nurses in many hospitals.",
+  "exJa": "多くの病院で看護師が不足している。"
+ },
+ {
+  "en": "signal",
+  "pos": "名詞",
+  "ja": "合図、信号",
+  "def": "A signal is a sound, light, or sign that gives a message.",
+  "ex": "Wait for the signal before you start running.",
+  "exJa": "走り出す前に合図を待ちなさい。"
+ },
+ {
+  "en": "source",
+  "pos": "名詞",
+  "ja": "源、出どころ",
+  "def": "A source is where something comes from.",
+  "ex": "The sun is an important source of energy.",
+  "exJa": "太陽は重要なエネルギー源だ。"
+ },
+ {
+  "en": "weight",
+  "pos": "名詞",
+  "ja": "重さ、体重",
+  "def": "Weight is how heavy someone or something is.",
+  "ex": "He has lost some weight since he started running.",
+  "exJa": "彼は走り始めてから少し体重が減った。"
+ },
+ {
+  "en": "youth",
+  "pos": "名詞",
+  "ja": "青春時代、若者",
+  "def": "Youth is the time of life when you are young.",
+  "ex": "My father played rugby in his youth.",
+  "exJa": "父は若い頃ラグビーをしていた。"
+ },
+ {
+  "en": "campaign",
+  "pos": "名詞",
+  "ja": "運動、キャンペーン",
+  "def": "A campaign is a plan of actions to reach a goal.",
+  "ex": "Our school started a campaign to save energy.",
+  "exJa": "私たちの学校は節電運動を始めた。"
+ },
+ {
+  "en": "adult",
+  "pos": "名詞",
+  "ja": "大人、成人",
+  "def": "An adult is a person who is fully grown.",
+  "ex": "Tickets cost ten dollars for adults and five for children.",
+  "exJa": "チケットは大人10ドル、子ども5ドルだ。"
+ },
+ {
+  "en": "relationship",
+  "pos": "名詞",
+  "ja": "関係",
+  "def": "A relationship is the way two people or things are connected.",
+  "ex": "She has a good relationship with her neighbors.",
+  "exJa": "彼女は近所の人たちとよい関係を築いている。"
+ },
+ {
+  "en": "victory",
+  "pos": "名詞",
+  "ja": "勝利",
+  "def": "A victory is a win in a game or fight.",
+  "ex": "The fans celebrated their team's victory all night.",
+  "exJa": "ファンは一晩中チームの勝利を祝った。"
+ },
+ {
+  "en": "basic",
+  "pos": "形容詞",
+  "ja": "基本的な",
+  "def": "Basic means simple and most important to learn first.",
+  "ex": "You should learn the basic rules before playing.",
+  "exJa": "プレーする前に基本的なルールを覚えるべきだ。"
+ },
+ {
+  "en": "central",
+  "pos": "形容詞",
+  "ja": "中心の、中央の",
+  "def": "Central means in the middle of something.",
+  "ex": "Our hotel is in the central part of the city.",
+  "exJa": "私たちのホテルは市の中心部にある。"
+ },
+ {
+  "en": "chemical",
+  "pos": "形容詞",
+  "ja": "化学の、化学的な",
+  "def": "Chemical means about the science of what things are made of.",
+  "ex": "Farmers there grow vegetables without chemical sprays.",
+  "exJa": "そこの農家は化学薬品を散布せずに野菜を育てている。"
+ },
+ {
+  "en": "electronic",
+  "pos": "形容詞",
+  "ja": "電子の",
+  "def": "Electronic means using small parts like computer chips to work.",
+  "ex": "Electronic dictionaries are popular among students.",
+  "exJa": "電子辞書は学生の間で人気がある。"
+ },
+ {
+  "en": "former",
+  "pos": "形容詞",
+  "ja": "以前の、元の",
+  "def": "Former means of an earlier time, but not now.",
+  "ex": "The former mayor visited our school yesterday.",
+  "exJa": "前の市長が昨日私たちの学校を訪れた。"
+ },
+ {
+  "en": "frightened",
+  "pos": "形容詞",
+  "ja": "おびえた、怖がった",
+  "def": "Frightened means afraid.",
+  "ex": "The little girl was frightened by the loud thunder.",
+  "exJa": "その小さな女の子は大きな雷の音におびえた。"
+ },
+ {
+  "en": "grateful",
+  "pos": "形容詞",
+  "ja": "感謝している",
+  "def": "Grateful means feeling thankful to someone.",
+  "ex": "I am grateful to you for your help.",
+  "exJa": "あなたの助けに感謝しています。"
+ },
+ {
+  "en": "upset",
+  "pos": "形容詞",
+  "ja": "動揺した、腹を立てた",
+  "def": "Upset means unhappy or angry about something.",
+  "ex": "She was upset because she lost her favorite pen.",
+  "exJa": "お気に入りのペンをなくして彼女は落ち込んでいた。"
+ },
+ {
+  "en": "worth",
+  "pos": "形容詞",
+  "ja": "価値がある",
+  "def": "Worth means good enough to do or to have.",
+  "ex": "This museum is worth visiting.",
+  "exJa": "この博物館は訪れる価値がある。"
+ },
+ {
+  "en": "wild",
+  "pos": "形容詞",
+  "ja": "野生の",
+  "def": "Wild means living in nature, not kept by people.",
+  "ex": "We saw some wild deer in the mountains.",
+  "exJa": "私たちは山で野生のシカを見た。"
+ },
+ {
+  "en": "official",
+  "pos": "形容詞",
+  "ja": "公式の、正式な",
+  "def": "Official means approved by a government or group in charge.",
+  "ex": "English is an official language in many countries.",
+  "exJa": "英語は多くの国で公用語になっている。"
+ },
+ {
+  "en": "proper",
+  "pos": "形容詞",
+  "ja": "適切な、正しい",
+  "def": "Proper means right for the situation.",
+  "ex": "Wear proper shoes when you go hiking.",
+  "exJa": "ハイキングに行くときは適切な靴を履きなさい。"
+ },
+ {
+  "en": "therefore",
+  "pos": "副詞",
+  "ja": "それゆえに、したがって",
+  "def": "Therefore means for that reason.",
+  "ex": "It was raining hard. Therefore, the game was put off.",
+  "exJa": "雨が激しく降っていた。そのため試合は延期された。"
+ },
+ {
+  "en": "besides",
+  "pos": "副詞",
+  "ja": "そのうえ、さらに",
+  "def": "Besides means also, or in addition.",
+  "ex": "It's too late to go out. Besides, I'm tired.",
+  "exJa": "出かけるには遅すぎる。それに、私は疲れている。"
+ },
+ {
+  "en": "instead",
+  "pos": "副詞",
+  "ja": "その代わりに",
+  "def": "Instead means in place of something else.",
+  "ex": "We didn't take a taxi. We walked instead.",
+  "exJa": "私たちはタクシーに乗らなかった。代わりに歩いた。"
+ },
+ {
+  "en": "anyway",
+  "pos": "副詞",
+  "ja": "とにかく、いずれにしても",
+  "def": "Anyway means no matter what happened before.",
+  "ex": "It was raining, but we went fishing anyway.",
+  "exJa": "雨が降っていたが、私たちはとにかく釣りに行った。"
+ },
+ {
+  "en": "take place",
+  "pos": "熟語",
+  "ja": "行われる、起こる",
+  "def": "To take place means to happen at a time or place.",
+  "ex": "The school festival will take place next Saturday.",
+  "exJa": "文化祭は次の土曜日に行われる。"
+ },
+ {
+  "en": "come up with",
+  "pos": "熟語",
+  "ja": "思いつく",
+  "def": "To come up with means to think of an idea.",
+  "ex": "She came up with a good idea for the party.",
+  "exJa": "彼女はパーティーのよいアイデアを思いついた。"
+ },
+ {
+  "en": "in order to",
+  "pos": "熟語",
+  "ja": "するために",
+  "def": "In order to means for the purpose of doing something.",
+  "ex": "He got up early in order to catch the first train.",
+  "exJa": "彼は始発電車に乗るために早起きした。"
+ },
+ {
+  "en": "look up",
+  "pos": "熟語",
+  "ja": "調べる、見上げる",
+  "def": "To look up means to search for a word or fact.",
+  "ex": "Look up the words you don't know in the dictionary.",
+  "exJa": "知らない単語は辞書で調べなさい。"
+ },
+ {
+  "en": "be made of",
+  "pos": "熟語",
+  "ja": "でできている",
+  "def": "To be made of means to have something as its material.",
+  "ex": "This table is made of wood.",
+  "exJa": "このテーブルは木でできている。"
+ },
+ {
+  "en": "be tired of",
+  "pos": "熟語",
+  "ja": "にうんざりしている、に飽きている",
+  "def": "To be tired of means to be bored with something.",
+  "ex": "I'm tired of eating the same food every day.",
+  "exJa": "毎日同じものを食べるのにはうんざりだ。"
+ }
+]

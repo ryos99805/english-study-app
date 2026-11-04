@@ -1,0 +1,3266 @@
+[
+ {
+  "en": "mother",
+  "pos": "名詞",
+  "ja": "母、お母さん",
+  "def": "A mother is a woman who has a child.",
+  "ex": "My mother is a good cook.",
+  "exJa": "私の母は料理が上手です。"
+ },
+ {
+  "en": "father",
+  "pos": "名詞",
+  "ja": "父、お父さん",
+  "def": "A father is a man who has a child.",
+  "ex": "My father goes to work by car.",
+  "exJa": "父は車で仕事に行きます。"
+ },
+ {
+  "en": "sister",
+  "pos": "名詞",
+  "ja": "姉、妹",
+  "def": "Your sister is a girl who has the same parents as you.",
+  "ex": "My sister is ten years old.",
+  "exJa": "私の妹は10歳です。"
+ },
+ {
+  "en": "brother",
+  "pos": "名詞",
+  "ja": "兄、弟",
+  "def": "Your brother is a boy who has the same parents as you.",
+  "ex": "My brother plays soccer after school.",
+  "exJa": "弟は放課後サッカーをします。"
+ },
+ {
+  "en": "family",
+  "pos": "名詞",
+  "ja": "家族",
+  "def": "A family is a group of parents and their children.",
+  "ex": "I have a big family.",
+  "exJa": "私の家族は大家族です。"
+ },
+ {
+  "en": "grandmother",
+  "pos": "名詞",
+  "ja": "祖母、おばあさん",
+  "def": "Your grandmother is the mother of your father or mother.",
+  "ex": "My grandmother lives near my house.",
+  "exJa": "祖母は私の家の近くに住んでいます。"
+ },
+ {
+  "en": "grandfather",
+  "pos": "名詞",
+  "ja": "祖父、おじいさん",
+  "def": "Your grandfather is the father of your father or mother.",
+  "ex": "My grandfather likes fishing.",
+  "exJa": "祖父は釣りが好きです。"
+ },
+ {
+  "en": "uncle",
+  "pos": "名詞",
+  "ja": "おじ",
+  "def": "Your uncle is the brother of your father or mother.",
+  "ex": "My uncle is a doctor.",
+  "exJa": "おじは医者です。"
+ },
+ {
+  "en": "aunt",
+  "pos": "名詞",
+  "ja": "おば",
+  "def": "Your aunt is the sister of your father or mother.",
+  "ex": "My aunt makes great cakes.",
+  "exJa": "おばはすてきなケーキを作ります。"
+ },
+ {
+  "en": "baby",
+  "pos": "名詞",
+  "ja": "赤ちゃん",
+  "def": "A baby is a very young child.",
+  "ex": "The baby is sleeping now.",
+  "exJa": "赤ちゃんは今眠っています。"
+ },
+ {
+  "en": "boy",
+  "pos": "名詞",
+  "ja": "男の子、少年",
+  "def": "A boy is a young male child.",
+  "ex": "That boy is my classmate.",
+  "exJa": "あの男の子は私のクラスメートです。"
+ },
+ {
+  "en": "girl",
+  "pos": "名詞",
+  "ja": "女の子、少女",
+  "def": "A girl is a young female child.",
+  "ex": "The girl has long hair.",
+  "exJa": "その女の子は長い髪をしています。"
+ },
+ {
+  "en": "man",
+  "pos": "名詞",
+  "ja": "男の人、男性",
+  "def": "A man is a grown-up male person.",
+  "ex": "The man is wearing a black hat.",
+  "exJa": "その男の人は黒い帽子をかぶっています。"
+ },
+ {
+  "en": "woman",
+  "pos": "名詞",
+  "ja": "女の人、女性",
+  "def": "A woman is a grown-up female person.",
+  "ex": "That woman is our new teacher.",
+  "exJa": "あの女の人は私たちの新しい先生です。"
+ },
+ {
+  "en": "child",
+  "pos": "名詞",
+  "ja": "子ども",
+  "def": "A child is a young boy or girl.",
+  "ex": "The child is playing in the park.",
+  "exJa": "その子どもは公園で遊んでいます。"
+ },
+ {
+  "en": "friend",
+  "pos": "名詞",
+  "ja": "友だち",
+  "def": "A friend is a person you like and spend time with.",
+  "ex": "She is my best friend.",
+  "exJa": "彼女は私の親友です。"
+ },
+ {
+  "en": "teacher",
+  "pos": "名詞",
+  "ja": "先生、教師",
+  "def": "A teacher is a person who helps students learn.",
+  "ex": "Our teacher is very kind.",
+  "exJa": "私たちの先生はとても親切です。"
+ },
+ {
+  "en": "student",
+  "pos": "名詞",
+  "ja": "生徒、学生",
+  "def": "A student is a person who learns at a school.",
+  "ex": "I am a junior high school student.",
+  "exJa": "私は中学生です。"
+ },
+ {
+  "en": "doctor",
+  "pos": "名詞",
+  "ja": "医者",
+  "def": "A doctor is a person who helps sick people get well.",
+  "ex": "My mother is a doctor at the hospital.",
+  "exJa": "母はその病院の医者です。"
+ },
+ {
+  "en": "nurse",
+  "pos": "名詞",
+  "ja": "看護師",
+  "def": "A nurse is a person who takes care of sick people.",
+  "ex": "The nurse is very kind to children.",
+  "exJa": "その看護師は子どもたちにとても優しいです。"
+ },
+ {
+  "en": "singer",
+  "pos": "名詞",
+  "ja": "歌手",
+  "def": "A singer is a person who sings songs.",
+  "ex": "She is a famous singer.",
+  "exJa": "彼女は有名な歌手です。"
+ },
+ {
+  "en": "player",
+  "pos": "名詞",
+  "ja": "選手、演奏者",
+  "def": "A player is a person who plays a sport or game.",
+  "ex": "He is a good tennis player.",
+  "exJa": "彼は上手なテニス選手です。"
+ },
+ {
+  "en": "people",
+  "pos": "名詞",
+  "ja": "人々",
+  "def": "People are men, women, and children.",
+  "ex": "Many people are in the park today.",
+  "exJa": "今日は公園にたくさんの人がいます。"
+ },
+ {
+  "en": "head",
+  "pos": "名詞",
+  "ja": "頭",
+  "def": "Your head is the top part of your body.",
+  "ex": "My head hurts.",
+  "exJa": "頭が痛いです。"
+ },
+ {
+  "en": "face",
+  "pos": "名詞",
+  "ja": "顔",
+  "def": "Your face is the front of your head.",
+  "ex": "Wash your face, please.",
+  "exJa": "顔を洗ってください。"
+ },
+ {
+  "en": "eye",
+  "pos": "名詞",
+  "ja": "目",
+  "def": "You see with your eyes.",
+  "ex": "She has big brown eyes.",
+  "exJa": "彼女は大きな茶色い目をしています。"
+ },
+ {
+  "en": "ear",
+  "pos": "名詞",
+  "ja": "耳",
+  "def": "You hear sounds with your ears.",
+  "ex": "My ears are cold.",
+  "exJa": "耳が冷たいです。"
+ },
+ {
+  "en": "nose",
+  "pos": "名詞",
+  "ja": "鼻",
+  "def": "Your nose is on your face, and you smell with it.",
+  "ex": "Touch your nose.",
+  "exJa": "鼻をさわって。"
+ },
+ {
+  "en": "mouth",
+  "pos": "名詞",
+  "ja": "口",
+  "def": "You eat and talk with your mouth.",
+  "ex": "Open your mouth, please.",
+  "exJa": "口を開けてください。"
+ },
+ {
+  "en": "hand",
+  "pos": "名詞",
+  "ja": "手",
+  "def": "Your hand is at the end of your arm.",
+  "ex": "Raise your hand.",
+  "exJa": "手を挙げなさい。"
+ },
+ {
+  "en": "foot",
+  "pos": "名詞",
+  "ja": "足",
+  "def": "Your foot is at the end of your leg.",
+  "ex": "My left foot is cold.",
+  "exJa": "左足が冷たいです。"
+ },
+ {
+  "en": "arm",
+  "pos": "名詞",
+  "ja": "腕",
+  "def": "Your arm is between your shoulder and your hand.",
+  "ex": "He has strong arms.",
+  "exJa": "彼はたくましい腕をしています。"
+ },
+ {
+  "en": "leg",
+  "pos": "名詞",
+  "ja": "脚、足",
+  "def": "You use your legs to walk and run.",
+  "ex": "A dog has four legs.",
+  "exJa": "犬には4本の足があります。"
+ },
+ {
+  "en": "hair",
+  "pos": "名詞",
+  "ja": "髪",
+  "def": "Hair grows on your head.",
+  "ex": "My sister has long hair.",
+  "exJa": "姉は髪が長いです。"
+ },
+ {
+  "en": "tooth",
+  "pos": "名詞",
+  "ja": "歯",
+  "def": "A tooth is a hard white thing in your mouth.",
+  "ex": "Brush your teeth every night.",
+  "exJa": "毎晩歯をみがきなさい。"
+ },
+ {
+  "en": "apple",
+  "pos": "名詞",
+  "ja": "りんご",
+  "def": "An apple is a round fruit that is red or green.",
+  "ex": "I eat an apple every morning.",
+  "exJa": "私は毎朝りんごを食べます。"
+ },
+ {
+  "en": "banana",
+  "pos": "名詞",
+  "ja": "バナナ",
+  "def": "A banana is a long yellow fruit.",
+  "ex": "This banana is yellow and sweet.",
+  "exJa": "このバナナは黄色くて甘いです。"
+ },
+ {
+  "en": "orange",
+  "pos": "名詞",
+  "ja": "オレンジ、オレンジ色",
+  "def": "An orange is a round fruit with a sweet taste.",
+  "ex": "This orange is very sweet.",
+  "exJa": "このオレンジはとても甘いです。"
+ },
+ {
+  "en": "lemon",
+  "pos": "名詞",
+  "ja": "レモン",
+  "def": "A lemon is a yellow fruit with a sour taste.",
+  "ex": "I put lemon in my tea.",
+  "exJa": "私は紅茶にレモンを入れます。"
+ },
+ {
+  "en": "strawberry",
+  "pos": "名詞",
+  "ja": "いちご",
+  "def": "A strawberry is a small red fruit.",
+  "ex": "These strawberries are sweet.",
+  "exJa": "このいちごは甘いです。"
+ },
+ {
+  "en": "peach",
+  "pos": "名詞",
+  "ja": "もも",
+  "def": "A peach is a soft, sweet fruit with a big seed.",
+  "ex": "Peaches are my favorite fruit.",
+  "exJa": "ももは私の大好きな果物です。"
+ },
+ {
+  "en": "melon",
+  "pos": "名詞",
+  "ja": "メロン",
+  "def": "A melon is a big, round, sweet fruit.",
+  "ex": "This melon is very big.",
+  "exJa": "このメロンはとても大きいです。"
+ },
+ {
+  "en": "grape",
+  "pos": "名詞",
+  "ja": "ぶどう",
+  "def": "A grape is a small round purple or green fruit.",
+  "ex": "I like grapes very much.",
+  "exJa": "私はぶどうが大好きです。"
+ },
+ {
+  "en": "fruit",
+  "pos": "名詞",
+  "ja": "果物",
+  "def": "Fruit is food like apples, bananas, and grapes.",
+  "ex": "What fruit do you like?",
+  "exJa": "あなたはどんな果物が好きですか。"
+ },
+ {
+  "en": "vegetable",
+  "pos": "名詞",
+  "ja": "野菜",
+  "def": "A vegetable is a plant we eat, like a carrot.",
+  "ex": "Eat your vegetables.",
+  "exJa": "野菜を食べなさい。"
+ },
+ {
+  "en": "tomato",
+  "pos": "名詞",
+  "ja": "トマト",
+  "def": "A tomato is a soft red vegetable.",
+  "ex": "I put tomatoes in my salad.",
+  "exJa": "私はサラダにトマトを入れます。"
+ },
+ {
+  "en": "potato",
+  "pos": "名詞",
+  "ja": "じゃがいも",
+  "def": "A potato is a vegetable that grows under the ground.",
+  "ex": "We need three potatoes for this soup.",
+  "exJa": "このスープにはじゃがいもが3つ必要です。"
+ },
+ {
+  "en": "carrot",
+  "pos": "名詞",
+  "ja": "にんじん",
+  "def": "A carrot is a long orange vegetable.",
+  "ex": "I don't like carrots.",
+  "exJa": "私はにんじんが好きではありません。"
+ },
+ {
+  "en": "bread",
+  "pos": "名詞",
+  "ja": "パン",
+  "def": "Bread is a soft food we often eat for breakfast.",
+  "ex": "I eat bread and eggs for breakfast.",
+  "exJa": "私は朝食にパンと卵を食べます。"
+ },
+ {
+  "en": "rice",
+  "pos": "名詞",
+  "ja": "ご飯、米",
+  "def": "Rice is small white grains that we cook and eat.",
+  "ex": "We eat rice every day.",
+  "exJa": "私たちは毎日ご飯を食べます。"
+ },
+ {
+  "en": "egg",
+  "pos": "名詞",
+  "ja": "卵",
+  "def": "Birds lay eggs, and we often eat chicken eggs.",
+  "ex": "I can cook eggs.",
+  "exJa": "私は卵を料理できます。"
+ },
+ {
+  "en": "cake",
+  "pos": "名詞",
+  "ja": "ケーキ",
+  "def": "A cake is a sweet food for birthdays and parties.",
+  "ex": "My mother is making a cake.",
+  "exJa": "母はケーキを作っています。"
+ },
+ {
+  "en": "cookie",
+  "pos": "名詞",
+  "ja": "クッキー",
+  "def": "A cookie is a small, flat, sweet food.",
+  "ex": "Do you want a cookie?",
+  "exJa": "クッキーはほしいですか。"
+ },
+ {
+  "en": "candy",
+  "pos": "名詞",
+  "ja": "あめ、お菓子",
+  "def": "Candy is a small sweet food made with sugar.",
+  "ex": "Don't eat too much candy.",
+  "exJa": "お菓子を食べすぎてはいけません。"
+ },
+ {
+  "en": "chocolate",
+  "pos": "名詞",
+  "ja": "チョコレート",
+  "def": "Chocolate is a sweet brown food.",
+  "ex": "I love chocolate.",
+  "exJa": "私はチョコレートが大好きです。"
+ },
+ {
+  "en": "cheese",
+  "pos": "名詞",
+  "ja": "チーズ",
+  "def": "Cheese is a food made from milk.",
+  "ex": "I put cheese on my bread.",
+  "exJa": "私はパンにチーズをのせます。"
+ },
+ {
+  "en": "sandwich",
+  "pos": "名詞",
+  "ja": "サンドイッチ",
+  "def": "A sandwich is food between two pieces of bread.",
+  "ex": "I have a sandwich for lunch.",
+  "exJa": "私は昼食にサンドイッチを食べます。"
+ },
+ {
+  "en": "hamburger",
+  "pos": "名詞",
+  "ja": "ハンバーガー",
+  "def": "A hamburger is cooked meat between round pieces of bread.",
+  "ex": "Two hamburgers, please.",
+  "exJa": "ハンバーガーを2つください。"
+ },
+ {
+  "en": "pizza",
+  "pos": "名詞",
+  "ja": "ピザ",
+  "def": "Pizza is a flat round bread with cheese on top.",
+  "ex": "Let's eat pizza for dinner.",
+  "exJa": "夕食にピザを食べましょう。"
+ },
+ {
+  "en": "salad",
+  "pos": "名詞",
+  "ja": "サラダ",
+  "def": "A salad is a dish of cold vegetables.",
+  "ex": "This salad is fresh and good.",
+  "exJa": "このサラダは新鮮でおいしいです。"
+ },
+ {
+  "en": "soup",
+  "pos": "名詞",
+  "ja": "スープ",
+  "def": "Soup is a hot food you eat with a spoon.",
+  "ex": "This soup is too hot.",
+  "exJa": "このスープは熱すぎます。"
+ },
+ {
+  "en": "meat",
+  "pos": "名詞",
+  "ja": "肉",
+  "def": "Meat is food from animals, like chicken or beef.",
+  "ex": "Do you like meat or fish?",
+  "exJa": "肉と魚、どちらが好きですか。"
+ },
+ {
+  "en": "chicken",
+  "pos": "名詞",
+  "ja": "とり肉、ニワトリ",
+  "def": "A chicken is a farm bird. We also eat its meat.",
+  "ex": "My father is cooking chicken in the kitchen.",
+  "exJa": "父は台所でとり肉を料理しています。"
+ },
+ {
+  "en": "fish",
+  "pos": "名詞",
+  "ja": "魚",
+  "def": "A fish is an animal that lives and swims in water.",
+  "ex": "Many fish live in this river.",
+  "exJa": "この川にはたくさんの魚がすんでいます。"
+ },
+ {
+  "en": "milk",
+  "pos": "名詞",
+  "ja": "牛乳",
+  "def": "Milk is a white drink from cows.",
+  "ex": "I drink milk every morning.",
+  "exJa": "私は毎朝牛乳を飲みます。"
+ },
+ {
+  "en": "water",
+  "pos": "名詞",
+  "ja": "水",
+  "def": "Water is a clear drink. Rain and rivers are water.",
+  "ex": "Can I have some water?",
+  "exJa": "水をもらえますか。"
+ },
+ {
+  "en": "juice",
+  "pos": "名詞",
+  "ja": "ジュース",
+  "def": "Juice is a drink made from fruit.",
+  "ex": "I like apple juice.",
+  "exJa": "私はりんごジュースが好きです。"
+ },
+ {
+  "en": "tea",
+  "pos": "名詞",
+  "ja": "お茶、紅茶",
+  "def": "Tea is a hot drink made from leaves.",
+  "ex": "My grandmother drinks green tea.",
+  "exJa": "祖母は緑茶を飲みます。"
+ },
+ {
+  "en": "coffee",
+  "pos": "名詞",
+  "ja": "コーヒー",
+  "def": "Coffee is a hot brown drink. Many adults drink it in the morning.",
+  "ex": "My father drinks coffee every morning.",
+  "exJa": "父は毎朝コーヒーを飲みます。"
+ },
+ {
+  "en": "cup",
+  "pos": "名詞",
+  "ja": "カップ、茶わん",
+  "def": "A cup is a small thing you drink from.",
+  "ex": "Can I have a cup of tea?",
+  "exJa": "紅茶を1杯もらえますか。"
+ },
+ {
+  "en": "breakfast",
+  "pos": "名詞",
+  "ja": "朝食、朝ご飯",
+  "def": "Breakfast is the first meal of the day.",
+  "ex": "What do you eat for breakfast?",
+  "exJa": "朝食に何を食べますか。"
+ },
+ {
+  "en": "lunch",
+  "pos": "名詞",
+  "ja": "昼食、昼ご飯",
+  "def": "Lunch is the meal you eat in the middle of the day.",
+  "ex": "Let's eat lunch together.",
+  "exJa": "一緒に昼ご飯を食べましょう。"
+ },
+ {
+  "en": "dinner",
+  "pos": "名詞",
+  "ja": "夕食、晩ご飯",
+  "def": "Dinner is the meal you eat in the evening.",
+  "ex": "We eat dinner at seven.",
+  "exJa": "私たちは7時に夕食を食べます。"
+ },
+ {
+  "en": "food",
+  "pos": "名詞",
+  "ja": "食べ物",
+  "def": "Food is what people and animals eat.",
+  "ex": "What is your favorite food?",
+  "exJa": "あなたの好きな食べ物は何ですか。"
+ },
+ {
+  "en": "animal",
+  "pos": "名詞",
+  "ja": "動物",
+  "def": "An animal is a living thing like a dog or a bird.",
+  "ex": "There are many animals at the zoo.",
+  "exJa": "動物園にはたくさんの動物がいます。"
+ },
+ {
+  "en": "zoo",
+  "pos": "名詞",
+  "ja": "動物園",
+  "def": "A zoo is a place where people can see many animals.",
+  "ex": "Let's go to the zoo on Sunday.",
+  "exJa": "日曜日に動物園に行きましょう。"
+ },
+ {
+  "en": "pet",
+  "pos": "名詞",
+  "ja": "ペット",
+  "def": "A pet is an animal you keep at home.",
+  "ex": "Do you have a pet?",
+  "exJa": "ペットを飼っていますか。"
+ },
+ {
+  "en": "cat",
+  "pos": "名詞",
+  "ja": "ネコ",
+  "def": "A cat is a small animal that people keep as a pet.",
+  "ex": "My cat is sleeping on the bed.",
+  "exJa": "私のネコはベッドの上で寝ています。"
+ },
+ {
+  "en": "dog",
+  "pos": "名詞",
+  "ja": "犬",
+  "def": "A dog is an animal that barks. Many people keep one.",
+  "ex": "I walk my dog every evening.",
+  "exJa": "私は毎晩犬を散歩させます。"
+ },
+ {
+  "en": "bird",
+  "pos": "名詞",
+  "ja": "鳥",
+  "def": "A bird is an animal with wings and feathers.",
+  "ex": "Look at that bird in the tree.",
+  "exJa": "あの木の鳥を見て。"
+ },
+ {
+  "en": "rabbit",
+  "pos": "名詞",
+  "ja": "ウサギ",
+  "def": "A rabbit is a small animal with long ears.",
+  "ex": "The rabbit is eating a carrot.",
+  "exJa": "ウサギがにんじんを食べています。"
+ },
+ {
+  "en": "horse",
+  "pos": "名詞",
+  "ja": "馬",
+  "def": "A horse is a big animal that people can ride.",
+  "ex": "The horse is running fast.",
+  "exJa": "馬が速く走っています。"
+ },
+ {
+  "en": "cow",
+  "pos": "名詞",
+  "ja": "牛",
+  "def": "A cow is a big farm animal that gives us milk.",
+  "ex": "The cows are eating grass.",
+  "exJa": "牛たちが草を食べています。"
+ },
+ {
+  "en": "pig",
+  "pos": "名詞",
+  "ja": "ブタ",
+  "def": "A pig is a pink farm animal with a flat nose.",
+  "ex": "There are three pigs on the farm.",
+  "exJa": "農場にはブタが3頭います。"
+ },
+ {
+  "en": "sheep",
+  "pos": "名詞",
+  "ja": "羊",
+  "def": "A sheep is a farm animal with soft white wool.",
+  "ex": "I can see many sheep.",
+  "exJa": "たくさんの羊が見えます。"
+ },
+ {
+  "en": "lion",
+  "pos": "名詞",
+  "ja": "ライオン",
+  "def": "A lion is a big wild cat. It is very strong.",
+  "ex": "The lion is sleeping under the tree.",
+  "exJa": "ライオンは木の下で寝ています。"
+ },
+ {
+  "en": "tiger",
+  "pos": "名詞",
+  "ja": "トラ",
+  "def": "A tiger is a big wild cat with black stripes.",
+  "ex": "Tigers are strong animals.",
+  "exJa": "トラは強い動物です。"
+ },
+ {
+  "en": "elephant",
+  "pos": "名詞",
+  "ja": "ゾウ",
+  "def": "An elephant is a very big gray animal with a long nose.",
+  "ex": "The elephant is drinking water.",
+  "exJa": "ゾウが水を飲んでいます。"
+ },
+ {
+  "en": "monkey",
+  "pos": "名詞",
+  "ja": "サル",
+  "def": "A monkey is a smart animal that lives in trees.",
+  "ex": "Look! The monkey is eating a banana.",
+  "exJa": "見て。サルがバナナを食べています。"
+ },
+ {
+  "en": "bear",
+  "pos": "名詞",
+  "ja": "クマ",
+  "def": "A bear is a big strong animal with thick fur.",
+  "ex": "Bears live in the mountains.",
+  "exJa": "クマは山にすんでいます。"
+ },
+ {
+  "en": "panda",
+  "pos": "名詞",
+  "ja": "パンダ",
+  "def": "A panda is a black and white bear that eats bamboo.",
+  "ex": "We can see pandas at the zoo.",
+  "exJa": "動物園でパンダを見ることができます。"
+ },
+ {
+  "en": "duck",
+  "pos": "名詞",
+  "ja": "アヒル、カモ",
+  "def": "A duck is a bird that swims on water.",
+  "ex": "Ducks are swimming in the pond.",
+  "exJa": "アヒルが池で泳いでいます。"
+ },
+ {
+  "en": "frog",
+  "pos": "名詞",
+  "ja": "カエル",
+  "def": "A frog is a small green animal that jumps.",
+  "ex": "A frog is sitting on a rock.",
+  "exJa": "カエルが石の上に座っています。"
+ },
+ {
+  "en": "mouse",
+  "pos": "名詞",
+  "ja": "ネズミ",
+  "def": "A mouse is a very small animal with a long tail.",
+  "ex": "The cat is looking at a mouse.",
+  "exJa": "ネコがネズミを見ています。"
+ },
+ {
+  "en": "color",
+  "pos": "名詞",
+  "ja": "色",
+  "def": "Red, blue, and green are colors.",
+  "ex": "What color do you like?",
+  "exJa": "あなたは何色が好きですか。"
+ },
+ {
+  "en": "red",
+  "pos": "形容詞",
+  "ja": "赤い、赤",
+  "def": "Something red has the color of strawberries.",
+  "ex": "She has a red bag.",
+  "exJa": "彼女は赤いかばんを持っています。"
+ },
+ {
+  "en": "blue",
+  "pos": "形容詞",
+  "ja": "青い、青",
+  "def": "Something blue has the color of the clear sky.",
+  "ex": "The sky is blue today.",
+  "exJa": "今日は空が青いです。"
+ },
+ {
+  "en": "green",
+  "pos": "形容詞",
+  "ja": "緑の、緑",
+  "def": "Something green has the color of grass and leaves.",
+  "ex": "My bike is green.",
+  "exJa": "私の自転車は緑色です。"
+ },
+ {
+  "en": "yellow",
+  "pos": "形容詞",
+  "ja": "黄色い、黄色",
+  "def": "Something yellow has the color of a lemon.",
+  "ex": "She is wearing a yellow dress.",
+  "exJa": "彼女は黄色いドレスを着ています。"
+ },
+ {
+  "en": "white",
+  "pos": "形容詞",
+  "ja": "白い、白",
+  "def": "Something white has the color of snow or milk.",
+  "ex": "I have a white cat.",
+  "exJa": "私は白いネコを飼っています。"
+ },
+ {
+  "en": "black",
+  "pos": "形容詞",
+  "ja": "黒い、黒",
+  "def": "Something black has the color of the night sky.",
+  "ex": "My father has a black car.",
+  "exJa": "父は黒い車を持っています。"
+ },
+ {
+  "en": "pink",
+  "pos": "形容詞",
+  "ja": "ピンクの、ピンク",
+  "def": "Something pink is light red, like a cherry flower.",
+  "ex": "These pink flowers are pretty.",
+  "exJa": "このピンクの花はきれいです。"
+ },
+ {
+  "en": "brown",
+  "pos": "形容詞",
+  "ja": "茶色の、茶色",
+  "def": "Something brown has the color of chocolate.",
+  "ex": "I have brown shoes.",
+  "exJa": "私は茶色のくつを持っています。"
+ },
+ {
+  "en": "purple",
+  "pos": "形容詞",
+  "ja": "紫の、紫",
+  "def": "Something purple has a color made from red and blue.",
+  "ex": "She has a purple umbrella.",
+  "exJa": "彼女は紫のかさを持っています。"
+ },
+ {
+  "en": "gray",
+  "pos": "形容詞",
+  "ja": "灰色の、灰色",
+  "def": "Something gray has a color between black and white.",
+  "ex": "The elephant is gray.",
+  "exJa": "ゾウは灰色です。"
+ },
+ {
+  "en": "school",
+  "pos": "名詞",
+  "ja": "学校",
+  "def": "A school is a place where children learn.",
+  "ex": "I go to school by bus.",
+  "exJa": "私はバスで学校に行きます。"
+ },
+ {
+  "en": "class",
+  "pos": "名詞",
+  "ja": "クラス、授業",
+  "def": "A class is a group of students who learn together.",
+  "ex": "There are thirty students in my class.",
+  "exJa": "私のクラスには30人の生徒がいます。"
+ },
+ {
+  "en": "classroom",
+  "pos": "名詞",
+  "ja": "教室",
+  "def": "A classroom is a room where students study.",
+  "ex": "Our classroom is on the second floor.",
+  "exJa": "私たちの教室は2階にあります。"
+ },
+ {
+  "en": "desk",
+  "pos": "名詞",
+  "ja": "机",
+  "def": "A desk is a table you use to study or work.",
+  "ex": "My book is on the desk.",
+  "exJa": "私の本は机の上にあります。"
+ },
+ {
+  "en": "chair",
+  "pos": "名詞",
+  "ja": "いす",
+  "def": "A chair is a seat for one person.",
+  "ex": "Please sit on the chair.",
+  "exJa": "いすに座ってください。"
+ },
+ {
+  "en": "pen",
+  "pos": "名詞",
+  "ja": "ペン",
+  "def": "A pen is a tool for writing with ink.",
+  "ex": "Can I use your pen?",
+  "exJa": "あなたのペンを使ってもいいですか。"
+ },
+ {
+  "en": "pencil",
+  "pos": "名詞",
+  "ja": "鉛筆",
+  "def": "A pencil is a tool for writing. You can erase its marks.",
+  "ex": "I have three pencils in my pencil case.",
+  "exJa": "筆箱に鉛筆が3本入っています。"
+ },
+ {
+  "en": "eraser",
+  "pos": "名詞",
+  "ja": "消しゴム",
+  "def": "An eraser takes away pencil marks.",
+  "ex": "Can I borrow your eraser?",
+  "exJa": "消しゴムを借りてもいいですか。"
+ },
+ {
+  "en": "notebook",
+  "pos": "名詞",
+  "ja": "ノート",
+  "def": "A notebook is a book of empty pages for writing.",
+  "ex": "Write your name in your notebook.",
+  "exJa": "ノートに名前を書きなさい。"
+ },
+ {
+  "en": "book",
+  "pos": "名詞",
+  "ja": "本",
+  "def": "A book has many pages with words or pictures.",
+  "ex": "I read a book every night.",
+  "exJa": "私は毎晩本を読みます。"
+ },
+ {
+  "en": "bag",
+  "pos": "名詞",
+  "ja": "かばん、袋",
+  "def": "A bag is a thing you carry things in.",
+  "ex": "My bag is very heavy.",
+  "exJa": "私のかばんはとても重いです。"
+ },
+ {
+  "en": "ruler",
+  "pos": "名詞",
+  "ja": "定規",
+  "def": "A ruler is a flat tool for drawing straight lines.",
+  "ex": "Use a ruler to draw a line.",
+  "exJa": "定規を使って線を引きなさい。"
+ },
+ {
+  "en": "library",
+  "pos": "名詞",
+  "ja": "図書館、図書室",
+  "def": "A library is a place with many books to read.",
+  "ex": "I study in the library after school.",
+  "exJa": "私は放課後図書館で勉強します。"
+ },
+ {
+  "en": "homework",
+  "pos": "名詞",
+  "ja": "宿題",
+  "def": "Homework is school work you do at home.",
+  "ex": "I do my homework after dinner.",
+  "exJa": "私は夕食後に宿題をします。"
+ },
+ {
+  "en": "test",
+  "pos": "名詞",
+  "ja": "テスト、試験",
+  "def": "A test checks what you know.",
+  "ex": "We have a math test today.",
+  "exJa": "今日は数学のテストがあります。"
+ },
+ {
+  "en": "math",
+  "pos": "名詞",
+  "ja": "数学、算数",
+  "def": "Math is the study of numbers.",
+  "ex": "Math is my favorite subject.",
+  "exJa": "数学は私の大好きな教科です。"
+ },
+ {
+  "en": "science",
+  "pos": "名詞",
+  "ja": "理科、科学",
+  "def": "Science is the study of nature and the world.",
+  "ex": "I like science very much.",
+  "exJa": "私は理科が大好きです。"
+ },
+ {
+  "en": "music",
+  "pos": "名詞",
+  "ja": "音楽",
+  "def": "Music is the sound of singing or playing instruments.",
+  "ex": "I listen to music every day.",
+  "exJa": "私は毎日音楽を聞きます。"
+ },
+ {
+  "en": "art",
+  "pos": "名詞",
+  "ja": "美術、芸術",
+  "def": "Art is making pictures and other beautiful things.",
+  "ex": "We draw pictures in art class.",
+  "exJa": "私たちは美術の授業で絵を描きます。"
+ },
+ {
+  "en": "subject",
+  "pos": "名詞",
+  "ja": "教科、科目",
+  "def": "A subject is a thing you study at school, like math.",
+  "ex": "What subject do you like?",
+  "exJa": "あなたは何の教科が好きですか。"
+ },
+ {
+  "en": "house",
+  "pos": "名詞",
+  "ja": "家",
+  "def": "A house is a building where a family lives.",
+  "ex": "My house is near the station.",
+  "exJa": "私の家は駅の近くにあります。"
+ },
+ {
+  "en": "home",
+  "pos": "名詞",
+  "ja": "家、家庭",
+  "def": "Home is the place where you live.",
+  "ex": "Welcome to my home.",
+  "exJa": "私の家へようこそ。"
+ },
+ {
+  "en": "room",
+  "pos": "名詞",
+  "ja": "部屋",
+  "def": "A room is a part of a house with walls and a door.",
+  "ex": "My room is small but nice.",
+  "exJa": "私の部屋は小さいけれどすてきです。"
+ },
+ {
+  "en": "kitchen",
+  "pos": "名詞",
+  "ja": "台所、キッチン",
+  "def": "A kitchen is a room where people cook.",
+  "ex": "My mother is in the kitchen.",
+  "exJa": "母は台所にいます。"
+ },
+ {
+  "en": "bed",
+  "pos": "名詞",
+  "ja": "ベッド",
+  "def": "A bed is a thing you sleep on.",
+  "ex": "I go to bed at ten.",
+  "exJa": "私は10時に寝ます。"
+ },
+ {
+  "en": "door",
+  "pos": "名詞",
+  "ja": "ドア、戸",
+  "def": "You open a door to go into a room.",
+  "ex": "Please close the door.",
+  "exJa": "ドアを閉めてください。"
+ },
+ {
+  "en": "window",
+  "pos": "名詞",
+  "ja": "窓",
+  "def": "A window is a glass part of a wall that lets in light.",
+  "ex": "Open the window, please.",
+  "exJa": "窓を開けてください。"
+ },
+ {
+  "en": "table",
+  "pos": "名詞",
+  "ja": "テーブル",
+  "def": "A table has a flat top and legs. We eat at it.",
+  "ex": "Put the cups on the table.",
+  "exJa": "カップをテーブルに置いて。"
+ },
+ {
+  "en": "box",
+  "pos": "名詞",
+  "ja": "箱",
+  "def": "A box is a thing with flat sides. You put things in it.",
+  "ex": "What is in the box?",
+  "exJa": "箱の中には何がありますか。"
+ },
+ {
+  "en": "clock",
+  "pos": "名詞",
+  "ja": "時計",
+  "def": "A clock shows the time. It is on a wall or table.",
+  "ex": "The clock is on the wall.",
+  "exJa": "時計は壁にかかっています。"
+ },
+ {
+  "en": "phone",
+  "pos": "名詞",
+  "ja": "電話",
+  "def": "A phone lets you talk to people far away.",
+  "ex": "My phone is in my bag.",
+  "exJa": "私の電話はかばんの中です。"
+ },
+ {
+  "en": "computer",
+  "pos": "名詞",
+  "ja": "コンピューター",
+  "def": "A computer is a machine for work, games, and the internet.",
+  "ex": "I use a computer at school.",
+  "exJa": "私は学校でコンピューターを使います。"
+ },
+ {
+  "en": "camera",
+  "pos": "名詞",
+  "ja": "カメラ",
+  "def": "A camera is a machine for taking pictures.",
+  "ex": "This is my new camera.",
+  "exJa": "これは私の新しいカメラです。"
+ },
+ {
+  "en": "piano",
+  "pos": "名詞",
+  "ja": "ピアノ",
+  "def": "A piano is a big instrument with black and white keys.",
+  "ex": "My sister plays the piano well.",
+  "exJa": "姉はピアノを上手に弾きます。"
+ },
+ {
+  "en": "guitar",
+  "pos": "名詞",
+  "ja": "ギター",
+  "def": "A guitar is an instrument with six strings.",
+  "ex": "Can you play the guitar?",
+  "exJa": "あなたはギターを弾けますか。"
+ },
+ {
+  "en": "picture",
+  "pos": "名詞",
+  "ja": "絵、写真",
+  "def": "A picture is a drawing or a photo.",
+  "ex": "Look at this picture.",
+  "exJa": "この写真を見て。"
+ },
+ {
+  "en": "garden",
+  "pos": "名詞",
+  "ja": "庭",
+  "def": "A garden is a place where flowers and plants grow.",
+  "ex": "There are many flowers in our garden.",
+  "exJa": "私たちの庭にはたくさんの花があります。"
+ },
+ {
+  "en": "umbrella",
+  "pos": "名詞",
+  "ja": "かさ",
+  "def": "You use an umbrella when it rains.",
+  "ex": "Take an umbrella with you.",
+  "exJa": "かさを持って行きなさい。"
+ },
+ {
+  "en": "hat",
+  "pos": "名詞",
+  "ja": "帽子",
+  "def": "A hat is a thing you wear on your head.",
+  "ex": "This hat is too big for me.",
+  "exJa": "この帽子は私には大きすぎます。"
+ },
+ {
+  "en": "cap",
+  "pos": "名詞",
+  "ja": "帽子、キャップ",
+  "def": "A cap is a soft hat, often for sports.",
+  "ex": "He wears a baseball cap.",
+  "exJa": "彼は野球帽をかぶっています。"
+ },
+ {
+  "en": "shirt",
+  "pos": "名詞",
+  "ja": "シャツ",
+  "def": "A shirt is clothing for the top of your body.",
+  "ex": "He is wearing a white shirt.",
+  "exJa": "彼は白いシャツを着ています。"
+ },
+ {
+  "en": "shoe",
+  "pos": "名詞",
+  "ja": "くつ",
+  "def": "A shoe is a thing you wear on your foot.",
+  "ex": "These shoes are new.",
+  "exJa": "このくつは新しいです。"
+ },
+ {
+  "en": "sock",
+  "pos": "名詞",
+  "ja": "くつ下",
+  "def": "A sock is soft clothing for your foot.",
+  "ex": "Where are my socks?",
+  "exJa": "私のくつ下はどこですか。"
+ },
+ {
+  "en": "jacket",
+  "pos": "名詞",
+  "ja": "上着、ジャケット",
+  "def": "A jacket is a short coat.",
+  "ex": "It is cold. Wear your jacket.",
+  "exJa": "寒いよ。上着を着なさい。"
+ },
+ {
+  "en": "coat",
+  "pos": "名詞",
+  "ja": "コート",
+  "def": "A coat is warm clothing you wear outside in winter.",
+  "ex": "I need a coat in winter.",
+  "exJa": "冬にはコートが必要です。"
+ },
+ {
+  "en": "bike",
+  "pos": "名詞",
+  "ja": "自転車",
+  "def": "A bike has two wheels. You ride it.",
+  "ex": "I ride my bike to the park.",
+  "exJa": "私は自転車で公園に行きます。"
+ },
+ {
+  "en": "car",
+  "pos": "名詞",
+  "ja": "車",
+  "def": "A car is a machine with four wheels that people drive.",
+  "ex": "My father washes his car on Sunday.",
+  "exJa": "父は日曜日に車を洗います。"
+ },
+ {
+  "en": "bus",
+  "pos": "名詞",
+  "ja": "バス",
+  "def": "A bus is a big car that carries many people.",
+  "ex": "The bus is coming.",
+  "exJa": "バスが来ています。"
+ },
+ {
+  "en": "train",
+  "pos": "名詞",
+  "ja": "電車、列車",
+  "def": "A train runs on tracks and carries many people.",
+  "ex": "We take the train to the city.",
+  "exJa": "私たちは電車で街へ行きます。"
+ },
+ {
+  "en": "plane",
+  "pos": "名詞",
+  "ja": "飛行機",
+  "def": "A plane is a machine that flies in the sky.",
+  "ex": "Look! A plane is flying over the house.",
+  "exJa": "見て。飛行機が家の上を飛んでいます。"
+ },
+ {
+  "en": "boat",
+  "pos": "名詞",
+  "ja": "ボート、船",
+  "def": "A boat is a small ship that goes on water.",
+  "ex": "We can ride a boat on the lake.",
+  "exJa": "私たちは湖でボートに乗れます。"
+ },
+ {
+  "en": "park",
+  "pos": "名詞",
+  "ja": "公園",
+  "def": "A park is a place with grass and trees where people play.",
+  "ex": "Let's play in the park.",
+  "exJa": "公園で遊ぼう。"
+ },
+ {
+  "en": "store",
+  "pos": "名詞",
+  "ja": "店",
+  "def": "A store is a place where you buy things.",
+  "ex": "This store sells fruit.",
+  "exJa": "この店は果物を売っています。"
+ },
+ {
+  "en": "shop",
+  "pos": "名詞",
+  "ja": "店、小売店",
+  "def": "A shop is a small store.",
+  "ex": "There is a flower shop near my house.",
+  "exJa": "私の家の近くに花屋があります。"
+ },
+ {
+  "en": "hospital",
+  "pos": "名詞",
+  "ja": "病院",
+  "def": "A hospital is a place where doctors help sick people.",
+  "ex": "My aunt works at a hospital.",
+  "exJa": "おばは病院で働いています。"
+ },
+ {
+  "en": "restaurant",
+  "pos": "名詞",
+  "ja": "レストラン",
+  "def": "A restaurant is a place where you pay to eat meals.",
+  "ex": "This restaurant has good pizza.",
+  "exJa": "このレストランのピザはおいしいです。"
+ },
+ {
+  "en": "city",
+  "pos": "名詞",
+  "ja": "市、都市",
+  "def": "A city is a big town with many people.",
+  "ex": "I live in a big city.",
+  "exJa": "私は大きな都市に住んでいます。"
+ },
+ {
+  "en": "town",
+  "pos": "名詞",
+  "ja": "町",
+  "def": "A town is a place with houses and shops, smaller than a city.",
+  "ex": "My town has a nice park.",
+  "exJa": "私の町にはすてきな公園があります。"
+ },
+ {
+  "en": "country",
+  "pos": "名詞",
+  "ja": "国",
+  "def": "A country is a land with its own people and flag.",
+  "ex": "What country are you from?",
+  "exJa": "あなたはどこの国の出身ですか。"
+ },
+ {
+  "en": "pool",
+  "pos": "名詞",
+  "ja": "プール",
+  "def": "A pool is a place with water for swimming.",
+  "ex": "We swim in the pool in summer.",
+  "exJa": "私たちは夏にプールで泳ぎます。"
+ },
+ {
+  "en": "beach",
+  "pos": "名詞",
+  "ja": "浜辺、ビーチ",
+  "def": "A beach is the sandy land next to the sea.",
+  "ex": "We are playing on the beach.",
+  "exJa": "私たちは浜辺で遊んでいます。"
+ },
+ {
+  "en": "mountain",
+  "pos": "名詞",
+  "ja": "山",
+  "def": "A mountain is a very high hill.",
+  "ex": "That mountain is very high.",
+  "exJa": "あの山はとても高いです。"
+ },
+ {
+  "en": "river",
+  "pos": "名詞",
+  "ja": "川",
+  "def": "A river is long moving water that goes to the sea.",
+  "ex": "We can fish in this river.",
+  "exJa": "この川で釣りができます。"
+ },
+ {
+  "en": "sea",
+  "pos": "名詞",
+  "ja": "海",
+  "def": "The sea is the big salty water that covers much of the earth.",
+  "ex": "The sea is blue and beautiful.",
+  "exJa": "海は青くて美しいです。"
+ },
+ {
+  "en": "lake",
+  "pos": "名詞",
+  "ja": "湖",
+  "def": "A lake is a big area of water with land around it.",
+  "ex": "There is a boat on the lake.",
+  "exJa": "湖にボートが浮かんでいます。"
+ },
+ {
+  "en": "tree",
+  "pos": "名詞",
+  "ja": "木",
+  "def": "A tree is a tall plant with branches and leaves.",
+  "ex": "There is a big tree in the park.",
+  "exJa": "公園に大きな木があります。"
+ },
+ {
+  "en": "flower",
+  "pos": "名詞",
+  "ja": "花",
+  "def": "A flower is the colorful part of a plant.",
+  "ex": "She is giving flowers to her mother.",
+  "exJa": "彼女はお母さんに花をあげています。"
+ },
+ {
+  "en": "sky",
+  "pos": "名詞",
+  "ja": "空",
+  "def": "The sky is the space above us where clouds are.",
+  "ex": "Birds are flying in the sky.",
+  "exJa": "鳥が空を飛んでいます。"
+ },
+ {
+  "en": "sun",
+  "pos": "名詞",
+  "ja": "太陽",
+  "def": "The sun is the big star that gives us light.",
+  "ex": "The sun is very bright today.",
+  "exJa": "今日は太陽がとてもまぶしいです。"
+ },
+ {
+  "en": "moon",
+  "pos": "名詞",
+  "ja": "月",
+  "def": "The moon shines in the sky at night.",
+  "ex": "The moon is beautiful tonight.",
+  "exJa": "今夜は月がきれいです。"
+ },
+ {
+  "en": "star",
+  "pos": "名詞",
+  "ja": "星",
+  "def": "A star is a small bright light in the night sky.",
+  "ex": "I can see many stars tonight.",
+  "exJa": "今夜はたくさんの星が見えます。"
+ },
+ {
+  "en": "sunny",
+  "pos": "形容詞",
+  "ja": "晴れた",
+  "def": "When it is sunny, the sun is shining.",
+  "ex": "It is sunny today.",
+  "exJa": "今日は晴れています。"
+ },
+ {
+  "en": "rainy",
+  "pos": "形容詞",
+  "ja": "雨の",
+  "def": "When it is rainy, rain is falling.",
+  "ex": "It is rainy, so take an umbrella.",
+  "exJa": "雨なので、かさを持って行きなさい。"
+ },
+ {
+  "en": "cloudy",
+  "pos": "形容詞",
+  "ja": "くもりの",
+  "def": "When it is cloudy, there are many clouds in the sky.",
+  "ex": "It is cloudy this morning.",
+  "exJa": "今朝はくもっています。"
+ },
+ {
+  "en": "snowy",
+  "pos": "形容詞",
+  "ja": "雪の",
+  "def": "When it is snowy, snow is falling.",
+  "ex": "It is cold and snowy today.",
+  "exJa": "今日は寒くて雪が降っています。"
+ },
+ {
+  "en": "windy",
+  "pos": "形容詞",
+  "ja": "風の強い",
+  "def": "When it is windy, the wind blows hard.",
+  "ex": "It is very windy today.",
+  "exJa": "今日はとても風が強いです。"
+ },
+ {
+  "en": "rain",
+  "pos": "名詞",
+  "ja": "雨",
+  "def": "Rain is water that falls from clouds.",
+  "ex": "I like the sound of rain.",
+  "exJa": "私は雨の音が好きです。"
+ },
+ {
+  "en": "snow",
+  "pos": "名詞",
+  "ja": "雪",
+  "def": "Snow is soft white ice that falls in winter.",
+  "ex": "The children are playing in the snow.",
+  "exJa": "子どもたちが雪の中で遊んでいます。"
+ },
+ {
+  "en": "cloud",
+  "pos": "名詞",
+  "ja": "雲",
+  "def": "A cloud is a white or gray thing floating in the sky.",
+  "ex": "Look at that big cloud.",
+  "exJa": "あの大きな雲を見て。"
+ },
+ {
+  "en": "wind",
+  "pos": "名詞",
+  "ja": "風",
+  "def": "Wind is moving air.",
+  "ex": "I can hear the wind outside.",
+  "exJa": "外で風の音が聞こえます。"
+ },
+ {
+  "en": "spring",
+  "pos": "名詞",
+  "ja": "春",
+  "def": "Spring is the season after winter.",
+  "ex": "Flowers bloom in spring.",
+  "exJa": "春には花が咲きます。"
+ },
+ {
+  "en": "summer",
+  "pos": "名詞",
+  "ja": "夏",
+  "def": "Summer is the hottest season of the year.",
+  "ex": "We go to the beach in summer.",
+  "exJa": "私たちは夏に浜辺へ行きます。"
+ },
+ {
+  "en": "fall",
+  "pos": "名詞",
+  "ja": "秋",
+  "def": "Fall is the season after summer.",
+  "ex": "Leaves turn red in fall.",
+  "exJa": "秋には葉が赤くなります。"
+ },
+ {
+  "en": "winter",
+  "pos": "名詞",
+  "ja": "冬",
+  "def": "Winter is the coldest season of the year.",
+  "ex": "It snows a lot here in winter.",
+  "exJa": "ここでは冬にたくさん雪が降ります。"
+ },
+ {
+  "en": "morning",
+  "pos": "名詞",
+  "ja": "朝、午前",
+  "def": "Morning is the early part of the day.",
+  "ex": "I get up at six in the morning.",
+  "exJa": "私は朝6時に起きます。"
+ },
+ {
+  "en": "afternoon",
+  "pos": "名詞",
+  "ja": "午後",
+  "def": "Afternoon is the time between noon and evening.",
+  "ex": "We play tennis in the afternoon.",
+  "exJa": "私たちは午後にテニスをします。"
+ },
+ {
+  "en": "evening",
+  "pos": "名詞",
+  "ja": "夕方、晩",
+  "def": "Evening is the time when the day ends and night begins.",
+  "ex": "I watch TV in the evening.",
+  "exJa": "私は晩にテレビを見ます。"
+ },
+ {
+  "en": "night",
+  "pos": "名詞",
+  "ja": "夜",
+  "def": "Night is the dark time when people sleep.",
+  "ex": "I can see the moon at night.",
+  "exJa": "夜には月が見えます。"
+ },
+ {
+  "en": "time",
+  "pos": "名詞",
+  "ja": "時間、時刻",
+  "def": "We tell time with hours and minutes.",
+  "ex": "What time is it now?",
+  "exJa": "今何時ですか。"
+ },
+ {
+  "en": "hour",
+  "pos": "名詞",
+  "ja": "1時間",
+  "def": "An hour is sixty minutes.",
+  "ex": "I study English for an hour every day.",
+  "exJa": "私は毎日1時間英語を勉強します。"
+ },
+ {
+  "en": "minute",
+  "pos": "名詞",
+  "ja": "分",
+  "def": "A minute is sixty seconds.",
+  "ex": "Wait a minute, please.",
+  "exJa": "少し待ってください。"
+ },
+ {
+  "en": "day",
+  "pos": "名詞",
+  "ja": "日、1日",
+  "def": "A day has twenty-four hours.",
+  "ex": "I play with my dog every day.",
+  "exJa": "私は毎日犬と遊びます。"
+ },
+ {
+  "en": "week",
+  "pos": "名詞",
+  "ja": "週",
+  "def": "A week has seven days.",
+  "ex": "I have English class three times a week.",
+  "exJa": "私は週に3回英語の授業があります。"
+ },
+ {
+  "en": "weekend",
+  "pos": "名詞",
+  "ja": "週末",
+  "def": "The weekend is Saturday and Sunday.",
+  "ex": "What do you do on weekends?",
+  "exJa": "週末は何をしますか。"
+ },
+ {
+  "en": "month",
+  "pos": "名詞",
+  "ja": "月、1か月",
+  "def": "A month is about thirty days.",
+  "ex": "There are twelve months in a year.",
+  "exJa": "1年は12か月あります。"
+ },
+ {
+  "en": "year",
+  "pos": "名詞",
+  "ja": "年、1年",
+  "def": "A year has twelve months.",
+  "ex": "My brother is twelve years old.",
+  "exJa": "弟は12歳です。"
+ },
+ {
+  "en": "today",
+  "pos": "副詞",
+  "ja": "今日",
+  "def": "Today means this day.",
+  "ex": "What day is it today?",
+  "exJa": "今日は何曜日ですか。"
+ },
+ {
+  "en": "tomorrow",
+  "pos": "副詞",
+  "ja": "明日",
+  "def": "Tomorrow means the day after today.",
+  "ex": "I have a test tomorrow.",
+  "exJa": "明日テストがあります。"
+ },
+ {
+  "en": "birthday",
+  "pos": "名詞",
+  "ja": "誕生日",
+  "def": "Your birthday is the day you were born.",
+  "ex": "When is your birthday?",
+  "exJa": "あなたの誕生日はいつですか。"
+ },
+ {
+  "en": "holiday",
+  "pos": "名詞",
+  "ja": "休日、祝日",
+  "def": "A holiday is a day with no school or work.",
+  "ex": "Tomorrow is a holiday.",
+  "exJa": "明日は祝日です。"
+ },
+ {
+  "en": "vacation",
+  "pos": "名詞",
+  "ja": "休暇、休み",
+  "def": "A vacation is a long time with no school or work.",
+  "ex": "Summer vacation starts next week.",
+  "exJa": "夏休みは来週始まります。"
+ },
+ {
+  "en": "party",
+  "pos": "名詞",
+  "ja": "パーティー",
+  "def": "A party is a time when people meet to have fun.",
+  "ex": "Let's have a birthday party.",
+  "exJa": "誕生日パーティーをしましょう。"
+ },
+ {
+  "en": "one",
+  "pos": "名詞",
+  "ja": "1、ひとつ",
+  "def": "One is the number 1.",
+  "ex": "I have one brother.",
+  "exJa": "私には兄弟が1人います。"
+ },
+ {
+  "en": "two",
+  "pos": "名詞",
+  "ja": "2、ふたつ",
+  "def": "Two is one plus one.",
+  "ex": "I have two cats.",
+  "exJa": "私はネコを2匹飼っています。"
+ },
+ {
+  "en": "three",
+  "pos": "名詞",
+  "ja": "3、みっつ",
+  "def": "Three is two plus one.",
+  "ex": "Three students are in the room.",
+  "exJa": "部屋には3人の生徒がいます。"
+ },
+ {
+  "en": "four",
+  "pos": "名詞",
+  "ja": "4、よっつ",
+  "def": "Four is three plus one.",
+  "ex": "There are four people in my family.",
+  "exJa": "私の家族は4人です。"
+ },
+ {
+  "en": "five",
+  "pos": "名詞",
+  "ja": "5、いつつ",
+  "def": "Five is four plus one.",
+  "ex": "My hand has five fingers.",
+  "exJa": "私の手には5本の指があります。"
+ },
+ {
+  "en": "six",
+  "pos": "名詞",
+  "ja": "6、むっつ",
+  "def": "Six is five plus one.",
+  "ex": "My little sister is six.",
+  "exJa": "妹は6歳です。"
+ },
+ {
+  "en": "seven",
+  "pos": "名詞",
+  "ja": "7、ななつ",
+  "def": "Seven is six plus one.",
+  "ex": "I have seven pencils.",
+  "exJa": "私は鉛筆を7本持っています。"
+ },
+ {
+  "en": "eight",
+  "pos": "名詞",
+  "ja": "8、やっつ",
+  "def": "Eight is seven plus one.",
+  "ex": "School starts at eight.",
+  "exJa": "学校は8時に始まります。"
+ },
+ {
+  "en": "nine",
+  "pos": "名詞",
+  "ja": "9、ここのつ",
+  "def": "Nine is eight plus one.",
+  "ex": "I go to bed at nine.",
+  "exJa": "私は9時に寝ます。"
+ },
+ {
+  "en": "ten",
+  "pos": "名詞",
+  "ja": "10、とお",
+  "def": "Ten is nine plus one.",
+  "ex": "Count from one to ten.",
+  "exJa": "1から10まで数えなさい。"
+ },
+ {
+  "en": "eleven",
+  "pos": "名詞",
+  "ja": "11",
+  "def": "Eleven is ten plus one.",
+  "ex": "There are eleven players on a soccer team.",
+  "exJa": "サッカーのチームには11人の選手がいます。"
+ },
+ {
+  "en": "twelve",
+  "pos": "名詞",
+  "ja": "12",
+  "def": "Twelve is eleven plus one.",
+  "ex": "Lunch is at twelve.",
+  "exJa": "昼食は12時です。"
+ },
+ {
+  "en": "twenty",
+  "pos": "名詞",
+  "ja": "20",
+  "def": "Twenty is ten plus ten.",
+  "ex": "There are twenty desks in the classroom.",
+  "exJa": "教室には机が20あります。"
+ },
+ {
+  "en": "hundred",
+  "pos": "名詞",
+  "ja": "百",
+  "def": "A hundred is ten times ten.",
+  "ex": "This pen is one hundred yen.",
+  "exJa": "このペンは100円です。"
+ },
+ {
+  "en": "number",
+  "pos": "名詞",
+  "ja": "数、番号",
+  "def": "A number is a word or sign like 1, 2, or 3.",
+  "ex": "What is your phone number?",
+  "exJa": "あなたの電話番号は何番ですか。"
+ },
+ {
+  "en": "first",
+  "pos": "形容詞",
+  "ja": "最初の、1番目の",
+  "def": "First means number one in order.",
+  "ex": "My first class is math.",
+  "exJa": "最初の授業は数学です。"
+ },
+ {
+  "en": "Sunday",
+  "pos": "名詞",
+  "ja": "日曜日",
+  "def": "Sunday is the day before Monday.",
+  "ex": "I play soccer on Sunday.",
+  "exJa": "私は日曜日にサッカーをします。"
+ },
+ {
+  "en": "Monday",
+  "pos": "名詞",
+  "ja": "月曜日",
+  "def": "Monday is the day after Sunday.",
+  "ex": "We have music on Monday.",
+  "exJa": "月曜日に音楽の授業があります。"
+ },
+ {
+  "en": "Tuesday",
+  "pos": "名詞",
+  "ja": "火曜日",
+  "def": "Tuesday is the day after Monday.",
+  "ex": "I have a piano lesson on Tuesday.",
+  "exJa": "火曜日にピアノのレッスンがあります。"
+ },
+ {
+  "en": "Wednesday",
+  "pos": "名詞",
+  "ja": "水曜日",
+  "def": "Wednesday is the day after Tuesday.",
+  "ex": "Today is Wednesday.",
+  "exJa": "今日は水曜日です。"
+ },
+ {
+  "en": "Thursday",
+  "pos": "名詞",
+  "ja": "木曜日",
+  "def": "Thursday is the day after Wednesday.",
+  "ex": "We have a test on Thursday.",
+  "exJa": "木曜日にテストがあります。"
+ },
+ {
+  "en": "Friday",
+  "pos": "名詞",
+  "ja": "金曜日",
+  "def": "Friday is the day after Thursday.",
+  "ex": "I go to the library on Friday.",
+  "exJa": "私は金曜日に図書館へ行きます。"
+ },
+ {
+  "en": "Saturday",
+  "pos": "名詞",
+  "ja": "土曜日",
+  "def": "Saturday is the day after Friday.",
+  "ex": "I help my mother on Saturday.",
+  "exJa": "私は土曜日に母の手伝いをします。"
+ },
+ {
+  "en": "January",
+  "pos": "名詞",
+  "ja": "1月",
+  "def": "January is the first month of the year.",
+  "ex": "It is very cold in January.",
+  "exJa": "1月はとても寒いです。"
+ },
+ {
+  "en": "February",
+  "pos": "名詞",
+  "ja": "2月",
+  "def": "February is the second month of the year.",
+  "ex": "February is a short month.",
+  "exJa": "2月は短い月です。"
+ },
+ {
+  "en": "March",
+  "pos": "名詞",
+  "ja": "3月",
+  "def": "March is the third month of the year.",
+  "ex": "My birthday is in March.",
+  "exJa": "私の誕生日は3月です。"
+ },
+ {
+  "en": "April",
+  "pos": "名詞",
+  "ja": "4月",
+  "def": "April is the fourth month of the year.",
+  "ex": "The new school year starts in April.",
+  "exJa": "新しい学年は4月に始まります。"
+ },
+ {
+  "en": "May",
+  "pos": "名詞",
+  "ja": "5月",
+  "def": "May is the fifth month of the year.",
+  "ex": "We have a long holiday in May.",
+  "exJa": "5月には長い休みがあります。"
+ },
+ {
+  "en": "June",
+  "pos": "名詞",
+  "ja": "6月",
+  "def": "June is the sixth month of the year.",
+  "ex": "It rains a lot in June.",
+  "exJa": "6月はたくさん雨が降ります。"
+ },
+ {
+  "en": "July",
+  "pos": "名詞",
+  "ja": "7月",
+  "def": "July is the seventh month of the year.",
+  "ex": "Summer vacation starts in July.",
+  "exJa": "夏休みは7月に始まります。"
+ },
+ {
+  "en": "August",
+  "pos": "名詞",
+  "ja": "8月",
+  "def": "August is the eighth month of the year.",
+  "ex": "It is very hot in August.",
+  "exJa": "8月はとても暑いです。"
+ },
+ {
+  "en": "September",
+  "pos": "名詞",
+  "ja": "9月",
+  "def": "September is the ninth month of the year.",
+  "ex": "My sister's birthday is in September.",
+  "exJa": "姉の誕生日は9月です。"
+ },
+ {
+  "en": "October",
+  "pos": "名詞",
+  "ja": "10月",
+  "def": "October is the tenth month of the year.",
+  "ex": "The leaves are red in October.",
+  "exJa": "10月は木の葉が赤いです。"
+ },
+ {
+  "en": "November",
+  "pos": "名詞",
+  "ja": "11月",
+  "def": "November is the eleventh month of the year.",
+  "ex": "It is cool in November.",
+  "exJa": "11月は涼しいです。"
+ },
+ {
+  "en": "December",
+  "pos": "名詞",
+  "ja": "12月",
+  "def": "December is the last month of the year.",
+  "ex": "We have a party in December.",
+  "exJa": "12月にパーティーをします。"
+ },
+ {
+  "en": "sport",
+  "pos": "名詞",
+  "ja": "スポーツ",
+  "def": "A sport is a game like soccer or tennis.",
+  "ex": "Swimming is my favorite sport.",
+  "exJa": "水泳は私の大好きなスポーツです。"
+ },
+ {
+  "en": "soccer",
+  "pos": "名詞",
+  "ja": "サッカー",
+  "def": "Soccer is a game where players kick a ball into a goal.",
+  "ex": "Let's play soccer after school.",
+  "exJa": "放課後サッカーをしよう。"
+ },
+ {
+  "en": "baseball",
+  "pos": "名詞",
+  "ja": "野球",
+  "def": "Baseball is a game played with a bat and a ball.",
+  "ex": "My brother is on the baseball team.",
+  "exJa": "兄は野球部に入っています。"
+ },
+ {
+  "en": "tennis",
+  "pos": "名詞",
+  "ja": "テニス",
+  "def": "Tennis is a game where players hit a ball over a net.",
+  "ex": "She plays tennis every Sunday.",
+  "exJa": "彼女は毎週日曜日にテニスをします。"
+ },
+ {
+  "en": "basketball",
+  "pos": "名詞",
+  "ja": "バスケットボール",
+  "def": "Basketball is a game where players throw a ball into a high basket.",
+  "ex": "He is very good at basketball.",
+  "exJa": "彼はバスケットボールがとても上手です。"
+ },
+ {
+  "en": "volleyball",
+  "pos": "名詞",
+  "ja": "バレーボール",
+  "def": "In volleyball, players hit a ball over a high net.",
+  "ex": "Our class plays volleyball today.",
+  "exJa": "私たちのクラスは今日バレーボールをします。"
+ },
+ {
+  "en": "ball",
+  "pos": "名詞",
+  "ja": "ボール",
+  "def": "A ball is a round thing you throw, kick, or hit.",
+  "ex": "Throw the ball to me.",
+  "exJa": "私にボールを投げて。"
+ },
+ {
+  "en": "team",
+  "pos": "名詞",
+  "ja": "チーム",
+  "def": "A team is a group of people who play or work together.",
+  "ex": "Our team is very strong.",
+  "exJa": "私たちのチームはとても強いです。"
+ },
+ {
+  "en": "game",
+  "pos": "名詞",
+  "ja": "試合、ゲーム",
+  "def": "A game is something you play for fun or to win.",
+  "ex": "We have a soccer game tomorrow.",
+  "exJa": "明日サッカーの試合があります。"
+ },
+ {
+  "en": "fun",
+  "pos": "名詞",
+  "ja": "楽しみ、楽しいこと",
+  "def": "Fun is a good time that makes you happy.",
+  "ex": "Let's have fun at the party.",
+  "exJa": "パーティーで楽しもう。"
+ },
+ {
+  "en": "happy",
+  "pos": "形容詞",
+  "ja": "うれしい、幸せな",
+  "def": "When you are happy, you feel good and smile.",
+  "ex": "I am happy to see you.",
+  "exJa": "あなたに会えてうれしいです。"
+ },
+ {
+  "en": "sad",
+  "pos": "形容詞",
+  "ja": "悲しい",
+  "def": "When you are sad, you feel bad and may cry.",
+  "ex": "I feel sad today.",
+  "exJa": "今日は悲しい気分です。"
+ },
+ {
+  "en": "big",
+  "pos": "形容詞",
+  "ja": "大きい",
+  "def": "Big means large in size.",
+  "ex": "Elephants are very big animals.",
+  "exJa": "ゾウはとても大きな動物です。"
+ },
+ {
+  "en": "small",
+  "pos": "形容詞",
+  "ja": "小さい",
+  "def": "Small means little in size.",
+  "ex": "This shirt is too small for me.",
+  "exJa": "このシャツは私には小さすぎます。"
+ },
+ {
+  "en": "little",
+  "pos": "形容詞",
+  "ja": "小さい、少しの",
+  "def": "Something little is small.",
+  "ex": "I have a little sister.",
+  "exJa": "私には妹がいます。"
+ },
+ {
+  "en": "long",
+  "pos": "形容詞",
+  "ja": "長い",
+  "def": "Long means far from one end to the other.",
+  "ex": "This river is very long.",
+  "exJa": "この川はとても長いです。"
+ },
+ {
+  "en": "short",
+  "pos": "形容詞",
+  "ja": "短い、背が低い",
+  "def": "Short means not long or not tall.",
+  "ex": "My hair is short.",
+  "exJa": "私の髪は短いです。"
+ },
+ {
+  "en": "tall",
+  "pos": "形容詞",
+  "ja": "背が高い、高い",
+  "def": "Tall means higher than most people or things.",
+  "ex": "My father is very tall.",
+  "exJa": "父はとても背が高いです。"
+ },
+ {
+  "en": "high",
+  "pos": "形容詞",
+  "ja": "高い",
+  "def": "Something high is far above the ground.",
+  "ex": "That wall is very high.",
+  "exJa": "あの壁はとても高いです。"
+ },
+ {
+  "en": "new",
+  "pos": "形容詞",
+  "ja": "新しい",
+  "def": "Something new is not old. It is just made or bought.",
+  "ex": "I have a new bike.",
+  "exJa": "私は新しい自転車を持っています。"
+ },
+ {
+  "en": "old",
+  "pos": "形容詞",
+  "ja": "古い、年をとった",
+  "def": "Something old has been here for a long time.",
+  "ex": "How old are you?",
+  "exJa": "あなたは何歳ですか。"
+ },
+ {
+  "en": "young",
+  "pos": "形容詞",
+  "ja": "若い",
+  "def": "Someone young is not old, like a child.",
+  "ex": "My aunt is young and kind.",
+  "exJa": "おばは若くて親切です。"
+ },
+ {
+  "en": "good",
+  "pos": "形容詞",
+  "ja": "よい、上手な",
+  "def": "Something good is nice, right, or well done.",
+  "ex": "This is a good book.",
+  "exJa": "これはよい本です。"
+ },
+ {
+  "en": "bad",
+  "pos": "形容詞",
+  "ja": "悪い",
+  "def": "Something bad is not good.",
+  "ex": "Don't say bad words.",
+  "exJa": "悪い言葉を言ってはいけません。"
+ },
+ {
+  "en": "nice",
+  "pos": "形容詞",
+  "ja": "すてきな、よい",
+  "def": "Something nice is pleasant and good.",
+  "ex": "Nice to meet you.",
+  "exJa": "はじめまして。"
+ },
+ {
+  "en": "great",
+  "pos": "形容詞",
+  "ja": "すばらしい、偉大な",
+  "def": "Something great is very good.",
+  "ex": "That is a great idea!",
+  "exJa": "それはすばらしい考えですね。"
+ },
+ {
+  "en": "wonderful",
+  "pos": "形容詞",
+  "ja": "すばらしい",
+  "def": "Something wonderful is very, very good.",
+  "ex": "This is a wonderful picture.",
+  "exJa": "これはすばらしい絵です。"
+ },
+ {
+  "en": "beautiful",
+  "pos": "形容詞",
+  "ja": "美しい",
+  "def": "Something beautiful is very nice to look at.",
+  "ex": "Those flowers are beautiful.",
+  "exJa": "あの花は美しいです。"
+ },
+ {
+  "en": "pretty",
+  "pos": "形容詞",
+  "ja": "かわいい、きれいな",
+  "def": "Pretty means nice and lovely to look at.",
+  "ex": "Your dress is very pretty.",
+  "exJa": "あなたのドレスはとてもかわいいです。"
+ },
+ {
+  "en": "cute",
+  "pos": "形容詞",
+  "ja": "かわいい",
+  "def": "Something cute is small and sweet, like a baby animal.",
+  "ex": "Your cat is so cute.",
+  "exJa": "あなたのネコはとてもかわいいですね。"
+ },
+ {
+  "en": "kind",
+  "pos": "形容詞",
+  "ja": "親切な、優しい",
+  "def": "A kind person is nice and helps others.",
+  "ex": "She is kind to everyone.",
+  "exJa": "彼女はみんなに親切です。"
+ },
+ {
+  "en": "busy",
+  "pos": "形容詞",
+  "ja": "忙しい",
+  "def": "When you are busy, you have many things to do.",
+  "ex": "My mother is busy every morning.",
+  "exJa": "母は毎朝忙しいです。"
+ },
+ {
+  "en": "free",
+  "pos": "形容詞",
+  "ja": "ひまな、自由な",
+  "def": "When you are free, you have nothing to do.",
+  "ex": "Are you free this afternoon?",
+  "exJa": "今日の午後はひまですか。"
+ },
+ {
+  "en": "hungry",
+  "pos": "形容詞",
+  "ja": "おなかがすいた",
+  "def": "When you are hungry, you want to eat.",
+  "ex": "Are you hungry?",
+  "exJa": "おなかはすいていますか。"
+ },
+ {
+  "en": "sleepy",
+  "pos": "形容詞",
+  "ja": "眠い",
+  "def": "When you are sleepy, you want to sleep.",
+  "ex": "I am sleepy this morning.",
+  "exJa": "今朝は眠いです。"
+ },
+ {
+  "en": "hot",
+  "pos": "形容詞",
+  "ja": "暑い、熱い",
+  "def": "When it is hot, you feel very warm.",
+  "ex": "It is hot today.",
+  "exJa": "今日は暑いです。"
+ },
+ {
+  "en": "cold",
+  "pos": "形容詞",
+  "ja": "寒い、冷たい",
+  "def": "Something cold is not warm at all.",
+  "ex": "This water is cold.",
+  "exJa": "この水は冷たいです。"
+ },
+ {
+  "en": "warm",
+  "pos": "形容詞",
+  "ja": "暖かい",
+  "def": "Something warm is a little hot, in a nice way.",
+  "ex": "It is warm in spring.",
+  "exJa": "春は暖かいです。"
+ },
+ {
+  "en": "cool",
+  "pos": "形容詞",
+  "ja": "涼しい、かっこいい",
+  "def": "Something cool is a little cold, in a nice way.",
+  "ex": "It is cool in the evening.",
+  "exJa": "夕方は涼しいです。"
+ },
+ {
+  "en": "fast",
+  "pos": "形容詞",
+  "ja": "速い",
+  "def": "Something fast moves very quickly.",
+  "ex": "He is a fast runner.",
+  "exJa": "彼は走るのが速いです。"
+ },
+ {
+  "en": "slow",
+  "pos": "形容詞",
+  "ja": "遅い、ゆっくりした",
+  "def": "Something slow does not move quickly.",
+  "ex": "The turtle is slow.",
+  "exJa": "そのカメは遅いです。"
+ },
+ {
+  "en": "late",
+  "pos": "形容詞",
+  "ja": "遅れた、遅い",
+  "def": "If you are late, you come after the right time.",
+  "ex": "Don't be late for school.",
+  "exJa": "学校に遅れてはいけません。"
+ },
+ {
+  "en": "easy",
+  "pos": "形容詞",
+  "ja": "簡単な、易しい",
+  "def": "Something easy is not hard to do.",
+  "ex": "This test is easy.",
+  "exJa": "このテストは簡単です。"
+ },
+ {
+  "en": "interesting",
+  "pos": "形容詞",
+  "ja": "おもしろい、興味深い",
+  "def": "Something interesting makes you want to know more.",
+  "ex": "This book is very interesting.",
+  "exJa": "この本はとてもおもしろいです。"
+ },
+ {
+  "en": "famous",
+  "pos": "形容詞",
+  "ja": "有名な",
+  "def": "Someone famous is known by many people.",
+  "ex": "This park is famous for its cherry trees.",
+  "exJa": "この公園は桜の木で有名です。"
+ },
+ {
+  "en": "heavy",
+  "pos": "形容詞",
+  "ja": "重い",
+  "def": "Something heavy is hard to lift.",
+  "ex": "This box is very heavy.",
+  "exJa": "この箱はとても重いです。"
+ },
+ {
+  "en": "strong",
+  "pos": "形容詞",
+  "ja": "強い",
+  "def": "Someone strong has a lot of power.",
+  "ex": "My father is strong.",
+  "exJa": "父は力が強いです。"
+ },
+ {
+  "en": "fine",
+  "pos": "形容詞",
+  "ja": "元気な、晴れた",
+  "def": "If you are fine, you are well and healthy.",
+  "ex": "I am fine, thank you.",
+  "exJa": "元気です、ありがとう。"
+ },
+ {
+  "en": "sorry",
+  "pos": "形容詞",
+  "ja": "すまなく思う、気の毒な",
+  "def": "You say sorry when you do something wrong.",
+  "ex": "I am sorry. I can't go with you.",
+  "exJa": "ごめんなさい。一緒に行けません。"
+ },
+ {
+  "en": "right",
+  "pos": "形容詞",
+  "ja": "正しい、右の",
+  "def": "Right means correct, not wrong.",
+  "ex": "Your answer is right.",
+  "exJa": "あなたの答えは正しいです。"
+ },
+ {
+  "en": "different",
+  "pos": "形容詞",
+  "ja": "違う、異なる",
+  "def": "Different means not the same.",
+  "ex": "My bag is different from yours.",
+  "exJa": "私のかばんはあなたのとは違います。"
+ },
+ {
+  "en": "many",
+  "pos": "形容詞",
+  "ja": "たくさんの、多くの",
+  "def": "Many means a lot of things or people.",
+  "ex": "I have many friends.",
+  "exJa": "私にはたくさんの友だちがいます。"
+ },
+ {
+  "en": "every",
+  "pos": "形容詞",
+  "ja": "毎、すべての",
+  "def": "Every means each one of a group.",
+  "ex": "I walk to school every day.",
+  "exJa": "私は毎日歩いて学校へ行きます。"
+ },
+ {
+  "en": "all",
+  "pos": "形容詞",
+  "ja": "すべての、全部の",
+  "def": "All means every one of a group.",
+  "ex": "All the students are in the gym.",
+  "exJa": "生徒は全員体育館にいます。"
+ },
+ {
+  "en": "very",
+  "pos": "副詞",
+  "ja": "とても",
+  "def": "Very makes a word stronger, like very big.",
+  "ex": "It is very cold today.",
+  "exJa": "今日はとても寒いです。"
+ },
+ {
+  "en": "too",
+  "pos": "副詞",
+  "ja": "もまた、あまりに",
+  "def": "Too means also, or more than you need.",
+  "ex": "I like dogs, too.",
+  "exJa": "私も犬が好きです。"
+ },
+ {
+  "en": "well",
+  "pos": "副詞",
+  "ja": "上手に、よく",
+  "def": "Well means in a good way.",
+  "ex": "She sings very well.",
+  "exJa": "彼女はとても上手に歌います。"
+ },
+ {
+  "en": "often",
+  "pos": "副詞",
+  "ja": "よく、しばしば",
+  "def": "Often means many times.",
+  "ex": "I often go to the park.",
+  "exJa": "私はよく公園に行きます。"
+ },
+ {
+  "en": "sometimes",
+  "pos": "副詞",
+  "ja": "ときどき",
+  "def": "Sometimes means at some times but not always.",
+  "ex": "I sometimes cook dinner.",
+  "exJa": "私はときどき夕食を作ります。"
+ },
+ {
+  "en": "usually",
+  "pos": "副詞",
+  "ja": "たいてい、ふつうは",
+  "def": "Usually means most of the time.",
+  "ex": "I usually get up at seven.",
+  "exJa": "私はたいてい7時に起きます。"
+ },
+ {
+  "en": "here",
+  "pos": "副詞",
+  "ja": "ここに、ここで",
+  "def": "Here means at this place.",
+  "ex": "Come here, please.",
+  "exJa": "ここに来てください。"
+ },
+ {
+  "en": "there",
+  "pos": "副詞",
+  "ja": "そこに、そこで",
+  "def": "There means at that place.",
+  "ex": "Your bag is over there.",
+  "exJa": "あなたのかばんはあそこにあります。"
+ },
+ {
+  "en": "now",
+  "pos": "副詞",
+  "ja": "今",
+  "def": "Now means at this time.",
+  "ex": "What are you doing now?",
+  "exJa": "あなたは今何をしていますか。"
+ },
+ {
+  "en": "eat",
+  "pos": "動詞",
+  "ja": "食べる",
+  "def": "To eat is to put food in your mouth and swallow it.",
+  "ex": "We eat lunch at noon.",
+  "exJa": "私たちは正午に昼食を食べます。"
+ },
+ {
+  "en": "drink",
+  "pos": "動詞",
+  "ja": "飲む",
+  "def": "To drink is to take water or juice into your mouth.",
+  "ex": "Drink some water.",
+  "exJa": "水を飲みなさい。"
+ },
+ {
+  "en": "run",
+  "pos": "動詞",
+  "ja": "走る",
+  "def": "To run is to move very fast on your feet.",
+  "ex": "I run in the park every morning.",
+  "exJa": "私は毎朝公園を走ります。"
+ },
+ {
+  "en": "walk",
+  "pos": "動詞",
+  "ja": "歩く",
+  "def": "To walk is to move on your feet, not fast.",
+  "ex": "Let's walk to the station.",
+  "exJa": "駅まで歩きましょう。"
+ },
+ {
+  "en": "swim",
+  "pos": "動詞",
+  "ja": "泳ぐ",
+  "def": "To swim is to move through water using your arms and legs.",
+  "ex": "Can you swim fast?",
+  "exJa": "あなたは速く泳げますか。"
+ },
+ {
+  "en": "sing",
+  "pos": "動詞",
+  "ja": "歌う",
+  "def": "To sing is to make music with your voice.",
+  "ex": "We sing songs in music class.",
+  "exJa": "私たちは音楽の授業で歌を歌います。"
+ },
+ {
+  "en": "dance",
+  "pos": "動詞",
+  "ja": "踊る",
+  "def": "To dance is to move your body to music.",
+  "ex": "They are dancing on the stage.",
+  "exJa": "彼らはステージで踊っています。"
+ },
+ {
+  "en": "jump",
+  "pos": "動詞",
+  "ja": "跳ぶ、ジャンプする",
+  "def": "To jump is to push yourself up into the air.",
+  "ex": "The cat can jump high.",
+  "exJa": "ネコは高く跳べます。"
+ },
+ {
+  "en": "play",
+  "pos": "動詞",
+  "ja": "遊ぶ、する",
+  "def": "To play is to have fun, or to do a sport or music.",
+  "ex": "Do you play any sports?",
+  "exJa": "あなたは何かスポーツをしますか。"
+ },
+ {
+  "en": "like",
+  "pos": "動詞",
+  "ja": "好きだ、好む",
+  "def": "To like something is to think it is good or nice.",
+  "ex": "I like dogs very much.",
+  "exJa": "私は犬がとても好きです。"
+ },
+ {
+  "en": "love",
+  "pos": "動詞",
+  "ja": "愛する、大好きだ",
+  "def": "To love is to like someone or something very much.",
+  "ex": "I love my family.",
+  "exJa": "私は家族を愛しています。"
+ },
+ {
+  "en": "have",
+  "pos": "動詞",
+  "ja": "持っている、食べる",
+  "def": "To have something means it is yours.",
+  "ex": "I have two brothers.",
+  "exJa": "私には兄弟が2人います。"
+ },
+ {
+  "en": "want",
+  "pos": "動詞",
+  "ja": "ほしい、望む",
+  "def": "To want something is to wish to have it.",
+  "ex": "I want a new bike.",
+  "exJa": "私は新しい自転車がほしいです。"
+ },
+ {
+  "en": "need",
+  "pos": "動詞",
+  "ja": "必要とする",
+  "def": "To need something means you must have it.",
+  "ex": "Plants need water.",
+  "exJa": "植物には水が必要です。"
+ },
+ {
+  "en": "go",
+  "pos": "動詞",
+  "ja": "行く",
+  "def": "To go is to move from one place to another.",
+  "ex": "Where do you go on Sundays?",
+  "exJa": "あなたは日曜日にはどこへ行きますか。"
+ },
+ {
+  "en": "come",
+  "pos": "動詞",
+  "ja": "来る",
+  "def": "To come is to move to where someone is.",
+  "ex": "Can you come to my party?",
+  "exJa": "私のパーティーに来られますか。"
+ },
+ {
+  "en": "see",
+  "pos": "動詞",
+  "ja": "見る、見える",
+  "def": "To see is to know something is there by using your eyes.",
+  "ex": "I can see a bird in the tree.",
+  "exJa": "木の上に鳥が見えます。"
+ },
+ {
+  "en": "look",
+  "pos": "動詞",
+  "ja": "見る",
+  "def": "To look is to turn your eyes toward something.",
+  "ex": "Look at the board.",
+  "exJa": "黒板を見なさい。"
+ },
+ {
+  "en": "watch",
+  "pos": "動詞",
+  "ja": "見る、じっと見る",
+  "def": "To watch is to look at something for some time.",
+  "ex": "I watch TV after dinner.",
+  "exJa": "私は夕食後にテレビを見ます。"
+ },
+ {
+  "en": "listen",
+  "pos": "動詞",
+  "ja": "聞く",
+  "def": "To listen is to try to hear something.",
+  "ex": "Listen to your teacher.",
+  "exJa": "先生の話を聞きなさい。"
+ },
+ {
+  "en": "read",
+  "pos": "動詞",
+  "ja": "読む",
+  "def": "To read is to look at words and understand them.",
+  "ex": "My father is reading a newspaper.",
+  "exJa": "父は新聞を読んでいます。"
+ },
+ {
+  "en": "write",
+  "pos": "動詞",
+  "ja": "書く",
+  "def": "To write is to put words on paper.",
+  "ex": "Write your name here.",
+  "exJa": "ここに名前を書いてください。"
+ },
+ {
+  "en": "speak",
+  "pos": "動詞",
+  "ja": "話す",
+  "def": "To speak is to say words.",
+  "ex": "Can you speak English?",
+  "exJa": "あなたは英語を話せますか。"
+ },
+ {
+  "en": "talk",
+  "pos": "動詞",
+  "ja": "話す、しゃべる",
+  "def": "To talk is to speak with someone.",
+  "ex": "We talk on the phone every night.",
+  "exJa": "私たちは毎晩電話で話します。"
+ },
+ {
+  "en": "study",
+  "pos": "動詞",
+  "ja": "勉強する",
+  "def": "To study is to learn about something.",
+  "ex": "She is studying in her room.",
+  "exJa": "彼女は自分の部屋で勉強しています。"
+ },
+ {
+  "en": "know",
+  "pos": "動詞",
+  "ja": "知っている",
+  "def": "To know is to have something in your mind.",
+  "ex": "Do you know that boy?",
+  "exJa": "あなたはあの男の子を知っていますか。"
+ },
+ {
+  "en": "make",
+  "pos": "動詞",
+  "ja": "作る",
+  "def": "To make is to build or create something.",
+  "ex": "I make breakfast on Sundays.",
+  "exJa": "私は日曜日に朝食を作ります。"
+ },
+ {
+  "en": "cook",
+  "pos": "動詞",
+  "ja": "料理する",
+  "def": "To cook is to make food hot and ready to eat.",
+  "ex": "Can you cook?",
+  "exJa": "あなたは料理ができますか。"
+ },
+ {
+  "en": "open",
+  "pos": "動詞",
+  "ja": "開ける",
+  "def": "To open is to move something so it is not closed.",
+  "ex": "Open your textbook to page ten.",
+  "exJa": "教科書の10ページを開きなさい。"
+ },
+ {
+  "en": "close",
+  "pos": "動詞",
+  "ja": "閉める、閉じる",
+  "def": "To close is to shut something.",
+  "ex": "Close your eyes.",
+  "exJa": "目を閉じて。"
+ },
+ {
+  "en": "sit",
+  "pos": "動詞",
+  "ja": "座る",
+  "def": "To sit is to rest on a chair or the floor.",
+  "ex": "Sit down, please.",
+  "exJa": "座ってください。"
+ },
+ {
+  "en": "stand",
+  "pos": "動詞",
+  "ja": "立つ",
+  "def": "To stand is to be on your feet.",
+  "ex": "Please stand up.",
+  "exJa": "立ってください。"
+ },
+ {
+  "en": "help",
+  "pos": "動詞",
+  "ja": "手伝う、助ける",
+  "def": "To help is to do something useful for someone.",
+  "ex": "Can you help me?",
+  "exJa": "手伝ってくれますか。"
+ },
+ {
+  "en": "use",
+  "pos": "動詞",
+  "ja": "使う",
+  "def": "To use something is to do a job with it.",
+  "ex": "I use this bag every day.",
+  "exJa": "私は毎日このかばんを使います。"
+ },
+ {
+  "en": "live",
+  "pos": "動詞",
+  "ja": "住む",
+  "def": "To live somewhere is to have your home there.",
+  "ex": "Where do you live?",
+  "exJa": "あなたはどこに住んでいますか。"
+ },
+ {
+  "en": "get",
+  "pos": "動詞",
+  "ja": "手に入れる、もらう",
+  "def": "To get something is to receive or take it.",
+  "ex": "I get a present on my birthday.",
+  "exJa": "私は誕生日にプレゼントをもらいます。"
+ },
+ {
+  "en": "take",
+  "pos": "動詞",
+  "ja": "取る、持っていく",
+  "def": "To take is to get something into your hand.",
+  "ex": "Take this book, please.",
+  "exJa": "この本を持っていってください。"
+ },
+ {
+  "en": "give",
+  "pos": "動詞",
+  "ja": "与える、あげる",
+  "def": "To give is to let someone have something.",
+  "ex": "Please give me some water.",
+  "exJa": "水を少しください。"
+ },
+ {
+  "en": "bring",
+  "pos": "動詞",
+  "ja": "持ってくる",
+  "def": "To bring is to carry something to a place.",
+  "ex": "Bring your lunch tomorrow.",
+  "exJa": "明日はお昼ご飯を持ってきてね。"
+ },
+ {
+  "en": "put",
+  "pos": "動詞",
+  "ja": "置く",
+  "def": "To put is to move something to a place.",
+  "ex": "Put your bag here.",
+  "exJa": "かばんをここに置いて。"
+ },
+ {
+  "en": "buy",
+  "pos": "動詞",
+  "ja": "買う",
+  "def": "To buy is to get something by paying money.",
+  "ex": "I want to buy a new bag.",
+  "exJa": "私は新しいかばんを買いたいです。"
+ },
+ {
+  "en": "sleep",
+  "pos": "動詞",
+  "ja": "眠る",
+  "def": "To sleep is to rest with your eyes closed at night.",
+  "ex": "Cats sleep a lot.",
+  "exJa": "ネコはよく眠ります。"
+ },
+ {
+  "en": "wash",
+  "pos": "動詞",
+  "ja": "洗う",
+  "def": "To wash is to clean something with water.",
+  "ex": "I wash the dishes after dinner.",
+  "exJa": "私は夕食後に皿を洗います。"
+ },
+ {
+  "en": "clean",
+  "pos": "動詞",
+  "ja": "そうじする、きれいにする",
+  "def": "To clean is to make something not dirty.",
+  "ex": "Let's clean the classroom.",
+  "exJa": "教室をそうじしましょう。"
+ },
+ {
+  "en": "draw",
+  "pos": "動詞",
+  "ja": "描く",
+  "def": "To draw is to make a picture with a pen or pencil.",
+  "ex": "She is drawing a cat.",
+  "exJa": "彼女はネコの絵を描いています。"
+ },
+ {
+  "en": "wait",
+  "pos": "動詞",
+  "ja": "待つ",
+  "def": "To wait is to stay until something happens.",
+  "ex": "Please wait here.",
+  "exJa": "ここで待っていてください。"
+ },
+ {
+  "en": "start",
+  "pos": "動詞",
+  "ja": "始める、始まる",
+  "def": "To start is to begin something.",
+  "ex": "The movie starts at seven.",
+  "exJa": "映画は7時に始まります。"
+ },
+ {
+  "en": "stop",
+  "pos": "動詞",
+  "ja": "止まる、やめる",
+  "def": "To stop is to not move or not do something anymore.",
+  "ex": "Stop! The light is red.",
+  "exJa": "止まって。信号が赤です。"
+ },
+ {
+  "en": "call",
+  "pos": "動詞",
+  "ja": "電話する、呼ぶ",
+  "def": "To call is to use a phone to talk to someone.",
+  "ex": "I call my grandmother every Sunday.",
+  "exJa": "私は毎週日曜日に祖母に電話します。"
+ },
+ {
+  "en": "ask",
+  "pos": "動詞",
+  "ja": "たずねる、頼む",
+  "def": "To ask is to say a question.",
+  "ex": "Can I ask you a question?",
+  "exJa": "質問してもいいですか。"
+ },
+ {
+  "en": "say",
+  "pos": "動詞",
+  "ja": "言う",
+  "def": "To say is to speak words.",
+  "ex": "Say hello to your mother.",
+  "exJa": "お母さんによろしく言ってね。"
+ },
+ {
+  "en": "teach",
+  "pos": "動詞",
+  "ja": "教える",
+  "def": "To teach is to help someone learn.",
+  "ex": "My mother teaches English.",
+  "exJa": "母は英語を教えています。"
+ },
+ {
+  "en": "visit",
+  "pos": "動詞",
+  "ja": "訪ねる、訪問する",
+  "def": "To visit is to go and see a person or place.",
+  "ex": "I visit my grandfather every summer.",
+  "exJa": "私は毎年夏に祖父を訪ねます。"
+ },
+ {
+  "en": "ride",
+  "pos": "動詞",
+  "ja": "乗る",
+  "def": "To ride is to sit on a bike or horse and move.",
+  "ex": "Can you ride a bike?",
+  "exJa": "あなたは自転車に乗れますか。"
+ },
+ {
+  "en": "fly",
+  "pos": "動詞",
+  "ja": "飛ぶ",
+  "def": "To fly is to move through the air.",
+  "ex": "Birds can fly.",
+  "exJa": "鳥は飛ぶことができます。"
+ },
+ {
+  "en": "catch",
+  "pos": "動詞",
+  "ja": "捕まえる、捕る",
+  "def": "To catch is to take something moving with your hands.",
+  "ex": "Catch the ball!",
+  "exJa": "ボールを捕って。"
+ },
+ {
+  "en": "do",
+  "pos": "動詞",
+  "ja": "する",
+  "def": "To do is to work on or finish something.",
+  "ex": "What do you do after school?",
+  "exJa": "あなたは放課後に何をしますか。"
+ },
+ {
+  "en": "work",
+  "pos": "動詞",
+  "ja": "働く",
+  "def": "To work is to do a job.",
+  "ex": "My mother works at a store.",
+  "exJa": "母はお店で働いています。"
+ },
+ {
+  "en": "in",
+  "pos": "前置詞",
+  "ja": "中に、中で",
+  "def": "In means inside something.",
+  "ex": "The cat is in the box.",
+  "exJa": "ネコは箱の中にいます。"
+ },
+ {
+  "en": "on",
+  "pos": "前置詞",
+  "ja": "上に、接して",
+  "def": "On means touching the top of something.",
+  "ex": "Your book is on the table.",
+  "exJa": "あなたの本はテーブルの上にあります。"
+ },
+ {
+  "en": "under",
+  "pos": "前置詞",
+  "ja": "下に",
+  "def": "Under means below something.",
+  "ex": "The dog is under the table.",
+  "exJa": "犬はテーブルの下にいます。"
+ },
+ {
+  "en": "at",
+  "pos": "前置詞",
+  "ja": "場所で、時刻に",
+  "def": "At shows a place or a time.",
+  "ex": "Let's meet at the station.",
+  "exJa": "駅で会いましょう。"
+ },
+ {
+  "en": "with",
+  "pos": "前置詞",
+  "ja": "と一緒に、を使って",
+  "def": "With means together with someone, or using something.",
+  "ex": "I go to school with my friend.",
+  "exJa": "私は友だちと一緒に学校へ行きます。"
+ },
+ {
+  "en": "for",
+  "pos": "前置詞",
+  "ja": "のために",
+  "def": "For shows who gets something or why.",
+  "ex": "This present is for you.",
+  "exJa": "このプレゼントはあなたへのものです。"
+ },
+ {
+  "en": "from",
+  "pos": "前置詞",
+  "ja": "から",
+  "def": "From shows where something starts.",
+  "ex": "This letter is from my aunt.",
+  "exJa": "この手紙はおばからです。"
+ },
+ {
+  "en": "to",
+  "pos": "前置詞",
+  "ja": "へ、まで",
+  "def": "To shows where someone or something is going.",
+  "ex": "Let's go to the beach.",
+  "exJa": "浜辺へ行こう。"
+ },
+ {
+  "en": "near",
+  "pos": "前置詞",
+  "ja": "近くに",
+  "def": "Near means not far from something.",
+  "ex": "The park is near my house.",
+  "exJa": "公園は私の家の近くにあります。"
+ },
+ {
+  "en": "by",
+  "pos": "前置詞",
+  "ja": "そばに、によって",
+  "def": "By means next to, or using something.",
+  "ex": "The cat is sitting by the window.",
+  "exJa": "ネコは窓のそばに座っています。"
+ },
+ {
+  "en": "about",
+  "pos": "前置詞",
+  "ja": "について",
+  "def": "About means on the subject of.",
+  "ex": "This book is about animals.",
+  "exJa": "この本は動物についての本です。"
+ },
+ {
+  "en": "after",
+  "pos": "前置詞",
+  "ja": "後に",
+  "def": "After means later than something.",
+  "ex": "Let's play after lunch.",
+  "exJa": "昼食の後に遊ぼう。"
+ },
+ {
+  "en": "before",
+  "pos": "前置詞",
+  "ja": "前に",
+  "def": "Before means earlier than something.",
+  "ex": "Wash your hands before dinner.",
+  "exJa": "夕食の前に手を洗いなさい。"
+ },
+ {
+  "en": "of",
+  "pos": "前置詞",
+  "ja": "の",
+  "def": "Of shows that one thing is part of or belongs to another.",
+  "ex": "This is a picture of my family.",
+  "exJa": "これは私の家族の写真です。"
+ },
+ {
+  "en": "I",
+  "pos": "代名詞",
+  "ja": "私は",
+  "def": "I means the person who is speaking.",
+  "ex": "I am a student.",
+  "exJa": "私は生徒です。"
+ },
+ {
+  "en": "you",
+  "pos": "代名詞",
+  "ja": "あなたは、あなたたちは",
+  "def": "You means the person you are talking to.",
+  "ex": "Are you a student?",
+  "exJa": "あなたは生徒ですか。"
+ },
+ {
+  "en": "he",
+  "pos": "代名詞",
+  "ja": "彼は",
+  "def": "He means a boy or a man.",
+  "ex": "He is my brother.",
+  "exJa": "彼は私の兄です。"
+ },
+ {
+  "en": "she",
+  "pos": "代名詞",
+  "ja": "彼女は",
+  "def": "She means a girl or a woman.",
+  "ex": "She is my mother's friend.",
+  "exJa": "彼女は母の友だちです。"
+ },
+ {
+  "en": "it",
+  "pos": "代名詞",
+  "ja": "それは",
+  "def": "It means a thing or an animal.",
+  "ex": "This is my dog. It is very cute.",
+  "exJa": "これは私の犬です。とてもかわいいです。"
+ },
+ {
+  "en": "we",
+  "pos": "代名詞",
+  "ja": "私たちは",
+  "def": "We means you and I, or I and other people.",
+  "ex": "We are good friends.",
+  "exJa": "私たちは仲のいい友だちです。"
+ },
+ {
+  "en": "they",
+  "pos": "代名詞",
+  "ja": "彼らは、それらは",
+  "def": "They means two or more people or things.",
+  "ex": "They are playing tennis.",
+  "exJa": "彼らはテニスをしています。"
+ },
+ {
+  "en": "this",
+  "pos": "代名詞",
+  "ja": "これ、この",
+  "def": "This means a thing near you.",
+  "ex": "What is this?",
+  "exJa": "これは何ですか。"
+ },
+ {
+  "en": "that",
+  "pos": "代名詞",
+  "ja": "あれ、あの",
+  "def": "That means a thing far from you.",
+  "ex": "Is that your bike?",
+  "exJa": "あれはあなたの自転車ですか。"
+ },
+ {
+  "en": "these",
+  "pos": "代名詞",
+  "ja": "これら",
+  "def": "These means things near you.",
+  "ex": "These are my pencils.",
+  "exJa": "これらは私の鉛筆です。"
+ },
+ {
+  "en": "my",
+  "pos": "代名詞",
+  "ja": "私の",
+  "def": "My means that it belongs to me.",
+  "ex": "This is my room.",
+  "exJa": "これは私の部屋です。"
+ },
+ {
+  "en": "your",
+  "pos": "代名詞",
+  "ja": "あなたの",
+  "def": "Your means that it belongs to you.",
+  "ex": "Is this your pen?",
+  "exJa": "これはあなたのペンですか。"
+ },
+ {
+  "en": "his",
+  "pos": "代名詞",
+  "ja": "彼の",
+  "def": "His means that it belongs to him.",
+  "ex": "His dog is big.",
+  "exJa": "彼の犬は大きいです。"
+ },
+ {
+  "en": "her",
+  "pos": "代名詞",
+  "ja": "彼女の、彼女を",
+  "def": "Her is a word for a girl or woman, or her things.",
+  "ex": "Her hair is long.",
+  "exJa": "彼女の髪は長いです。"
+ },
+ {
+  "en": "what",
+  "pos": "疑問詞",
+  "ja": "何",
+  "def": "What is used to ask about a thing.",
+  "ex": "What is your name?",
+  "exJa": "あなたの名前は何ですか。"
+ },
+ {
+  "en": "who",
+  "pos": "疑問詞",
+  "ja": "だれ",
+  "def": "Who is used to ask about a person.",
+  "ex": "Who is that girl?",
+  "exJa": "あの女の子はだれですか。"
+ },
+ {
+  "en": "where",
+  "pos": "疑問詞",
+  "ja": "どこ",
+  "def": "Where is used to ask about a place.",
+  "ex": "Where is my bag?",
+  "exJa": "私のかばんはどこですか。"
+ },
+ {
+  "en": "when",
+  "pos": "疑問詞",
+  "ja": "いつ",
+  "def": "When is used to ask about a time.",
+  "ex": "When do you play soccer?",
+  "exJa": "あなたはいつサッカーをしますか。"
+ },
+ {
+  "en": "why",
+  "pos": "疑問詞",
+  "ja": "なぜ、どうして",
+  "def": "Why is used to ask for a reason.",
+  "ex": "Why do you like summer?",
+  "exJa": "どうして夏が好きなのですか。"
+ },
+ {
+  "en": "how",
+  "pos": "疑問詞",
+  "ja": "どう、どのように",
+  "def": "How is used to ask about the way or state of something.",
+  "ex": "How are you?",
+  "exJa": "元気ですか。"
+ },
+ {
+  "en": "which",
+  "pos": "疑問詞",
+  "ja": "どちら、どれ",
+  "def": "Which is used to ask about one of some things.",
+  "ex": "Which is your cup?",
+  "exJa": "どれがあなたのカップですか。"
+ },
+ {
+  "en": "whose",
+  "pos": "疑問詞",
+  "ja": "だれの",
+  "def": "Whose is used to ask who has something.",
+  "ex": "Whose book is this?",
+  "exJa": "これはだれの本ですか。"
+ },
+ {
+  "en": "and",
+  "pos": "接続詞",
+  "ja": "そして、と",
+  "def": "And joins two words or ideas.",
+  "ex": "I like cats and dogs.",
+  "exJa": "私はネコと犬が好きです。"
+ },
+ {
+  "en": "but",
+  "pos": "接続詞",
+  "ja": "しかし、でも",
+  "def": "But joins two ideas that are different.",
+  "ex": "I like tea, but my sister likes coffee.",
+  "exJa": "私は紅茶が好きですが、姉はコーヒーが好きです。"
+ },
+ {
+  "en": "or",
+  "pos": "接続詞",
+  "ja": "または、それとも",
+  "def": "Or shows a choice between things.",
+  "ex": "Do you like tea or coffee?",
+  "exJa": "紅茶とコーヒーのどちらが好きですか。"
+ },
+ {
+  "en": "can",
+  "pos": "助動詞",
+  "ja": "できる",
+  "def": "Can means you are able to do something.",
+  "ex": "I can play the guitar.",
+  "exJa": "私はギターを弾けます。"
+ },
+ {
+  "en": "hello",
+  "pos": "間投詞",
+  "ja": "こんにちは、もしもし",
+  "def": "You say hello when you meet someone.",
+  "ex": "Hello, everyone!",
+  "exJa": "みなさん、こんにちは。"
+ },
+ {
+  "en": "goodbye",
+  "pos": "間投詞",
+  "ja": "さようなら",
+  "def": "You say goodbye when you leave someone.",
+  "ex": "Goodbye, see you tomorrow.",
+  "exJa": "さようなら、また明日。"
+ },
+ {
+  "en": "wow",
+  "pos": "間投詞",
+  "ja": "わあ",
+  "def": "You say wow when you are surprised.",
+  "ex": "Wow, your house is big!",
+  "exJa": "わあ、あなたの家は大きいですね。"
+ },
+ {
+  "en": "yes",
+  "pos": "副詞",
+  "ja": "はい",
+  "def": "You say yes to agree or to say something is true.",
+  "ex": "Yes, I like it very much.",
+  "exJa": "はい、とても好きです。"
+ },
+ {
+  "en": "no",
+  "pos": "副詞",
+  "ja": "いいえ",
+  "def": "You say no when something is not true or you do not agree.",
+  "ex": "No, I am not a teacher.",
+  "exJa": "いいえ、私は先生ではありません。"
+ }
+]

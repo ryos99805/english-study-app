@@ -1,0 +1,3354 @@
+[
+ {
+  "en": "esoteric",
+  "pos": "形容詞",
+  "ja": "難解な、ごく一部の人にしか分からない",
+  "def": "Something esoteric is understood by only a small group of experts.",
+  "ex": "Written in esoteric jargon, the report baffled even seasoned economists.",
+  "exJa": "難解な専門用語で書かれたその報告書は、熟練の経済学者さえも困惑させた。"
+ },
+ {
+  "en": "magnanimous",
+  "pos": "形容詞",
+  "ja": "寛大な、度量の大きい",
+  "def": "A magnanimous person is generous and forgiving, especially toward a rival.",
+  "ex": "Had the victor been less magnanimous, the defeated candidate might never have rejoined the party.",
+  "exJa": "勝者がもっと寛大でなかったら、敗れた候補者は二度と党に戻らなかったかもしれない。"
+ },
+ {
+  "en": "obfuscate",
+  "pos": "動詞",
+  "ja": "わかりにくくする、ぼかす",
+  "def": "To obfuscate is to make something deliberately unclear or confusing.",
+  "ex": "The minister, pressed for answers, chose to obfuscate rather than admit the policy had failed.",
+  "exJa": "大臣は答えを迫られ、政策の失敗を認めるよりも話をぼかすことを選んだ。"
+ },
+ {
+  "en": "quintessential",
+  "pos": "形容詞",
+  "ja": "典型的な、真髄の",
+  "def": "Quintessential describes the most perfect or typical example of something.",
+  "ex": "With its narrow lanes and wooden houses, the village is the quintessential image of old Japan.",
+  "exJa": "細い路地と木造家屋が並ぶその村は、昔の日本の典型的な姿だ。"
+ },
+ {
+  "en": "surreptitious",
+  "pos": "形容詞",
+  "ja": "こっそりした、内密の",
+  "def": "A surreptitious action is done secretly so that others will not notice.",
+  "ex": "She cast a surreptitious glance at her watch, hoping the speaker would not notice.",
+  "exJa": "彼女は講演者に気づかれないよう願いながら、こっそり腕時計に目をやった。"
+ },
+ {
+  "en": "ubiquitous",
+  "pos": "形容詞",
+  "ja": "至る所にある、遍在する",
+  "def": "Something ubiquitous seems to be everywhere at the same time.",
+  "ex": "Smartphones have become so ubiquitous that few people can imagine life without them.",
+  "exJa": "スマートフォンはあまりに普及したので、それなしの生活を想像できる人はほとんどいない。"
+ },
+ {
+  "en": "vindicate",
+  "pos": "動詞",
+  "ja": "正しさを証明する、潔白を証明する",
+  "def": "To vindicate someone is to show that they were right or innocent.",
+  "ex": "Not until years later was the scientist vindicated by new evidence.",
+  "exJa": "その科学者の正しさが新たな証拠によって証明されたのは、何年も後のことだった。"
+ },
+ {
+  "en": "zealous",
+  "pos": "形容詞",
+  "ja": "熱心な、熱狂的な",
+  "def": "A zealous person is extremely eager and devoted to a cause.",
+  "ex": "So zealous was the new inspector that even minor violations did not escape his notice.",
+  "exJa": "新任の検査官はあまりに熱心だったので、ささいな違反さえ見逃さなかった。"
+ },
+ {
+  "en": "perfunctory",
+  "pos": "形容詞",
+  "ja": "おざなりの、形だけの",
+  "def": "A perfunctory action is done quickly and without real care or interest.",
+  "ex": "After a perfunctory apology, the executive went on to blame his subordinates.",
+  "exJa": "おざなりの謝罪をした後、その重役は部下に責任をなすりつけ始めた。"
+ },
+ {
+  "en": "ephemeral",
+  "pos": "形容詞",
+  "ja": "はかない、つかの間の",
+  "def": "Something ephemeral lasts for only a very short time.",
+  "ex": "Fame on social media, however intense, is often ephemeral.",
+  "exJa": "SNS上の名声は、どれほど熱狂的でも、多くの場合つかの間のものだ。"
+ },
+ {
+  "en": "iconoclast",
+  "pos": "名詞",
+  "ja": "因習打破主義者、偶像破壊者",
+  "def": "An iconoclast attacks traditional beliefs or widely accepted ideas.",
+  "ex": "Dismissed as an iconoclast in his lifetime, the painter is now celebrated as a pioneer.",
+  "exJa": "生前は因習を壊す異端者として退けられたその画家は、今では先駆者として称賛されている。"
+ },
+ {
+  "en": "ostentatious",
+  "pos": "形容詞",
+  "ja": "これ見よがしの、派手な",
+  "def": "Something ostentatious is designed to impress people with wealth or importance.",
+  "ex": "The mansion, with its gold-plated fountains, struck many visitors as vulgarly ostentatious.",
+  "exJa": "金めっきの噴水があるその邸宅は、多くの訪問者に下品なほど派手だという印象を与えた。"
+ },
+ {
+  "en": "panacea",
+  "pos": "名詞",
+  "ja": "万能薬、万能の解決策",
+  "def": "A panacea is a solution believed to solve all problems.",
+  "ex": "Technology, contrary to what many believe, is no panacea for the problems of education.",
+  "exJa": "多くの人が信じているのとは逆に、技術は教育問題の万能薬ではない。"
+ },
+ {
+  "en": "paradigm",
+  "pos": "名詞",
+  "ja": "理論的枠組み、模範",
+  "def": "A paradigm is a model or set of ideas that shapes how people think.",
+  "ex": "The discovery prompted a paradigm shift that forced physicists to rethink their basic assumptions.",
+  "exJa": "その発見は、物理学者に基本的な前提の見直しを迫る枠組みの転換を引き起こした。"
+ },
+ {
+  "en": "pernicious",
+  "pos": "形容詞",
+  "ja": "有害な、悪質な",
+  "def": "Something pernicious causes great harm, often gradually and in hidden ways.",
+  "ex": "Few influences are as pernicious as rumors that spread faster than they can be corrected.",
+  "exJa": "訂正されるより速く広まるうわさほど有害な影響はほとんどない。"
+ },
+ {
+  "en": "precocious",
+  "pos": "形容詞",
+  "ja": "早熟な、ませた",
+  "def": "A precocious child shows adult abilities at an unusually young age.",
+  "ex": "A precocious reader, she had finished the classics before most children could write their names.",
+  "exJa": "早熟な読書家だった彼女は、多くの子供が自分の名前を書けるようになる前に古典を読み終えていた。"
+ },
+ {
+  "en": "propensity",
+  "pos": "名詞",
+  "ja": "傾向、性癖",
+  "def": "A propensity is a natural tendency to behave in a certain way.",
+  "ex": "His propensity for exaggeration made it difficult to know which of his stories were true.",
+  "exJa": "彼は誇張する癖があったので、どの話が本当なのか見分けるのは難しかった。"
+ },
+ {
+  "en": "quixotic",
+  "pos": "形容詞",
+  "ja": "非現実的な、空想的な",
+  "def": "A quixotic plan is idealistic but impractical.",
+  "ex": "Critics called his campaign to abolish money quixotic, yet it attracted thousands of supporters.",
+  "exJa": "貨幣を廃止しようという彼の運動を批評家は非現実的だと評したが、それでも何千人もの支持者を集めた。"
+ },
+ {
+  "en": "recalcitrant",
+  "pos": "形容詞",
+  "ja": "反抗的な、手に負えない",
+  "def": "A recalcitrant person refuses to obey rules or cooperate with authority.",
+  "ex": "Faced with recalcitrant members, the chairman postponed the vote indefinitely.",
+  "exJa": "反抗的なメンバーに直面して、議長は採決を無期限に延期した。"
+ },
+ {
+  "en": "sanguine",
+  "pos": "形容詞",
+  "ja": "楽観的な、自信のある",
+  "def": "To be sanguine is to be hopeful and confident about the future.",
+  "ex": "Analysts are less sanguine about the recovery than the government would have us believe.",
+  "exJa": "アナリストたちは、政府が我々に信じ込ませたいほどには景気回復について楽観的ではない。"
+ },
+ {
+  "en": "tenuous",
+  "pos": "形容詞",
+  "ja": "希薄な、根拠の弱い",
+  "def": "Something tenuous is very weak, slight, or easily broken.",
+  "ex": "The link between the two crimes, the detective admitted, was tenuous at best.",
+  "exJa": "二つの犯罪のつながりはせいぜい希薄なものだと、刑事は認めた。"
+ },
+ {
+  "en": "vicarious",
+  "pos": "形容詞",
+  "ja": "他人を通じて味わう、間接的な",
+  "def": "A vicarious feeling is experienced by watching or imagining someone else's actions.",
+  "ex": "Reading travel memoirs, he enjoyed the vicarious thrill of adventures he would never dare to undertake.",
+  "exJa": "旅行記を読みながら、彼は自分では決して挑まない冒険のスリルを間接的に味わった。"
+ },
+ {
+  "en": "acrimonious",
+  "pos": "形容詞",
+  "ja": "辛辣な、とげとげしい",
+  "def": "An acrimonious argument is full of anger and bitter feelings.",
+  "ex": "The divorce proved so acrimonious that the couple communicated only through lawyers.",
+  "exJa": "離婚は非常に険悪なものとなり、夫婦は弁護士を通してしか連絡を取らなくなった。"
+ },
+ {
+  "en": "disparate",
+  "pos": "形容詞",
+  "ja": "異質な、まったく異なる",
+  "def": "Disparate things are so different that they are hard to compare.",
+  "ex": "The coalition brought together disparate groups whose only common goal was to defeat the ruling party.",
+  "exJa": "その連合は、与党を倒すことだけが共通の目標である異質な集団を結集させた。"
+ },
+ {
+  "en": "equivocal",
+  "pos": "形容詞",
+  "ja": "あいまいな、どっちつかずの",
+  "def": "An equivocal statement can be understood in more than one way.",
+  "ex": "The president's equivocal response did little to reassure nervous investors.",
+  "exJa": "大統領のあいまいな回答は、不安を抱く投資家を安心させるにはほとんど役立たなかった。"
+ },
+ {
+  "en": "incontrovertible",
+  "pos": "形容詞",
+  "ja": "議論の余地のない、明白な",
+  "def": "Incontrovertible evidence is so clear that nobody can deny it.",
+  "ex": "Only when presented with incontrovertible proof did the company acknowledge its mistake.",
+  "exJa": "議論の余地のない証拠を突きつけられて初めて、その会社は誤りを認めた。"
+ },
+ {
+  "en": "inexorable",
+  "pos": "形容詞",
+  "ja": "止められない、容赦ない",
+  "def": "An inexorable process continues and cannot be stopped.",
+  "ex": "The inexorable rise of sea levels threatens coastal cities that once seemed secure.",
+  "exJa": "止めようのない海面上昇が、かつては安全に見えた沿岸都市を脅かしている。"
+ },
+ {
+  "en": "mercurial",
+  "pos": "形容詞",
+  "ja": "気まぐれな、移り気な",
+  "def": "A mercurial person changes moods suddenly and unpredictably.",
+  "ex": "Working for such a mercurial director, the staff never knew whether they would be praised or scolded.",
+  "exJa": "あれほど気まぐれな監督の下で働いていたので、スタッフは褒められるのか叱られるのか全く分からなかった。"
+ },
+ {
+  "en": "nascent",
+  "pos": "形容詞",
+  "ja": "生まれたばかりの、初期の",
+  "def": "Something nascent has just begun to exist and is still developing.",
+  "ex": "The nascent democracy, still fragile, could ill afford another political crisis.",
+  "exJa": "まだ脆弱な生まれたばかりの民主国家には、さらなる政治危機に耐える余裕はほとんどなかった。"
+ },
+ {
+  "en": "placate",
+  "pos": "動詞",
+  "ja": "なだめる、懐柔する",
+  "def": "To placate someone is to make them less angry.",
+  "ex": "In an effort to placate angry farmers, the government promised new subsidies.",
+  "exJa": "怒る農家をなだめようと、政府は新たな補助金を約束した。"
+ },
+ {
+  "en": "abate",
+  "pos": "動詞",
+  "ja": "和らぐ、弱まる",
+  "def": "When something abates, it becomes less strong or intense.",
+  "ex": "Not until the storm had abated were rescue teams able to reach the island.",
+  "exJa": "嵐が弱まって初めて、救助隊は島にたどり着くことができた。"
+ },
+ {
+  "en": "abdicate",
+  "pos": "動詞",
+  "ja": "退位する、責任を放棄する",
+  "def": "To abdicate is to give up a throne or a responsibility.",
+  "ex": "By refusing to intervene, the council effectively abdicated its responsibility to protect residents.",
+  "exJa": "介入を拒むことで、議会は住民を守る責任を事実上放棄した。"
+ },
+ {
+  "en": "aberration",
+  "pos": "名詞",
+  "ja": "逸脱、異常",
+  "def": "An aberration is something that differs from what is normal or expected.",
+  "ex": "Economists dismissed the sudden drop in unemployment as a statistical aberration.",
+  "exJa": "経済学者たちは失業率の急低下を統計上の異常値として片づけた。"
+ },
+ {
+  "en": "abject",
+  "pos": "形容詞",
+  "ja": "惨めな、極度の",
+  "def": "Abject describes a condition that is extremely bad or hopeless.",
+  "ex": "Millions still live in abject poverty, despite decades of economic growth.",
+  "exJa": "何十年もの経済成長にもかかわらず、何百万人もの人々がいまだ極貧の中で暮らしている。"
+ },
+ {
+  "en": "acerbic",
+  "pos": "形容詞",
+  "ja": "辛辣な、手厳しい",
+  "def": "Acerbic remarks are sharp, critical, and often witty.",
+  "ex": "Her acerbic reviews, feared by authors and loved by readers, made her the most influential critic of her day.",
+  "exJa": "作家に恐れられ読者に愛された彼女の辛辣な書評は、彼女を当時最も影響力のある批評家にした。"
+ },
+ {
+  "en": "acquiesce",
+  "pos": "動詞",
+  "ja": "黙って従う、しぶしぶ同意する",
+  "def": "To acquiesce is to accept something without protest, often reluctantly.",
+  "ex": "Reluctant though she was, she finally acquiesced to her parents' wishes.",
+  "exJa": "気は進まなかったが、彼女は結局両親の望みにしぶしぶ従った。"
+ },
+ {
+  "en": "acumen",
+  "pos": "名詞",
+  "ja": "鋭い洞察力、手腕",
+  "def": "Acumen is the ability to make good judgments quickly, especially in business.",
+  "ex": "It was her business acumen, rather than luck, that turned the small shop into a national chain.",
+  "exJa": "その小さな店を全国チェーンに育てたのは、運ではなく彼女の商才だった。"
+ },
+ {
+  "en": "admonish",
+  "pos": "動詞",
+  "ja": "たしなめる、忠告する",
+  "def": "To admonish someone is to warn or criticize them firmly.",
+  "ex": "The judge admonished the lawyer for repeatedly interrupting the witness.",
+  "exJa": "裁判官は、証人の発言を何度も遮った弁護士をたしなめた。"
+ },
+ {
+  "en": "affable",
+  "pos": "形容詞",
+  "ja": "愛想のよい、気さくな",
+  "def": "An affable person is friendly and easy to talk to.",
+  "ex": "Affable and modest, the new ambassador quickly won the trust of his hosts.",
+  "exJa": "気さくで謙虚な新任大使は、すぐに受け入れ国の信頼を得た。"
+ },
+ {
+  "en": "alacrity",
+  "pos": "名詞",
+  "ja": "敏速さ、乗り気",
+  "def": "Alacrity is quick and cheerful readiness to do something.",
+  "ex": "She accepted the invitation with an alacrity that surprised even her closest friends.",
+  "exJa": "彼女は親友たちでさえ驚くほどの乗り気で、その招待を受けた。"
+ },
+ {
+  "en": "amalgamate",
+  "pos": "動詞",
+  "ja": "合併する、統合する",
+  "def": "To amalgamate is to combine separate things into one.",
+  "ex": "The two banks, having struggled separately for years, agreed to amalgamate.",
+  "exJa": "何年も別々に苦戦してきた二つの銀行は、合併することで合意した。"
+ },
+ {
+  "en": "ameliorate",
+  "pos": "動詞",
+  "ja": "改善する、良くする",
+  "def": "To ameliorate a bad situation is to make it better.",
+  "ex": "Measures intended to ameliorate traffic congestion have, ironically, made it worse.",
+  "exJa": "交通渋滞を改善するための対策は、皮肉にもそれを悪化させた。"
+ },
+ {
+  "en": "anachronistic",
+  "pos": "形容詞",
+  "ja": "時代錯誤の、時代遅れの",
+  "def": "Something anachronistic belongs to an earlier time and seems out of place.",
+  "ex": "Many regard the law, which was drafted over a century ago, as hopelessly anachronistic.",
+  "exJa": "1世紀以上前に起草されたその法律を、多くの人は救いがたいほど時代錯誤だと見なしている。"
+ },
+ {
+  "en": "anathema",
+  "pos": "名詞",
+  "ja": "忌み嫌われるもの、禁物",
+  "def": "Something that is anathema to you is strongly disliked or hated.",
+  "ex": "Compromise was anathema to the party's hardliners, who saw it as betrayal.",
+  "exJa": "妥協は党の強硬派にとって忌み嫌うものであり、彼らはそれを裏切りと見なした。"
+ },
+ {
+  "en": "antipathy",
+  "pos": "名詞",
+  "ja": "反感、嫌悪",
+  "def": "Antipathy is a strong feeling of dislike toward someone or something.",
+  "ex": "His antipathy toward modern art was evident in every review he wrote.",
+  "exJa": "現代美術に対する彼の反感は、彼が書くすべての批評に表れていた。"
+ },
+ {
+  "en": "apotheosis",
+  "pos": "名詞",
+  "ja": "極致、神格化",
+  "def": "The apotheosis of something is its highest or most perfect example.",
+  "ex": "Many critics consider the novel the apotheosis of Victorian realism.",
+  "exJa": "多くの批評家はその小説をヴィクトリア朝リアリズムの極致と見なしている。"
+ },
+ {
+  "en": "arcane",
+  "pos": "形容詞",
+  "ja": "難解な、秘密の",
+  "def": "Arcane knowledge is mysterious and understood by very few people.",
+  "ex": "Few voters understand the arcane rules that govern how campaign funds may be spent.",
+  "exJa": "選挙資金の使い道を定める難解な規則を理解している有権者はほとんどいない。"
+ },
+ {
+  "en": "ascendancy",
+  "pos": "名詞",
+  "ja": "優勢、支配権",
+  "def": "Ascendancy is a position of power or control over others.",
+  "ex": "The rapid ascendancy of populist parties has unsettled the political establishment.",
+  "exJa": "ポピュリスト政党の急速な台頭は、既存の政治勢力を動揺させている。"
+ },
+ {
+  "en": "assuage",
+  "pos": "動詞",
+  "ja": "和らげる、鎮める",
+  "def": "To assuage a feeling is to make it less painful or severe.",
+  "ex": "Nothing the doctor said could assuage her fear that the illness would return.",
+  "exJa": "医師が何を言っても、病気が再発するという彼女の不安を和らげることはできなかった。"
+ },
+ {
+  "en": "audacious",
+  "pos": "形容詞",
+  "ja": "大胆な、ずうずうしい",
+  "def": "An audacious person or plan is very bold and willing to take risks.",
+  "ex": "It was an audacious plan, one that, had it failed, would have ruined the company.",
+  "exJa": "それは大胆な計画で、もし失敗していたら会社を破滅させていただろう。"
+ },
+ {
+  "en": "avarice",
+  "pos": "名詞",
+  "ja": "強欲、貪欲",
+  "def": "Avarice is an extreme desire for wealth.",
+  "ex": "Driven by avarice, the bankers ignored warnings that the bubble was about to burst.",
+  "exJa": "強欲に駆られた銀行家たちは、バブルが崩壊寸前だという警告を無視した。"
+ },
+ {
+  "en": "bane",
+  "pos": "名詞",
+  "ja": "悩みの種、災いのもと",
+  "def": "The bane of something is the cause of continual trouble.",
+  "ex": "Spam emails, the bane of every office worker, show no sign of disappearing.",
+  "exJa": "あらゆる会社員の悩みの種である迷惑メールは、なくなる気配がない。"
+ },
+ {
+  "en": "belie",
+  "pos": "動詞",
+  "ja": "偽って示す、隠す",
+  "def": "To belie something is to give a false idea of it.",
+  "ex": "Her calm smile belied the panic she felt as the votes were counted.",
+  "exJa": "彼女の落ち着いた笑顔からは、開票中に感じていた動揺はうかがえなかった。"
+ },
+ {
+  "en": "belligerent",
+  "pos": "形容詞",
+  "ja": "好戦的な、けんか腰の",
+  "def": "A belligerent person is hostile and eager to fight or argue.",
+  "ex": "The more belligerent his tone became, the less willing the neighbors were to negotiate.",
+  "exJa": "彼の口調がけんか腰になるほど、隣人たちは交渉に応じようとしなくなった。"
+ },
+ {
+  "en": "bequeath",
+  "pos": "動詞",
+  "ja": "遺贈する、後世に残す",
+  "def": "To bequeath something is to leave it to someone after your death.",
+  "ex": "The collector bequeathed his entire library to the university where he had once studied.",
+  "exJa": "その収集家は、かつて学んだ大学に蔵書のすべてを遺贈した。"
+ },
+ {
+  "en": "bombastic",
+  "pos": "形容詞",
+  "ja": "大げさな、誇張した",
+  "def": "Bombastic language sounds impressive but has little real meaning.",
+  "ex": "Stripped of its bombastic rhetoric, the speech contained almost no concrete proposals.",
+  "exJa": "大げさな言い回しを取り除くと、その演説には具体的な提案がほとんどなかった。"
+ },
+ {
+  "en": "burgeon",
+  "pos": "動詞",
+  "ja": "急成長する、芽を出す",
+  "def": "To burgeon is to grow or develop quickly.",
+  "ex": "The city's burgeoning tech industry has driven housing prices to record highs.",
+  "exJa": "その都市で急成長するIT産業は、住宅価格を過去最高に押し上げた。"
+ },
+ {
+  "en": "cacophony",
+  "pos": "名詞",
+  "ja": "不協和音、騒音",
+  "def": "A cacophony is a loud and unpleasant mixture of sounds.",
+  "ex": "Stepping out of the station, he was greeted by a cacophony of horns and shouting vendors.",
+  "exJa": "駅を出ると、クラクションと物売りの叫び声の騒音が彼を出迎えた。"
+ },
+ {
+  "en": "cajole",
+  "pos": "動詞",
+  "ja": "おだてて説得する、甘言で釣る",
+  "def": "To cajole someone is to persuade them gently, often with flattery.",
+  "ex": "She cajoled her reluctant colleagues into joining the charity run.",
+  "exJa": "彼女は気乗りしない同僚たちをうまく説き伏せて、チャリティーランに参加させた。"
+ },
+ {
+  "en": "cantankerous",
+  "pos": "形容詞",
+  "ja": "気難しい、怒りっぽい",
+  "def": "A cantankerous person is bad-tempered and often complains.",
+  "ex": "The cantankerous old novelist, who refused all interviews, was nonetheless adored by his readers.",
+  "exJa": "あらゆる取材を拒んだ気難しい老作家は、それでも読者に深く愛されていた。"
+ },
+ {
+  "en": "capitulate",
+  "pos": "動詞",
+  "ja": "降伏する、屈服する",
+  "def": "To capitulate is to stop resisting and accept defeat.",
+  "ex": "After weeks of protests, the management finally capitulated to the workers' demands.",
+  "exJa": "何週間にもわたる抗議の末、経営陣はついに労働者の要求に屈した。"
+ },
+ {
+  "en": "capricious",
+  "pos": "形容詞",
+  "ja": "気まぐれな、予測できない",
+  "def": "Capricious behavior changes suddenly without any obvious reason.",
+  "ex": "Farmers, at the mercy of capricious weather, can never be sure of a good harvest.",
+  "exJa": "気まぐれな天候に翻弄される農家は、豊作を確信することが決してできない。"
+ },
+ {
+  "en": "castigate",
+  "pos": "動詞",
+  "ja": "厳しく非難する、懲らしめる",
+  "def": "To castigate someone is to criticize them severely.",
+  "ex": "The report castigated regulators for failing to act on repeated warnings.",
+  "exJa": "報告書は、度重なる警告に対応しなかった規制当局を厳しく非難した。"
+ },
+ {
+  "en": "catharsis",
+  "pos": "名詞",
+  "ja": "カタルシス、感情の浄化",
+  "def": "Catharsis is the release of strong emotions, bringing relief.",
+  "ex": "For many survivors, writing about the disaster provided a kind of catharsis.",
+  "exJa": "多くの生存者にとって、災害について書くことは一種の心の浄化となった。"
+ },
+ {
+  "en": "caustic",
+  "pos": "形容詞",
+  "ja": "痛烈な、腐食性の",
+  "def": "Caustic comments are bitter and intended to hurt.",
+  "ex": "Known for his caustic wit, the columnist spared no politician, regardless of party.",
+  "exJa": "痛烈な皮肉で知られるそのコラムニストは、党派を問わずどんな政治家も容赦しなかった。"
+ },
+ {
+  "en": "censure",
+  "pos": "動詞",
+  "ja": "強く非難する、けん責する",
+  "def": "To censure someone is to criticize them formally and strongly.",
+  "ex": "The senator was censured by his colleagues for misusing public funds.",
+  "exJa": "その上院議員は公金の不正使用で同僚議員から非難決議を受けた。"
+ },
+ {
+  "en": "charlatan",
+  "pos": "名詞",
+  "ja": "ペテン師、いかさま師",
+  "def": "A charlatan falsely claims to have special knowledge or skill.",
+  "ex": "Exposed as a charlatan, the self-proclaimed healer fled the country before his trial.",
+  "exJa": "ペテン師だと暴かれた自称治療師は、裁判を前に国外へ逃亡した。"
+ },
+ {
+  "en": "chicanery",
+  "pos": "名詞",
+  "ja": "ごまかし、策略",
+  "def": "Chicanery is the use of clever tricks to deceive people.",
+  "ex": "The election, marred by chicanery and intimidation, was later declared invalid.",
+  "exJa": "ごまかしや脅迫で汚されたその選挙は、後に無効と宣言された。"
+ },
+ {
+  "en": "circumspect",
+  "pos": "形容詞",
+  "ja": "慎重な、用心深い",
+  "def": "A circumspect person thinks carefully before acting or speaking.",
+  "ex": "Diplomats, by necessity, are circumspect in what they say to the press.",
+  "exJa": "外交官は必然的に、報道陣への発言に慎重である。"
+ },
+ {
+  "en": "clandestine",
+  "pos": "形容詞",
+  "ja": "秘密の、内密の",
+  "def": "A clandestine activity is kept secret, often because it is illegal.",
+  "ex": "For years the two leaders held clandestine meetings, unknown even to their own cabinets.",
+  "exJa": "何年もの間、二人の指導者は自国の閣僚にさえ知られずに秘密の会談を重ねた。"
+ },
+ {
+  "en": "clemency",
+  "pos": "名詞",
+  "ja": "寛大な処置、恩赦",
+  "def": "Clemency is mercy shown to someone who has been punished.",
+  "ex": "The governor rejected the prisoner's final plea for clemency.",
+  "exJa": "知事は、その囚人による最後の恩赦の嘆願を退けた。"
+ },
+ {
+  "en": "coalesce",
+  "pos": "動詞",
+  "ja": "合体する、まとまる",
+  "def": "To coalesce is to come together to form one group or whole.",
+  "ex": "Scattered protests gradually coalesced into a nationwide movement.",
+  "exJa": "散発的な抗議活動は、次第に全国的な運動へとまとまっていった。"
+ },
+ {
+  "en": "cogent",
+  "pos": "形容詞",
+  "ja": "説得力のある、的確な",
+  "def": "A cogent argument is clear, logical, and convincing.",
+  "ex": "Seldom has a more cogent case been made for reforming the pension system.",
+  "exJa": "年金制度改革について、これほど説得力のある主張がなされたことはめったにない。"
+ },
+ {
+  "en": "commiserate",
+  "pos": "動詞",
+  "ja": "同情する、慰め合う",
+  "def": "To commiserate is to express sympathy for someone's trouble.",
+  "ex": "Gathered in the bar, the defeated players commiserated with one another over their loss.",
+  "exJa": "バーに集まった敗れた選手たちは、負けを互いに慰め合った。"
+ },
+ {
+  "en": "conciliatory",
+  "pos": "形容詞",
+  "ja": "懐柔的な、融和的な",
+  "def": "A conciliatory action is meant to end a disagreement and make peace.",
+  "ex": "In a conciliatory gesture, the government released several political prisoners.",
+  "exJa": "融和の姿勢を示すため、政府は数人の政治犯を釈放した。"
+ },
+ {
+  "en": "conflate",
+  "pos": "動詞",
+  "ja": "混同する、一つにまとめる",
+  "def": "To conflate two things is to treat them as if they were the same.",
+  "ex": "Critics accuse the author of conflating patriotism with blind obedience.",
+  "exJa": "批評家たちは、その著者が愛国心と盲目的服従を混同していると非難している。"
+ },
+ {
+  "en": "connoisseur",
+  "pos": "名詞",
+  "ja": "鑑定家、目利き",
+  "def": "A connoisseur is an expert judge of art, food, or wine.",
+  "ex": "A connoisseur of fine wine, he could identify a vintage from a single sip.",
+  "exJa": "高級ワインの目利きである彼は、一口飲んだだけで醸造年を言い当てることができた。"
+ },
+ {
+  "en": "conundrum",
+  "pos": "名詞",
+  "ja": "難問、なぞ",
+  "def": "A conundrum is a confusing problem that is difficult to solve.",
+  "ex": "How to fund an aging society without burdening the young is a conundrum facing many nations.",
+  "exJa": "若者に負担をかけずに高齢化社会の財源をどう確保するかは、多くの国が直面する難問だ。"
+ },
+ {
+  "en": "copious",
+  "pos": "形容詞",
+  "ja": "豊富な、おびただしい",
+  "def": "Copious means existing in very large amounts.",
+  "ex": "She took copious notes, determined not to miss a single detail of the lecture.",
+  "exJa": "講義の細部を一つも聞き漏らすまいと、彼女は大量のメモを取った。"
+ },
+ {
+  "en": "credulous",
+  "pos": "形容詞",
+  "ja": "だまされやすい、信じやすい",
+  "def": "A credulous person believes things too easily.",
+  "ex": "Fraudsters prey on credulous investors who are eager to get rich quickly.",
+  "exJa": "詐欺師は、手っ取り早く金持ちになりたがるだまされやすい投資家を食い物にする。"
+ },
+ {
+  "en": "culpable",
+  "pos": "形容詞",
+  "ja": "責められるべき、有罪の",
+  "def": "A culpable person deserves blame for something wrong.",
+  "ex": "The inquiry concluded that senior officials were culpable for the delays in evacuation.",
+  "exJa": "調査は、避難の遅れについて高官たちに責任があると結論づけた。"
+ },
+ {
+  "en": "cursory",
+  "pos": "形容詞",
+  "ja": "ぞんざいな、大まかな",
+  "def": "A cursory look or check is quick and not thorough.",
+  "ex": "Even a cursory reading of the contract reveals several troubling clauses.",
+  "exJa": "契約書をざっと読むだけでも、いくつかの問題のある条項が見つかる。"
+ },
+ {
+  "en": "debacle",
+  "pos": "名詞",
+  "ja": "大失敗、総崩れ",
+  "def": "A debacle is a complete and often embarrassing failure.",
+  "ex": "The product launch turned into a debacle when the devices began to overheat.",
+  "exJa": "端末が過熱し始め、製品発表は大失敗に終わった。"
+ },
+ {
+  "en": "debunk",
+  "pos": "動詞",
+  "ja": "誤りを暴く、正体を暴露する",
+  "def": "To debunk an idea is to show that it is false.",
+  "ex": "The study debunked the popular myth that sugar makes children hyperactive.",
+  "exJa": "その研究は、砂糖が子供を多動にするという俗説の誤りを暴いた。"
+ },
+ {
+  "en": "decimate",
+  "pos": "動詞",
+  "ja": "大量に殺す、激減させる",
+  "def": "To decimate is to destroy or kill a large part of something.",
+  "ex": "The disease decimated the island's bird population within a decade.",
+  "exJa": "その病気によって、島の鳥の数は10年以内に激減した。"
+ },
+ {
+  "en": "decorum",
+  "pos": "名詞",
+  "ja": "礼儀正しさ、礼節",
+  "def": "Decorum is behavior that is proper and polite.",
+  "ex": "Even in the heat of debate, the chairwoman insisted that members maintain decorum.",
+  "exJa": "白熱した討論の最中でも、議長は議員たちに礼節を保つよう求めた。"
+ },
+ {
+  "en": "decry",
+  "pos": "動詞",
+  "ja": "公然と非難する、けなす",
+  "def": "To decry something is to criticize it strongly in public.",
+  "ex": "Human rights groups decried the new law as an attack on free speech.",
+  "exJa": "人権団体は、その新法を言論の自由への攻撃だと公然と非難した。"
+ },
+ {
+  "en": "egg on",
+  "pos": "熟語",
+  "ja": "そそのかす、けしかける",
+  "def": "To egg someone on is to urge them to do something, often foolish.",
+  "ex": "Egged on by his friends, the boy climbed onto the roof of the school.",
+  "exJa": "友人たちにけしかけられて、少年は校舎の屋根によじ登った。"
+ },
+ {
+  "en": "butter up",
+  "pos": "熟語",
+  "ja": "おべっかを使う、ごまをする",
+  "def": "To butter someone up is to praise them to get something.",
+  "ex": "He spent weeks buttering up his boss, only to be passed over for promotion.",
+  "exJa": "彼は何週間も上司にごまをすったが、結局昇進を見送られた。"
+ },
+ {
+  "en": "fob off",
+  "pos": "熟語",
+  "ja": "ごまかしてかわす、押し付ける",
+  "def": "To fob someone off is to give them excuses or something inferior.",
+  "ex": "Customers complained that they had been fobbed off with vague promises of a refund.",
+  "exJa": "客たちは、返金のあいまいな約束でごまかされたと苦情を言った。"
+ },
+ {
+  "en": "pore over",
+  "pos": "熟語",
+  "ja": "熟読する、じっくり調べる",
+  "def": "To pore over something is to study it very carefully.",
+  "ex": "Investigators spent months poring over the company's financial records.",
+  "exJa": "捜査員たちは何か月もかけてその会社の財務記録を詳しく調べた。"
+ },
+ {
+  "en": "rail against",
+  "pos": "熟語",
+  "ja": "激しく非難する、ののしる",
+  "def": "To rail against something is to complain about it angrily.",
+  "ex": "Throughout his career, the writer railed against what he saw as the hypocrisy of the elite.",
+  "exJa": "その作家は生涯を通じて、彼がエリート層の偽善と見なすものを激しく非難した。"
+ },
+ {
+  "en": "dearth",
+  "pos": "名詞",
+  "ja": "不足、欠乏",
+  "def": "A dearth of something is a lack of it.",
+  "ex": "The dearth of affordable housing has forced many young families out of the city.",
+  "exJa": "手頃な住宅の不足により、多くの若い家族が都市から出ていかざるを得なくなった。"
+ },
+ {
+  "en": "deleterious",
+  "pos": "形容詞",
+  "ja": "有害な、悪影響を及ぼす",
+  "def": "Something deleterious causes harm or damage.",
+  "ex": "The deleterious effects of sleep deprivation, researchers warn, are often underestimated.",
+  "exJa": "睡眠不足の有害な影響はしばしば過小評価されていると、研究者たちは警告する。"
+ },
+ {
+  "en": "delineate",
+  "pos": "動詞",
+  "ja": "詳しく描写する、境界を示す",
+  "def": "To delineate something is to describe or mark it clearly and precisely.",
+  "ex": "The treaty clearly delineated the border, ending decades of territorial disputes.",
+  "exJa": "その条約は国境を明確に定め、何十年にもわたる領土紛争に終止符を打った。"
+ },
+ {
+  "en": "demagogue",
+  "pos": "名詞",
+  "ja": "扇動政治家、デマゴーグ",
+  "def": "A demagogue is a leader who wins support by using people's fears and prejudices.",
+  "ex": "History offers many examples of demagogues who rose to power by blaming minorities for national troubles.",
+  "exJa": "歴史には、国の苦境を少数派のせいにして権力を握った扇動政治家の例が数多くある。"
+ },
+ {
+  "en": "denigrate",
+  "pos": "動詞",
+  "ja": "けなす、侮辱する",
+  "def": "To denigrate someone is to say they have little value or importance.",
+  "ex": "It is unfair to denigrate the efforts of volunteers simply because the project failed.",
+  "exJa": "計画が失敗したというだけで、ボランティアの努力をけなすのは不公平だ。"
+ },
+ {
+  "en": "deride",
+  "pos": "動詞",
+  "ja": "あざける、ばかにする",
+  "def": "To deride something is to laugh at it and say it is foolish.",
+  "ex": "Derided by critics at its premiere, the opera is now performed around the world.",
+  "exJa": "初演時に批評家からあざけられたそのオペラは、今では世界中で上演されている。"
+ },
+ {
+  "en": "desultory",
+  "pos": "形容詞",
+  "ja": "とりとめのない、散漫な",
+  "def": "Desultory action lacks a plan, purpose, or enthusiasm.",
+  "ex": "After a few desultory attempts at conversation, the two strangers fell silent.",
+  "exJa": "とりとめのない会話を何度か試みた後、見知らぬ二人は黙り込んだ。"
+ },
+ {
+  "en": "diatribe",
+  "pos": "名詞",
+  "ja": "痛烈な非難、酷評",
+  "def": "A diatribe is a long and angry speech or piece of writing attacking someone.",
+  "ex": "What began as a book review soon turned into a diatribe against the entire publishing industry.",
+  "exJa": "書評として始まったものは、すぐに出版業界全体への痛烈な非難へと変わった。"
+ },
+ {
+  "en": "dichotomy",
+  "pos": "名詞",
+  "ja": "二分、対立",
+  "def": "A dichotomy is a sharp division between two opposite things.",
+  "ex": "The supposed dichotomy between economic growth and environmental protection is, many argue, a false one.",
+  "exJa": "経済成長と環境保護は対立するという考えは誤りだと、多くの人が主張している。"
+ },
+ {
+  "en": "didactic",
+  "pos": "形容詞",
+  "ja": "教訓的な、説教じみた",
+  "def": "Didactic writing is intended to teach, often in a preachy way.",
+  "ex": "Though beautifully written, the novel is too didactic for readers who dislike being lectured.",
+  "exJa": "その小説は美しく書かれているが、説教されるのを嫌う読者には教訓的すぎる。"
+ },
+ {
+  "en": "diffident",
+  "pos": "形容詞",
+  "ja": "自信のない、内気な",
+  "def": "A diffident person is shy and lacks confidence.",
+  "ex": "Diffident in public, he was surprisingly witty among close friends.",
+  "exJa": "人前では自信なさげな彼も、親しい友人の間では驚くほど機知に富んでいた。"
+ },
+ {
+  "en": "dilapidated",
+  "pos": "形容詞",
+  "ja": "荒れ果てた、老朽化した",
+  "def": "A dilapidated building is old and in very bad condition.",
+  "ex": "The dilapidated theater, once the pride of the town, is finally to be restored.",
+  "exJa": "かつて町の誇りだった老朽化した劇場が、ようやく修復されることになった。"
+ },
+ {
+  "en": "dilettante",
+  "pos": "名詞",
+  "ja": "好事家、生かじりの人",
+  "def": "A dilettante takes up an art or subject without serious study or commitment.",
+  "ex": "Dismissed by professionals as a dilettante, she went on to win the country's top literary prize.",
+  "exJa": "専門家からは素人の道楽者と見なされていた彼女だが、その後国内最高の文学賞を受賞した。"
+ },
+ {
+  "en": "discerning",
+  "pos": "形容詞",
+  "ja": "見識のある、目の肥えた",
+  "def": "A discerning person is able to judge quality well.",
+  "ex": "The boutique caters to discerning customers who value craftsmanship over brand names.",
+  "exJa": "その店は、ブランド名より職人技を重視する目の肥えた客を相手にしている。"
+ },
+ {
+  "en": "disingenuous",
+  "pos": "形容詞",
+  "ja": "不誠実な、とぼけた",
+  "def": "A disingenuous person pretends to know less or be more honest than they are.",
+  "ex": "It would be disingenuous of the company to claim it knew nothing about the defects.",
+  "exJa": "欠陥について何も知らなかったと主張するのは、その会社にとって不誠実というものだろう。"
+ },
+ {
+  "en": "disparage",
+  "pos": "動詞",
+  "ja": "見くびる、悪く言う",
+  "def": "To disparage something is to speak of it as having little value.",
+  "ex": "Rarely does the author disparage his rivals, preferring to let his work speak for itself.",
+  "exJa": "その作家がライバルを悪く言うことはめったになく、作品そのものに語らせる方を好む。"
+ },
+ {
+  "en": "dissident",
+  "pos": "名詞",
+  "ja": "反体制派の人、異議を唱える人",
+  "def": "A dissident openly opposes the policies of a government.",
+  "ex": "Several dissidents, having fled abroad, continue to criticize the regime online.",
+  "exJa": "国外へ逃れた数人の反体制派が、オンラインで政権批判を続けている。"
+ },
+ {
+  "en": "divulge",
+  "pos": "動詞",
+  "ja": "漏らす、暴露する",
+  "def": "To divulge information is to reveal something secret.",
+  "ex": "Under no circumstances will the journalist divulge the identity of her source.",
+  "exJa": "その記者はいかなる状況でも情報源の身元を明かさないだろう。"
+ },
+ {
+  "en": "dogmatic",
+  "pos": "形容詞",
+  "ja": "独断的な、教条的な",
+  "def": "A dogmatic person insists their beliefs are right and ignores other views.",
+  "ex": "His dogmatic adherence to free-market theory blinded him to the suffering the reforms caused.",
+  "exJa": "自由市場理論への独断的なこだわりのせいで、彼は改革が引き起こした苦しみが見えなくなっていた。"
+ },
+ {
+  "en": "ebullient",
+  "pos": "形容詞",
+  "ja": "元気いっぱいの、熱意あふれる",
+  "def": "An ebullient person is cheerful and full of energy.",
+  "ex": "Ebullient after the victory, the coach hugged every player on the team.",
+  "exJa": "勝利に大喜びのコーチは、チームの選手全員を抱きしめた。"
+ },
+ {
+  "en": "edifice",
+  "pos": "名詞",
+  "ja": "大建築物、体系",
+  "def": "An edifice is a large, impressive building or a complex system of ideas.",
+  "ex": "The scandal threatened to bring down the entire edifice of trust the bank had built.",
+  "exJa": "その不祥事は、銀行が築き上げてきた信頼の体系全体を崩壊させかねなかった。"
+ },
+ {
+  "en": "effrontery",
+  "pos": "名詞",
+  "ja": "厚かましさ、ずうずうしさ",
+  "def": "Effrontery is rude and shameless boldness.",
+  "ex": "He had the effrontery to ask for a raise after missing three deadlines in a row.",
+  "exJa": "彼は3回続けて締め切りを守れなかったのに、厚かましくも昇給を求めた。"
+ },
+ {
+  "en": "egregious",
+  "pos": "形容詞",
+  "ja": "ひどい、言語道断の",
+  "def": "An egregious mistake or act is extremely bad and obvious.",
+  "ex": "The referee's egregious error, replayed endlessly on television, cost the team the championship.",
+  "exJa": "テレビで何度も再生された審判のひどい誤審が、そのチームから優勝を奪った。"
+ },
+ {
+  "en": "elucidate",
+  "pos": "動詞",
+  "ja": "解明する、わかりやすく説明する",
+  "def": "To elucidate something is to explain it clearly.",
+  "ex": "The professor elucidated the theory with examples drawn from everyday life.",
+  "exJa": "教授は日常生活から引いた例を使って、その理論をわかりやすく説明した。"
+ },
+ {
+  "en": "embezzlement",
+  "pos": "名詞",
+  "ja": "横領、着服",
+  "def": "Embezzlement is the crime of stealing money that you are trusted to manage.",
+  "ex": "The treasurer, charged with embezzlement, had been diverting funds for nearly a decade.",
+  "exJa": "横領罪で起訴された会計係は、10年近くにわたって資金を流用していた。"
+ },
+ {
+  "en": "encroach",
+  "pos": "動詞",
+  "ja": "侵害する、侵入する",
+  "def": "To encroach is to gradually take over someone else's land, rights, or time.",
+  "ex": "As cities encroach on forests, encounters between humans and wild animals are becoming more frequent.",
+  "exJa": "都市が森林を侵食するにつれ、人間と野生動物の遭遇が増えている。"
+ },
+ {
+  "en": "endemic",
+  "pos": "形容詞",
+  "ja": "特有の、蔓延している",
+  "def": "Something endemic is common or always present in a particular place or group.",
+  "ex": "Corruption, endemic in the region for generations, will not be eliminated overnight.",
+  "exJa": "何世代にもわたってその地域に根付いてきた汚職は、一夜にしてなくなることはないだろう。"
+ },
+ {
+  "en": "engender",
+  "pos": "動詞",
+  "ja": "生み出す、引き起こす",
+  "def": "To engender a feeling or situation is to cause it to exist.",
+  "ex": "The policy engendered deep resentment among those it was meant to help.",
+  "exJa": "その政策は、助けるはずだった人々の間に深い恨みを生んだ。"
+ },
+ {
+  "en": "enervate",
+  "pos": "動詞",
+  "ja": "弱らせる、気力を奪う",
+  "def": "To enervate is to make someone feel tired and weak.",
+  "ex": "The enervating heat of the afternoon left the hikers barely able to walk.",
+  "exJa": "午後の体力を奪う暑さで、ハイカーたちはほとんど歩けなくなった。"
+ },
+ {
+  "en": "epitome",
+  "pos": "名詞",
+  "ja": "典型、縮図",
+  "def": "The epitome of something is a perfect example of it.",
+  "ex": "With his tailored suits and impeccable manners, he was the epitome of an English gentleman.",
+  "exJa": "仕立てのよいスーツと非の打ちどころのない礼儀作法を備えた彼は、英国紳士の典型だった。"
+ },
+ {
+  "en": "erudite",
+  "pos": "形容詞",
+  "ja": "博学な、学識のある",
+  "def": "An erudite person has a great deal of knowledge from study.",
+  "ex": "Erudite yet accessible, her lectures drew students from every department.",
+  "exJa": "博識でありながらわかりやすい彼女の講義には、あらゆる学部から学生が集まった。"
+ },
+ {
+  "en": "eschew",
+  "pos": "動詞",
+  "ja": "避ける、慎む",
+  "def": "To eschew something is to deliberately avoid it.",
+  "ex": "Eschewing the usual campaign slogans, the candidate spoke frankly about the need for higher taxes.",
+  "exJa": "その候補者は、ありきたりの選挙スローガンを避け、増税の必要性について率直に語った。"
+ },
+ {
+  "en": "euphemism",
+  "pos": "名詞",
+  "ja": "婉曲表現、遠回しな言い方",
+  "def": "A euphemism is a mild word used instead of an unpleasant one.",
+  "ex": "The company used restructuring as a euphemism for laying off thousands of workers.",
+  "exJa": "その会社は、数千人の労働者の解雇を指す婉曲表現としてリストラという言葉を使った。"
+ },
+ {
+  "en": "exasperate",
+  "pos": "動詞",
+  "ja": "いらだたせる、激怒させる",
+  "def": "To exasperate someone is to annoy them greatly.",
+  "ex": "Exasperated by the endless delays, passengers began to demand refunds.",
+  "exJa": "果てしない遅延にいらだった乗客たちは、払い戻しを要求し始めた。"
+ },
+ {
+  "en": "excoriate",
+  "pos": "動詞",
+  "ja": "酷評する、激しく非難する",
+  "def": "To excoriate someone is to criticize them very severely.",
+  "ex": "The editorial excoriated the government for its slow response to the flood.",
+  "exJa": "社説は、洪水への対応が遅い政府を酷評した。"
+ },
+ {
+  "en": "exculpate",
+  "pos": "動詞",
+  "ja": "無罪を証明する、容疑を晴らす",
+  "def": "To exculpate someone is to show that they are not guilty.",
+  "ex": "The newly discovered video, far from exculpating the suspect, seemed to confirm his guilt.",
+  "exJa": "新たに見つかった映像は、容疑者の無実を証明するどころか、彼の有罪を裏付けるように思われた。"
+ },
+ {
+  "en": "exhort",
+  "pos": "動詞",
+  "ja": "強く勧める、熱心に説く",
+  "def": "To exhort someone is to strongly urge them to do something.",
+  "ex": "The coach exhorted his players to give everything they had in the final minutes.",
+  "exJa": "コーチは選手たちに、最後の数分間に全力を出し切るよう熱く訴えた。"
+ },
+ {
+  "en": "exorbitant",
+  "pos": "形容詞",
+  "ja": "法外な、途方もない",
+  "def": "An exorbitant price is much higher than is reasonable.",
+  "ex": "Patients are often charged exorbitant fees for drugs that cost little to produce.",
+  "exJa": "患者は、製造費のほとんどかからない薬に法外な料金を請求されることが多い。"
+ },
+ {
+  "en": "expunge",
+  "pos": "動詞",
+  "ja": "削除する、抹消する",
+  "def": "To expunge something is to remove it completely from a record.",
+  "ex": "Once his conviction was overturned, all references to it were expunged from official records.",
+  "exJa": "有罪判決が覆されると、それに関する記載はすべて公式記録から抹消された。"
+ },
+ {
+  "en": "extol",
+  "pos": "動詞",
+  "ja": "絶賛する、ほめたたえる",
+  "def": "To extol something is to praise it highly.",
+  "ex": "Doctors have long extolled the benefits of regular exercise for mental health.",
+  "exJa": "医師たちは長年、定期的な運動が心の健康にもたらす効果を絶賛してきた。"
+ },
+ {
+  "en": "extradition",
+  "pos": "名詞",
+  "ja": "犯人の引き渡し、本国送還",
+  "def": "Extradition is sending a suspect to another country to face trial.",
+  "ex": "Since the two countries have no extradition treaty, the fugitive cannot be returned for trial.",
+  "exJa": "両国の間には犯罪人引き渡し条約がないため、逃亡者を裁判のために送還することはできない。"
+ },
+ {
+  "en": "extricate",
+  "pos": "動詞",
+  "ja": "救い出す、抜け出させる",
+  "def": "To extricate someone is to free them from a difficult situation.",
+  "ex": "It took the company years to extricate itself from the costly lawsuit.",
+  "exJa": "その会社が高くつく訴訟から抜け出すには何年もかかった。"
+ },
+ {
+  "en": "facetious",
+  "pos": "形容詞",
+  "ja": "ふざけた、おどけた",
+  "def": "Facetious remarks are joking at a time when seriousness is needed.",
+  "ex": "His facetious comment about the budget crisis was met with icy silence.",
+  "exJa": "予算危機についての彼のふざけた発言は、冷ややかな沈黙で迎えられた。"
+ },
+ {
+  "en": "fallacious",
+  "pos": "形容詞",
+  "ja": "誤った、誤解を招く",
+  "def": "A fallacious argument is based on false ideas or faulty reasoning.",
+  "ex": "The claim that vaccines cause the very diseases they prevent is entirely fallacious.",
+  "exJa": "ワクチンが予防するはずの病気そのものを引き起こすという主張は、まったくの誤りだ。"
+ },
+ {
+  "en": "fastidious",
+  "pos": "形容詞",
+  "ja": "細かいことにうるさい、潔癖な",
+  "def": "A fastidious person pays great attention to detail and cleanliness.",
+  "ex": "So fastidious was the chef that he inspected every plate before it left the kitchen.",
+  "exJa": "そのシェフはあまりに細かいことにうるさく、厨房から出るすべての皿を点検した。"
+ },
+ {
+  "en": "feckless",
+  "pos": "形容詞",
+  "ja": "無能な、無責任な",
+  "def": "A feckless person lacks ability, purpose, or a sense of responsibility.",
+  "ex": "Voters, weary of feckless leadership, turned to a political newcomer.",
+  "exJa": "無能な指導者たちにうんざりした有権者は、政治の新人に目を向けた。"
+ },
+ {
+  "en": "fervor",
+  "pos": "名詞",
+  "ja": "熱情、熱烈さ",
+  "def": "Fervor is very strong feeling or enthusiasm.",
+  "ex": "Revolutionary fervor swept through the capital, drawing thousands into the streets.",
+  "exJa": "革命の熱狂が首都を席巻し、何千人もの人々が街頭へ繰り出した。"
+ },
+ {
+  "en": "fiasco",
+  "pos": "名詞",
+  "ja": "大失態、ぶざまな失敗",
+  "def": "A fiasco is a complete failure, especially a ridiculous one.",
+  "ex": "The opening ceremony, plagued by power failures, was widely described as a fiasco.",
+  "exJa": "停電に見舞われた開会式は、大失態だったと広く評された。"
+ },
+ {
+  "en": "flagrant",
+  "pos": "形容詞",
+  "ja": "目に余る、甚だしい",
+  "def": "A flagrant violation is shocking and done openly.",
+  "ex": "The invasion was a flagrant violation of international law.",
+  "exJa": "その侵攻は国際法に対する甚だしい違反だった。"
+ },
+ {
+  "en": "flout",
+  "pos": "動詞",
+  "ja": "公然と無視する、ばかにする",
+  "def": "To flout a rule is to openly disobey it.",
+  "ex": "Despite the ban, some restaurants continued to flout the rules, serving customers late into the night.",
+  "exJa": "禁止にもかかわらず、一部の飲食店は規則を公然と無視し、深夜まで客に料理を出し続けた。"
+ },
+ {
+  "en": "foible",
+  "pos": "名詞",
+  "ja": "ちょっとした欠点、弱点",
+  "def": "A foible is a small weakness or strange habit.",
+  "ex": "Readers love the detective not despite his foibles but because of them.",
+  "exJa": "読者がその探偵を愛するのは、ちょっとした欠点があるにもかかわらずではなく、欠点があるからこそだ。"
+ },
+ {
+  "en": "foment",
+  "pos": "動詞",
+  "ja": "扇動する、助長する",
+  "def": "To foment trouble is to encourage it to develop.",
+  "ex": "The government accused foreign agents of fomenting unrest in the border regions.",
+  "exJa": "政府は、外国の工作員が国境地帯で騒乱を扇動していると非難した。"
+ },
+ {
+  "en": "forestall",
+  "pos": "動詞",
+  "ja": "未然に防ぐ、先手を打つ",
+  "def": "To forestall something is to prevent it by acting first.",
+  "ex": "Hoping to forestall a strike, management offered a modest pay increase.",
+  "exJa": "ストライキを未然に防ぐため、経営陣はわずかな賃上げを提示した。"
+ },
+ {
+  "en": "fortuitous",
+  "pos": "形容詞",
+  "ja": "偶然の、幸運な",
+  "def": "Something fortuitous happens by chance, usually with good results.",
+  "ex": "The discovery of penicillin was the result of a fortuitous accident in a laboratory.",
+  "exJa": "ペニシリンの発見は、実験室での幸運な偶然の産物だった。"
+ },
+ {
+  "en": "furtive",
+  "pos": "形容詞",
+  "ja": "人目を忍ぶ、こそこそした",
+  "def": "A furtive action is done quietly and secretly to avoid notice.",
+  "ex": "The two men exchanged furtive glances before slipping out of the meeting.",
+  "exJa": "二人の男はこっそり目配せをしてから、会議をそっと抜け出した。"
+ },
+ {
+  "en": "gaffe",
+  "pos": "名詞",
+  "ja": "失言、へま",
+  "def": "A gaffe is an embarrassing mistake made in public.",
+  "ex": "One careless gaffe, broadcast live on television, was enough to end his campaign.",
+  "exJa": "テレビで生放送されたたった一度の不注意な失言が、彼の選挙運動を終わらせるのに十分だった。"
+ },
+ {
+  "en": "garner",
+  "pos": "動詞",
+  "ja": "獲得する、集める",
+  "def": "To garner something is to collect or gain it, usually with effort.",
+  "ex": "The documentary garnered widespread praise, as well as several international awards.",
+  "exJa": "そのドキュメンタリーは広く称賛を集め、いくつかの国際的な賞も獲得した。"
+ },
+ {
+  "en": "garrulous",
+  "pos": "形容詞",
+  "ja": "おしゃべりな、口数の多い",
+  "def": "A garrulous person talks a lot, often about unimportant things.",
+  "ex": "The garrulous taxi driver, oblivious to his passenger's fatigue, talked all the way to the airport.",
+  "exJa": "おしゃべりなタクシー運転手は、乗客の疲れにも気づかず、空港までずっと話し続けた。"
+ },
+ {
+  "en": "germane",
+  "pos": "形容詞",
+  "ja": "密接に関係のある、適切な",
+  "def": "Something germane is relevant to the subject being discussed.",
+  "ex": "The judge ruled that the defendant's past was not germane to the case.",
+  "exJa": "裁判官は、被告の過去は本件とは関係がないと判断した。"
+ },
+ {
+  "en": "goad",
+  "pos": "動詞",
+  "ja": "挑発する、駆り立てる",
+  "def": "To goad someone is to provoke them into acting, often angrily.",
+  "ex": "Goaded by the crowd's jeers, the boxer abandoned his strategy and charged recklessly.",
+  "exJa": "観衆のやじに挑発されたボクサーは、作戦を捨てて無謀に突進した。"
+ },
+ {
+  "en": "gregarious",
+  "pos": "形容詞",
+  "ja": "社交的な、群れをなす",
+  "def": "A gregarious person enjoys being with other people.",
+  "ex": "Gregarious by nature, she found the months of isolation especially hard to bear.",
+  "exJa": "生まれつき社交的な彼女にとって、何か月もの隔離生活は特に耐え難いものだった。"
+ },
+ {
+  "en": "hackneyed",
+  "pos": "形容詞",
+  "ja": "使い古された、陳腐な",
+  "def": "A hackneyed phrase has been used so often that it is boring.",
+  "ex": "The film, though well acted, relies on a hackneyed plot that audiences have seen countless times.",
+  "exJa": "その映画は演技こそ良いが、観客が数え切れないほど見てきた陳腐な筋書きに頼っている。"
+ },
+ {
+  "en": "harangue",
+  "pos": "動詞",
+  "ja": "長々と説教する、まくし立てる",
+  "def": "To harangue someone is to speak to them angrily and for a long time.",
+  "ex": "The manager harangued his staff for an hour about a mistake that had cost almost nothing.",
+  "exJa": "部長は、ほとんど損失のなかったミスについて部下たちに1時間も長々と説教した。"
+ },
+ {
+  "en": "harbinger",
+  "pos": "名詞",
+  "ja": "前触れ、先駆け",
+  "def": "A harbinger is a sign that something is about to happen.",
+  "ex": "The first swallows, harbingers of spring, appeared earlier than usual this year.",
+  "exJa": "春の訪れを告げる最初のツバメが、今年は例年より早く現れた。"
+ },
+ {
+  "en": "haughty",
+  "pos": "形容詞",
+  "ja": "傲慢な、横柄な",
+  "def": "A haughty person behaves as if they are better than others.",
+  "ex": "Her haughty manner alienated colleagues who might otherwise have supported her.",
+  "exJa": "彼女の横柄な態度は、本来なら彼女を支持したかもしれない同僚たちを遠ざけた。"
+ },
+ {
+  "en": "hegemony",
+  "pos": "名詞",
+  "ja": "覇権、主導権",
+  "def": "Hegemony is the control of one country or group over others.",
+  "ex": "The rise of new powers has challenged the economic hegemony that the West long enjoyed.",
+  "exJa": "新興国の台頭は、欧米が長く享受してきた経済的覇権に挑戦している。"
+ },
+ {
+  "en": "heinous",
+  "pos": "形容詞",
+  "ja": "極悪な、凶悪な",
+  "def": "A heinous crime is shockingly evil.",
+  "ex": "Those responsible for such heinous crimes, the prosecutor declared, must face the full force of the law.",
+  "exJa": "このような凶悪な犯罪の責任者は法の裁きを全面的に受けなければならないと、検察官は断言した。"
+ },
+ {
+  "en": "histrionic",
+  "pos": "形容詞",
+  "ja": "芝居がかった、わざとらしい",
+  "def": "Histrionic behavior is too emotional and dramatic, as if acting.",
+  "ex": "His histrionic outburst in court did nothing to win the sympathy of the jury.",
+  "exJa": "法廷での彼の芝居がかった激高は、陪審員の同情を得るのに何の役にも立たなかった。"
+ },
+ {
+  "en": "hoodwink",
+  "pos": "動詞",
+  "ja": "だます、欺く",
+  "def": "To hoodwink someone is to trick or deceive them.",
+  "ex": "Thousands of investors were hoodwinked by a scheme that promised impossibly high returns.",
+  "exJa": "何千人もの投資家が、ありえないほど高い利回りを約束する詐欺にだまされた。"
+ },
+ {
+  "en": "hubris",
+  "pos": "名詞",
+  "ja": "思い上がり、過信",
+  "def": "Hubris is excessive pride that often leads to downfall.",
+  "ex": "It was hubris, not bad luck, that brought about the empire's collapse.",
+  "exJa": "帝国の崩壊を招いたのは、不運ではなく思い上がりだった。"
+ },
+ {
+  "en": "idiosyncratic",
+  "pos": "形容詞",
+  "ja": "独特な、風変わりな",
+  "def": "Something idiosyncratic is peculiar to one person and unusual.",
+  "ex": "His idiosyncratic style of conducting, at first mocked, came to be widely imitated.",
+  "exJa": "彼の独特な指揮スタイルは、当初は嘲笑されたが、やがて広くまねされるようになった。"
+ },
+ {
+  "en": "impasse",
+  "pos": "名詞",
+  "ja": "行き詰まり、袋小路",
+  "def": "An impasse is a situation in which no progress is possible.",
+  "ex": "With neither side willing to compromise, the negotiations reached an impasse.",
+  "exJa": "どちらの側も妥協しようとせず、交渉は行き詰まった。"
+ },
+ {
+  "en": "impecunious",
+  "pos": "形容詞",
+  "ja": "金のない、貧乏な",
+  "def": "An impecunious person has very little money.",
+  "ex": "An impecunious student at the time, he could barely afford the books he needed.",
+  "exJa": "当時お金のない学生だった彼は、必要な本を買うのもやっとだった。"
+ },
+ {
+  "en": "impervious",
+  "pos": "形容詞",
+  "ja": "影響されない、通さない",
+  "def": "Someone impervious to something is not affected by it.",
+  "ex": "The senator seemed impervious to criticism, however harsh it became.",
+  "exJa": "その上院議員は、どれほど批判が厳しくなっても動じないように見えた。"
+ },
+ {
+  "en": "impetuous",
+  "pos": "形容詞",
+  "ja": "衝動的な、性急な",
+  "def": "An impetuous person acts quickly without thinking carefully.",
+  "ex": "Had she been less impetuous, she might have read the contract before signing it.",
+  "exJa": "もし彼女がそれほど衝動的でなかったら、署名する前に契約書を読んでいたかもしれない。"
+ },
+ {
+  "en": "impetus",
+  "pos": "名詞",
+  "ja": "推進力、はずみ",
+  "def": "An impetus is something that encourages a process to happen.",
+  "ex": "The scandal gave fresh impetus to calls for campaign finance reform.",
+  "exJa": "その不祥事は、政治資金改革を求める声に新たなはずみをつけた。"
+ },
+ {
+  "en": "implacable",
+  "pos": "形容詞",
+  "ja": "なだめられない、執念深い",
+  "def": "An implacable opponent cannot be calmed or persuaded to change.",
+  "ex": "Faced with an implacable foe, the general had little choice but to retreat.",
+  "exJa": "執念深い敵に直面し、将軍は退却するほかなかった。"
+ },
+ {
+  "en": "impugn",
+  "pos": "動詞",
+  "ja": "疑問を投げかける、非難する",
+  "def": "To impugn someone's character is to question their honesty publicly.",
+  "ex": "The lawyer sought to impugn the witness's credibility by exposing her past lies.",
+  "exJa": "弁護士は証人の過去の嘘を暴いて、その信頼性に疑問を投げかけようとした。"
+ },
+ {
+  "en": "impunity",
+  "pos": "名詞",
+  "ja": "処罰されないこと、免責",
+  "def": "If you do something with impunity, you are not punished for it.",
+  "ex": "For decades, the militia operated with impunity, protected by corrupt officials.",
+  "exJa": "何十年もの間、その民兵組織は腐敗した役人に守られ、罰せられることなく活動していた。"
+ },
+ {
+  "en": "incipient",
+  "pos": "形容詞",
+  "ja": "始まりかけの、初期段階の",
+  "def": "Something incipient is just beginning to appear or develop.",
+  "ex": "Doctors are trained to detect incipient signs of disease before symptoms become severe.",
+  "exJa": "医師は、症状が深刻になる前に病気の初期の兆候を見つけるよう訓練されている。"
+ },
+ {
+  "en": "incorrigible",
+  "pos": "形容詞",
+  "ja": "矯正できない、どうしようもない",
+  "def": "An incorrigible person has bad habits that cannot be changed.",
+  "ex": "An incorrigible optimist, he believed the business would succeed even as it went bankrupt.",
+  "exJa": "どうしようもない楽天家の彼は、事業が倒産しかけていても成功すると信じていた。"
+ },
+ {
+  "en": "inculcate",
+  "pos": "動詞",
+  "ja": "教え込む、植え付ける",
+  "def": "To inculcate an idea is to teach it by repeating it often.",
+  "ex": "Schools are expected not only to teach facts but also to inculcate civic values.",
+  "exJa": "学校には事実を教えるだけでなく、市民としての価値観を教え込むことも期待されている。"
+ },
+ {
+  "en": "incumbent",
+  "pos": "名詞",
+  "ja": "現職者、在職者",
+  "def": "An incumbent is a person who currently holds an official position.",
+  "ex": "Rarely does an incumbent lose by such a wide margin.",
+  "exJa": "現職者がこれほど大差で敗れることはめったにない。"
+ },
+ {
+  "en": "indefatigable",
+  "pos": "形容詞",
+  "ja": "疲れを知らない、根気強い",
+  "def": "An indefatigable person never seems to get tired.",
+  "ex": "Thanks to the indefatigable efforts of volunteers, the library reopened within a month.",
+  "exJa": "ボランティアの疲れを知らない努力のおかげで、図書館は1か月以内に再開した。"
+ },
+ {
+  "en": "indictment",
+  "pos": "名詞",
+  "ja": "起訴、告発",
+  "def": "An indictment is a formal charge accusing someone of a serious crime.",
+  "ex": "The grand jury's indictment, unsealed on Monday, charges the former mayor with bribery.",
+  "exJa": "月曜日に公開された大陪審の起訴状は、前市長を収賄罪で起訴している。"
+ },
+ {
+  "en": "indigent",
+  "pos": "形容詞",
+  "ja": "貧困な、困窮した",
+  "def": "Indigent people are very poor and lack basic necessities.",
+  "ex": "The clinic provides free treatment to indigent patients who cannot afford insurance.",
+  "exJa": "その診療所は、保険に入る余裕のない困窮した患者に無料で治療を提供している。"
+ },
+ {
+  "en": "indolent",
+  "pos": "形容詞",
+  "ja": "怠惰な、無精な",
+  "def": "An indolent person is lazy and avoids work.",
+  "ex": "Portrayed as indolent by his critics, the king was in fact a shrewd and tireless ruler.",
+  "exJa": "批判者からは怠け者として描かれたその王は、実際には抜け目なく精力的な統治者だった。"
+ },
+ {
+  "en": "ineffable",
+  "pos": "形容詞",
+  "ja": "言葉で言い表せない、えも言われぬ",
+  "def": "Something ineffable is too great or beautiful to describe in words.",
+  "ex": "Standing at the summit, she felt an ineffable sense of peace.",
+  "exJa": "山頂に立ち、彼女は言葉にできないほどの安らぎを感じた。"
+ },
+ {
+  "en": "root out",
+  "pos": "熟語",
+  "ja": "根絶する、探し出す",
+  "def": "To root out something bad is to find and remove it completely.",
+  "ex": "The new mayor promised to root out corruption in city hall.",
+  "exJa": "新市長は市役所の汚職を根絶すると約束した。"
+ },
+ {
+  "en": "whip up",
+  "pos": "熟語",
+  "ja": "あおる、手早く作る",
+  "def": "To whip up a feeling is to deliberately make people feel it strongly.",
+  "ex": "Politicians who whip up fear of outsiders rarely offer real solutions.",
+  "exJa": "よそ者への恐怖をあおる政治家が、本当の解決策を示すことはめったにない。"
+ },
+ {
+  "en": "wriggle out of",
+  "pos": "熟語",
+  "ja": "うまく逃れる、言い逃れる",
+  "def": "To wriggle out of a duty is to avoid it by clever excuses.",
+  "ex": "Try as he might, the minister could not wriggle out of answering the question.",
+  "exJa": "どんなに頑張っても、大臣はその質問への回答から逃れることはできなかった。"
+ },
+ {
+  "en": "bow out",
+  "pos": "熟語",
+  "ja": "身を引く、辞退する",
+  "def": "To bow out is to withdraw from an activity or position.",
+  "ex": "After three decades in politics, the veteran lawmaker decided to bow out gracefully.",
+  "exJa": "政界で30年を過ごした後、そのベテラン議員は潔く身を引くことを決めた。"
+ },
+ {
+  "en": "unwittingly",
+  "pos": "副詞",
+  "ja": "知らないうちに、無意識に",
+  "def": "If you do something unwittingly, you do it without knowing it.",
+  "ex": "By sharing the post, many users unwittingly helped to spread the false rumor.",
+  "exJa": "その投稿をシェアすることで、多くの利用者が知らないうちに偽のうわさの拡散に加担した。"
+ },
+ {
+  "en": "vehemently",
+  "pos": "副詞",
+  "ja": "激しく、猛烈に",
+  "def": "To do something vehemently is to do it with strong feeling.",
+  "ex": "The company vehemently denied the allegations, calling them completely baseless.",
+  "exJa": "その会社は疑惑を激しく否定し、まったく根拠がないと述べた。"
+ },
+ {
+  "en": "inept",
+  "pos": "形容詞",
+  "ja": "不器用な、無能な",
+  "def": "An inept person lacks skill and does things badly.",
+  "ex": "The government's inept handling of the crisis cost it the support of even loyal voters.",
+  "exJa": "危機への政府の拙い対応は、忠実な有権者の支持さえ失わせた。"
+ },
+ {
+  "en": "innocuous",
+  "pos": "形容詞",
+  "ja": "無害な、当たり障りのない",
+  "def": "Something innocuous is harmless and unlikely to offend anyone.",
+  "ex": "What seemed an innocuous remark at the time later sparked a diplomatic row.",
+  "exJa": "その時は当たり障りのない発言に思えたものが、後に外交問題を引き起こした。"
+ },
+ {
+  "en": "innuendo",
+  "pos": "名詞",
+  "ja": "当てこすり、ほのめかし",
+  "def": "Innuendo is an indirect remark suggesting something bad about someone.",
+  "ex": "Unable to prove anything, his opponents resorted to rumor and innuendo.",
+  "exJa": "何も証明できなかったため、彼の対立者たちはうわさと当てこすりに頼った。"
+ },
+ {
+  "en": "inscrutable",
+  "pos": "形容詞",
+  "ja": "不可解な、計り知れない",
+  "def": "An inscrutable person or expression is impossible to understand or read.",
+  "ex": "Her face remained inscrutable as the verdict was read aloud.",
+  "exJa": "評決が読み上げられる間も、彼女の表情は読み取れないままだった。"
+ },
+ {
+  "en": "insidious",
+  "pos": "形容詞",
+  "ja": "知らぬ間に進行する、陰険な",
+  "def": "Something insidious spreads slowly and secretly, causing serious harm.",
+  "ex": "High blood pressure is an insidious condition, often producing no symptoms until it is too late.",
+  "exJa": "高血圧は気づかぬうちに進行する病気で、手遅れになるまで症状が出ないことが多い。"
+ },
+ {
+  "en": "insipid",
+  "pos": "形容詞",
+  "ja": "味気ない、退屈な",
+  "def": "Something insipid has no flavor, interest, or excitement.",
+  "ex": "Critics dismissed the sequel as an insipid imitation of the original.",
+  "exJa": "批評家たちは、その続編を元の作品の退屈な模倣だと切り捨てた。"
+ },
+ {
+  "en": "insolvent",
+  "pos": "形容詞",
+  "ja": "支払い不能の、破産した",
+  "def": "An insolvent company cannot pay its debts.",
+  "ex": "By the time regulators stepped in, the bank was already insolvent.",
+  "exJa": "規制当局が介入した時には、その銀行はすでに支払い不能に陥っていた。"
+ },
+ {
+  "en": "intractable",
+  "pos": "形容詞",
+  "ja": "手に負えない、解決困難な",
+  "def": "An intractable problem is very hard to solve or control.",
+  "ex": "Homelessness has proved one of the most intractable problems facing modern cities.",
+  "exJa": "ホームレス問題は、現代の都市が直面する最も解決困難な問題の一つであることが明らかになった。"
+ },
+ {
+  "en": "intransigent",
+  "pos": "形容詞",
+  "ja": "妥協しない、頑固な",
+  "def": "An intransigent person refuses to change their views or behavior.",
+  "ex": "Both sides remained intransigent, and the talks collapsed after only two days.",
+  "exJa": "双方が譲らず、協議はわずか2日で決裂した。"
+ },
+ {
+  "en": "intrepid",
+  "pos": "形容詞",
+  "ja": "勇敢な、恐れを知らない",
+  "def": "An intrepid person is fearless and adventurous.",
+  "ex": "Only the most intrepid explorers dared to venture into the uncharted jungle.",
+  "exJa": "最も勇敢な探検家だけが、地図にないジャングルへあえて足を踏み入れた。"
+ },
+ {
+  "en": "inundate",
+  "pos": "動詞",
+  "ja": "殺到させる、水浸しにする",
+  "def": "To inundate is to flood a place or overwhelm someone with things.",
+  "ex": "After the announcement, the office was inundated with complaints from angry customers.",
+  "exJa": "発表の後、事務所には怒った客からの苦情が殺到した。"
+ },
+ {
+  "en": "irascible",
+  "pos": "形容詞",
+  "ja": "短気な、かっとなりやすい",
+  "def": "An irascible person becomes angry very easily.",
+  "ex": "The irascible professor, notorious for throwing students out of class, was nevertheless a brilliant teacher.",
+  "exJa": "学生を教室から追い出すことで悪名高かった短気な教授は、それでも優れた教師だった。"
+ },
+ {
+  "en": "irrevocable",
+  "pos": "形容詞",
+  "ja": "取り消せない、変更できない",
+  "def": "An irrevocable decision cannot be changed or reversed.",
+  "ex": "Once signed, the agreement is irrevocable, so read every clause carefully.",
+  "exJa": "いったん署名すればその合意は取り消せないので、すべての条項を注意深く読みなさい。"
+ },
+ {
+  "en": "jettison",
+  "pos": "動詞",
+  "ja": "投げ捨てる、放棄する",
+  "def": "To jettison something is to throw it away or abandon it.",
+  "ex": "Facing defeat in the polls, the party jettisoned its most unpopular policies.",
+  "exJa": "世論調査で敗北に直面し、その党は最も不人気な政策を捨てた。"
+ },
+ {
+  "en": "jocular",
+  "pos": "形容詞",
+  "ja": "冗談好きな、ひょうきんな",
+  "def": "A jocular person or remark is humorous and playful.",
+  "ex": "Despite his jocular manner, the host was deeply serious about the cause he supported.",
+  "exJa": "ひょうきんな態度とは裏腹に、司会者は自分が支援する運動に対して非常に真剣だった。"
+ },
+ {
+  "en": "judicious",
+  "pos": "形容詞",
+  "ja": "思慮深い、賢明な",
+  "def": "A judicious decision shows good judgment.",
+  "ex": "With judicious use of resources, even a small charity can make a real difference.",
+  "exJa": "資源を賢明に使えば、小さな慈善団体でも大きな変化をもたらすことができる。"
+ },
+ {
+  "en": "juggernaut",
+  "pos": "名詞",
+  "ja": "巨大な力、圧倒的な組織",
+  "def": "A juggernaut is a huge and powerful force that cannot be stopped.",
+  "ex": "Small bookshops struggle to survive against the online retail juggernaut.",
+  "exJa": "小さな書店は、ネット通販という巨大勢力に対して生き残りに苦しんでいる。"
+ },
+ {
+  "en": "jurisprudence",
+  "pos": "名詞",
+  "ja": "法学、判例",
+  "def": "Jurisprudence is the study or theory of law.",
+  "ex": "The ruling marked a turning point in the nation's constitutional jurisprudence.",
+  "exJa": "その判決は、その国の憲法判例の流れにおける転換点となった。"
+ },
+ {
+  "en": "laconic",
+  "pos": "形容詞",
+  "ja": "口数の少ない、簡潔な",
+  "def": "A laconic person uses very few words.",
+  "ex": "Asked how he felt about winning, the laconic champion merely shrugged and said it was fine.",
+  "exJa": "勝った気分を聞かれると、口数の少ない王者は肩をすくめて、まあまあだと言っただけだった。"
+ },
+ {
+  "en": "lackadaisical",
+  "pos": "形容詞",
+  "ja": "気のない、やる気のない",
+  "def": "A lackadaisical person shows little effort or enthusiasm.",
+  "ex": "The team's lackadaisical defense allowed three goals in the first half alone.",
+  "exJa": "チームの気の抜けた守備のせいで、前半だけで3点を許した。"
+ },
+ {
+  "en": "lambaste",
+  "pos": "動詞",
+  "ja": "こき下ろす、厳しく非難する",
+  "def": "To lambaste someone is to criticize them very harshly.",
+  "ex": "The film was lambasted by critics but became a surprise hit with audiences.",
+  "exJa": "その映画は批評家にこき下ろされたが、観客には意外な大ヒットとなった。"
+ },
+ {
+  "en": "languish",
+  "pos": "動詞",
+  "ja": "低迷する、苦しい状態が続く",
+  "def": "To languish is to stay in an unpleasant situation for a long time.",
+  "ex": "Thousands of refugees continue to languish in camps, with no prospect of returning home.",
+  "exJa": "何千人もの難民が帰郷の見込みもないまま、収容所で苦しい生活を送り続けている。"
+ },
+ {
+  "en": "largesse",
+  "pos": "名詞",
+  "ja": "気前のよさ、施し",
+  "def": "Largesse is generosity in giving money or gifts.",
+  "ex": "Universities have long depended on the largesse of wealthy alumni.",
+  "exJa": "大学は長い間、裕福な卒業生の気前のよい寄付に頼ってきた。"
+ },
+ {
+  "en": "latent",
+  "pos": "形容詞",
+  "ja": "潜在的な、隠れた",
+  "def": "Something latent exists but is not yet active or visible.",
+  "ex": "The virus can remain latent in the body for years before causing symptoms.",
+  "exJa": "そのウイルスは症状を引き起こすまで、何年も体内に潜伏していることがある。"
+ },
+ {
+  "en": "levity",
+  "pos": "名詞",
+  "ja": "ユーモア、不まじめさ",
+  "def": "Levity is humor or lack of seriousness, especially at a serious time.",
+  "ex": "A moment of levity relieved the tension in the courtroom.",
+  "exJa": "ひとときの軽い笑いが、法廷の緊張を和らげた。"
+ },
+ {
+  "en": "lionize",
+  "pos": "動詞",
+  "ja": "もてはやす、名士扱いする",
+  "def": "To lionize someone is to treat them as very important and famous.",
+  "ex": "Lionized in his youth, the poet died in poverty and obscurity.",
+  "exJa": "若い頃にもてはやされたその詩人は、貧困と無名のうちに亡くなった。"
+ },
+ {
+  "en": "loquacious",
+  "pos": "形容詞",
+  "ja": "多弁な、話し好きの",
+  "def": "A loquacious person talks a great deal.",
+  "ex": "Normally loquacious, the senator was unusually quiet during the hearing.",
+  "exJa": "普段は多弁なその上院議員が、公聴会ではいつになく静かだった。"
+ },
+ {
+  "en": "lugubrious",
+  "pos": "形容詞",
+  "ja": "悲しげな、陰気な",
+  "def": "Something lugubrious looks or sounds sad and gloomy.",
+  "ex": "The lugubrious music, combined with the dim lighting, made the play almost unbearably sad.",
+  "exJa": "陰気な音楽と薄暗い照明が相まって、その劇はほとんど耐え難いほど悲しいものになった。"
+ },
+ {
+  "en": "lurid",
+  "pos": "形容詞",
+  "ja": "扇情的な、けばけばしい",
+  "def": "Lurid details are shocking and described to excite strong interest.",
+  "ex": "Tabloids filled their pages with lurid accounts of the trial.",
+  "exJa": "タブロイド紙は、その裁判に関する扇情的な記事で紙面を埋め尽くした。"
+ },
+ {
+  "en": "malaise",
+  "pos": "名詞",
+  "ja": "沈滞、倦怠感",
+  "def": "Malaise is a general feeling of unease, weakness, or lack of energy.",
+  "ex": "The economic malaise that followed the crisis lasted for nearly a decade.",
+  "exJa": "危機の後に続いた経済の沈滞は、10年近く続いた。"
+ },
+ {
+  "en": "malfeasance",
+  "pos": "名詞",
+  "ja": "不正行為、背任",
+  "def": "Malfeasance is illegal or dishonest conduct by a public official.",
+  "ex": "Accused of malfeasance, the commissioner resigned before the inquiry could begin.",
+  "exJa": "不正行為で告発された長官は、調査が始まる前に辞任した。"
+ },
+ {
+  "en": "malign",
+  "pos": "動詞",
+  "ja": "中傷する、悪口を言う",
+  "def": "To malign someone is to say unfair and untrue things about them.",
+  "ex": "Much maligned during his presidency, he is now viewed more favorably by historians.",
+  "exJa": "在任中は大いに中傷された彼だが、今では歴史家からより好意的に見られている。"
+ },
+ {
+  "en": "malleable",
+  "pos": "形容詞",
+  "ja": "影響されやすい、加工しやすい",
+  "def": "Something malleable is easily shaped or influenced.",
+  "ex": "Young minds are malleable, which is precisely why propaganda targets them.",
+  "exJa": "若い心は影響を受けやすく、まさにだからこそプロパガンダは彼らを標的にする。"
+ },
+ {
+  "en": "maverick",
+  "pos": "名詞",
+  "ja": "一匹狼、異端児",
+  "def": "A maverick is an independent person who does not follow the group.",
+  "ex": "A maverick within his own party, he often voted against its leadership.",
+  "exJa": "党内の一匹狼である彼は、しばしば執行部に反対票を投じた。"
+ },
+ {
+  "en": "mendacious",
+  "pos": "形容詞",
+  "ja": "嘘つきの、虚偽の",
+  "def": "A mendacious person or statement is not truthful.",
+  "ex": "The advertisement, which made mendacious claims about the product's safety, was banned.",
+  "exJa": "製品の安全性について虚偽の主張をしたその広告は、禁止された。"
+ },
+ {
+  "en": "punctilious",
+  "pos": "形容詞",
+  "ja": "きちょうめんな、礼儀にうるさい",
+  "def": "A punctilious person is very careful about rules and correct behavior.",
+  "ex": "Punctilious about etiquette, the ambassador never arrived even a minute late.",
+  "exJa": "礼儀作法にきちょうめんな大使は、1分たりとも遅れて到着することはなかった。"
+ },
+ {
+  "en": "misgiving",
+  "pos": "名詞",
+  "ja": "不安、疑念",
+  "def": "A misgiving is a feeling of doubt or worry about something.",
+  "ex": "Despite serious misgivings, she agreed to lend her brother the money.",
+  "exJa": "深い不安を抱きながらも、彼女は兄にお金を貸すことに同意した。"
+ },
+ {
+  "en": "misnomer",
+  "pos": "名詞",
+  "ja": "誤った名称、呼び違い",
+  "def": "A misnomer is a name that describes something wrongly.",
+  "ex": "Calling the conflict a minor dispute is a misnomer, given that thousands have died.",
+  "exJa": "何千人もが亡くなっていることを考えれば、その紛争をささいな争いと呼ぶのは誤った名称だ。"
+ },
+ {
+  "en": "modicum",
+  "pos": "名詞",
+  "ja": "少量、わずか",
+  "def": "A modicum is a small amount of something.",
+  "ex": "Anyone with a modicum of common sense could have foreseen the outcome.",
+  "exJa": "わずかでも常識のある人なら、その結果を予見できただろう。"
+ },
+ {
+  "en": "mollify",
+  "pos": "動詞",
+  "ja": "機嫌を直させる、和らげる",
+  "def": "To mollify someone is to make them calmer or less upset.",
+  "ex": "The airline tried to mollify stranded passengers with free meals and hotel rooms.",
+  "exJa": "航空会社は、足止めされた乗客の機嫌を取ろうと無料の食事とホテルを用意した。"
+ },
+ {
+  "en": "morass",
+  "pos": "名詞",
+  "ja": "泥沼、窮地",
+  "def": "A morass is a complicated and confusing situation that is hard to escape.",
+  "ex": "The country sank deeper into a morass of debt and political paralysis.",
+  "exJa": "その国は借金と政治の停滞という泥沼にさらに深くはまり込んだ。"
+ },
+ {
+  "en": "munificent",
+  "pos": "形容詞",
+  "ja": "気前のよい、物惜しみしない",
+  "def": "A munificent person gives very generously.",
+  "ex": "Thanks to a munificent donation from an anonymous benefactor, the museum was able to expand.",
+  "exJa": "匿名の支援者からの気前のよい寄付のおかげで、その博物館は拡張することができた。"
+ },
+ {
+  "en": "myopic",
+  "pos": "形容詞",
+  "ja": "近視眼的な、先見の明のない",
+  "def": "A myopic view focuses only on the present and ignores the future.",
+  "ex": "Cutting research funding to save money now would be a myopic decision.",
+  "exJa": "今お金を節約するために研究費を削るのは、近視眼的な決定だろう。"
+ },
+ {
+  "en": "nadir",
+  "pos": "名詞",
+  "ja": "どん底、最低点",
+  "def": "The nadir is the lowest or worst point of something.",
+  "ex": "Relations between the two countries reached their nadir when both ambassadors were expelled.",
+  "exJa": "両国の関係は、双方の大使が追放されたときにどん底に達した。"
+ },
+ {
+  "en": "nebulous",
+  "pos": "形容詞",
+  "ja": "漠然とした、ぼんやりした",
+  "def": "Something nebulous is vague and unclear.",
+  "ex": "The plan's goals remain nebulous, which makes its success impossible to measure.",
+  "exJa": "その計画の目標は漠然としたままであり、成否を測ることは不可能だ。"
+ },
+ {
+  "en": "nefarious",
+  "pos": "形容詞",
+  "ja": "邪悪な、不正な",
+  "def": "Nefarious activities are wicked and usually criminal.",
+  "ex": "The hackers used the stolen data for nefarious purposes, including blackmail.",
+  "exJa": "ハッカーたちは盗んだデータを恐喝など不正な目的に使った。"
+ },
+ {
+  "en": "nepotism",
+  "pos": "名詞",
+  "ja": "縁故主義、身内びいき",
+  "def": "Nepotism is giving jobs or favors to relatives and friends.",
+  "ex": "Accusations of nepotism followed the appointment of the president's son to a cabinet post.",
+  "exJa": "大統領の息子が閣僚に任命されたことで、縁故主義だとの非難が相次いだ。"
+ },
+ {
+  "en": "nonchalant",
+  "pos": "形容詞",
+  "ja": "無頓着な、平然とした",
+  "def": "A nonchalant person seems calm and not worried.",
+  "ex": "She remained surprisingly nonchalant, as if losing a million dollars were an everyday occurrence.",
+  "exJa": "彼女は、100万ドルを失うことなど日常茶飯事であるかのように、驚くほど平然としていた。"
+ },
+ {
+  "en": "nullify",
+  "pos": "動詞",
+  "ja": "無効にする、帳消しにする",
+  "def": "To nullify something is to make it legally invalid or without effect.",
+  "ex": "The court nullified the election results, citing widespread fraud.",
+  "exJa": "裁判所は広範な不正を理由に、選挙結果を無効とした。"
+ },
+ {
+  "en": "obdurate",
+  "pos": "形容詞",
+  "ja": "頑固な、強情な",
+  "def": "An obdurate person refuses to change their mind.",
+  "ex": "No amount of pleading could move the obdurate official.",
+  "exJa": "どれほど懇願しても、その頑固な役人の心を動かすことはできなかった。"
+ },
+ {
+  "en": "oblique",
+  "pos": "形容詞",
+  "ja": "遠回しの、斜めの",
+  "def": "An oblique remark is indirect rather than clear and direct.",
+  "ex": "In an oblique reference to his rival, the minister spoke of leaders who forget their promises.",
+  "exJa": "大臣は、約束を忘れる指導者について語ることで、遠回しにライバルに言及した。"
+ },
+ {
+  "en": "obsequious",
+  "pos": "形容詞",
+  "ja": "こびへつらう、卑屈な",
+  "def": "An obsequious person is too eager to please or obey others.",
+  "ex": "The waiter's obsequious manner made the guests more uncomfortable than flattered.",
+  "exJa": "ウェイターのこびへつらう態度は、客を喜ばせるよりむしろ居心地悪くさせた。"
+ },
+ {
+  "en": "obsolescent",
+  "pos": "形容詞",
+  "ja": "廃れかけた、旧式になりつつある",
+  "def": "Something obsolescent is becoming out of date.",
+  "ex": "Much of the factory's equipment, already obsolescent, will have to be replaced within five years.",
+  "exJa": "工場の設備の多くはすでに旧式になりつつあり、5年以内に交換しなければならないだろう。"
+ },
+ {
+  "en": "obviate",
+  "pos": "動詞",
+  "ja": "不要にする、未然に防ぐ",
+  "def": "To obviate something is to remove the need for it.",
+  "ex": "The new software obviates the need for manual data entry.",
+  "exJa": "その新しいソフトウェアによって、手作業でのデータ入力が不要になる。"
+ },
+ {
+  "en": "officious",
+  "pos": "形容詞",
+  "ja": "おせっかいな、出しゃばりな",
+  "def": "An officious person uses their authority too eagerly and interferes.",
+  "ex": "An officious clerk refused to process the form because the ink was the wrong color.",
+  "exJa": "おせっかいな事務員は、インクの色が違うという理由で書類の処理を拒んだ。"
+ },
+ {
+  "en": "oligarchy",
+  "pos": "名詞",
+  "ja": "寡頭政治、少数独裁",
+  "def": "An oligarchy is a system in which a small group holds all power.",
+  "ex": "What was meant to be a democracy has gradually become an oligarchy run by a few wealthy families.",
+  "exJa": "民主国家となるはずだったものが、次第に少数の富裕な一族が支配する寡頭政治になった。"
+ },
+ {
+  "en": "onerous",
+  "pos": "形容詞",
+  "ja": "負担の大きい、厄介な",
+  "def": "An onerous task is difficult and needs a lot of effort.",
+  "ex": "Small businesses complain that the new reporting requirements are unduly onerous.",
+  "exJa": "中小企業は、新たな報告義務が過度に負担が大きいと不満を述べている。"
+ },
+ {
+  "en": "opprobrium",
+  "pos": "名詞",
+  "ja": "非難、汚名",
+  "def": "Opprobrium is severe public criticism or disgrace.",
+  "ex": "The decision to cut aid drew international opprobrium.",
+  "exJa": "援助を削減するという決定は、国際的な非難を浴びた。"
+ },
+ {
+  "en": "opulent",
+  "pos": "形容詞",
+  "ja": "豪華な、裕福な",
+  "def": "Something opulent is rich and luxurious.",
+  "ex": "The opulent palace stood in stark contrast to the poverty of the surrounding villages.",
+  "exJa": "豪華な宮殿は、周囲の村々の貧しさと際立った対照をなしていた。"
+ },
+ {
+  "en": "ostracize",
+  "pos": "動詞",
+  "ja": "のけ者にする、追放する",
+  "def": "To ostracize someone is to exclude them from a group.",
+  "ex": "Ostracized by his colleagues for reporting the fraud, the whistleblower eventually resigned.",
+  "exJa": "不正を通報したことで同僚からのけ者にされた内部告発者は、結局辞職した。"
+ },
+ {
+  "en": "palliate",
+  "pos": "動詞",
+  "ja": "一時的に和らげる、言い繕う",
+  "def": "To palliate pain is to reduce it without curing the cause.",
+  "ex": "The drug can palliate the symptoms, but it cannot cure the disease itself.",
+  "exJa": "その薬は症状を和らげることはできるが、病気そのものを治すことはできない。"
+ },
+ {
+  "en": "palpable",
+  "pos": "形容詞",
+  "ja": "明白な、手で触れられるほどの",
+  "def": "Something palpable is so strong it can almost be touched.",
+  "ex": "As the verdict was announced, the tension in the room was palpable.",
+  "exJa": "評決が発表されると、部屋の緊張はひしひしと感じられるほどだった。"
+ },
+ {
+  "en": "paltry",
+  "pos": "形容詞",
+  "ja": "わずかな、取るに足らない",
+  "def": "A paltry amount is so small that it is almost worthless.",
+  "ex": "Workers were offered a paltry raise that barely kept pace with inflation.",
+  "exJa": "労働者に提示されたのは、インフレにかろうじて追いつく程度のわずかな賃上げだった。"
+ },
+ {
+  "en": "pander",
+  "pos": "動詞",
+  "ja": "迎合する、つけ込む",
+  "def": "To pander is to give people what they want, even if it is wrong.",
+  "ex": "Rather than pander to voters' prejudices, she chose to challenge them openly.",
+  "exJa": "有権者の偏見に迎合するのではなく、彼女は公然とそれに異を唱えることを選んだ。"
+ },
+ {
+  "en": "paragon",
+  "pos": "名詞",
+  "ja": "模範、手本",
+  "def": "A paragon is a perfect example of a particular quality.",
+  "ex": "Once hailed as a paragon of virtue, the bishop was later exposed as a fraud.",
+  "exJa": "かつて美徳の鑑と称えられた司教は、後に詐欺師であることが暴かれた。"
+ },
+ {
+  "en": "pariah",
+  "pos": "名詞",
+  "ja": "のけ者、嫌われ者",
+  "def": "A pariah is someone rejected and avoided by others.",
+  "ex": "After the invasion, the country became an international pariah, isolated from global markets.",
+  "exJa": "侵攻の後、その国は国際社会ののけ者となり、世界市場から孤立した。"
+ },
+ {
+  "en": "parsimonious",
+  "pos": "形容詞",
+  "ja": "けちな、極度に倹約する",
+  "def": "A parsimonious person is extremely unwilling to spend money.",
+  "ex": "So parsimonious was the old banker that he reused envelopes until they fell apart.",
+  "exJa": "その老銀行家はあまりにけちで、封筒がぼろぼろになるまで使い回した。"
+ },
+ {
+  "en": "paucity",
+  "pos": "名詞",
+  "ja": "乏しさ、少なさ",
+  "def": "A paucity of something is a very small amount of it.",
+  "ex": "The paucity of evidence made it impossible to bring charges.",
+  "exJa": "証拠が乏しかったため、起訴することは不可能だった。"
+ },
+ {
+  "en": "pedantic",
+  "pos": "形容詞",
+  "ja": "学者ぶった、細かすぎる",
+  "def": "A pedantic person cares too much about small details or rules.",
+  "ex": "At the risk of sounding pedantic, I must point out that the date in your report is wrong.",
+  "exJa": "細かいことを言うようだが、あなたの報告書の日付は間違っていると指摘せざるを得ない。"
+ },
+ {
+  "en": "pejorative",
+  "pos": "形容詞",
+  "ja": "軽蔑的な、悪い意味の",
+  "def": "A pejorative word expresses disapproval or contempt.",
+  "ex": "Originally neutral, the term has acquired a pejorative meaning over time.",
+  "exJa": "もともと中立的だったその言葉は、時とともに軽蔑的な意味を帯びるようになった。"
+ },
+ {
+  "en": "penchant",
+  "pos": "名詞",
+  "ja": "好み、傾向",
+  "def": "A penchant is a strong liking for something.",
+  "ex": "The novelist has a penchant for unreliable narrators and ambiguous endings.",
+  "exJa": "その小説家は、信頼できない語り手とあいまいな結末を好む傾向がある。"
+ },
+ {
+  "en": "perfidious",
+  "pos": "形容詞",
+  "ja": "不誠実な、裏切りの",
+  "def": "A perfidious person cannot be trusted and betrays others.",
+  "ex": "In the play, the king is undone by a perfidious advisor who secretly serves his enemies.",
+  "exJa": "その劇で王は、密かに敵に仕える裏切り者の側近によって破滅させられる。"
+ },
+ {
+  "en": "perjury",
+  "pos": "名詞",
+  "ja": "偽証、偽証罪",
+  "def": "Perjury is the crime of lying in court after promising to tell the truth.",
+  "ex": "Had the witness known the penalty for perjury, she might have answered more carefully.",
+  "exJa": "もし証人が偽証罪の罰則を知っていたら、もっと慎重に答えていたかもしれない。"
+ },
+ {
+  "en": "perpetrate",
+  "pos": "動詞",
+  "ja": "犯す、実行する",
+  "def": "To perpetrate a crime is to commit it.",
+  "ex": "Those who perpetrated the attack have yet to be identified.",
+  "exJa": "その攻撃を実行した者たちは、まだ特定されていない。"
+ },
+ {
+  "en": "perspicacious",
+  "pos": "形容詞",
+  "ja": "洞察力のある、鋭い",
+  "def": "A perspicacious person notices and understands things quickly.",
+  "ex": "A perspicacious observer of human nature, the author captures the hidden motives of her characters.",
+  "exJa": "人間性を鋭く観察するその作家は、登場人物の隠れた動機をとらえている。"
+ },
+ {
+  "en": "petulant",
+  "pos": "形容詞",
+  "ja": "すねた、だだをこねる",
+  "def": "A petulant person behaves like a sulky, bad-tempered child.",
+  "ex": "His petulant refusal to shake his opponent's hand was criticized by fans.",
+  "exJa": "対戦相手との握手をすねて拒んだ彼の態度は、ファンから批判された。"
+ },
+ {
+  "en": "phlegmatic",
+  "pos": "形容詞",
+  "ja": "冷静な、動じない",
+  "def": "A phlegmatic person stays calm and is not easily excited.",
+  "ex": "Even when the engine failed, the phlegmatic pilot calmly reassured his passengers.",
+  "exJa": "エンジンが故障したときでさえ、動じないパイロットは落ち着いて乗客を安心させた。"
+ },
+ {
+  "en": "pithy",
+  "pos": "形容詞",
+  "ja": "簡潔で要を得た、含蓄のある",
+  "def": "A pithy remark is short but full of meaning.",
+  "ex": "Her speeches, pithy and memorable, were quoted in newspapers across the country.",
+  "exJa": "簡潔で記憶に残る彼女の演説は、全国の新聞で引用された。"
+ },
+ {
+  "en": "platitude",
+  "pos": "名詞",
+  "ja": "陳腐な決まり文句、きれいごと",
+  "def": "A platitude is a statement used so often it has lost its meaning.",
+  "ex": "Instead of concrete plans, the candidate offered nothing but platitudes about hope and change.",
+  "exJa": "その候補者は具体的な計画の代わりに、希望と変化についての決まり文句しか示さなかった。"
+ },
+ {
+  "en": "plethora",
+  "pos": "名詞",
+  "ja": "過多、おびただしい数",
+  "def": "A plethora is an amount that is much more than needed.",
+  "ex": "Faced with a plethora of options, many consumers end up choosing nothing at all.",
+  "exJa": "おびただしい選択肢を前にして、多くの消費者は結局何も選ばないことになる。"
+ },
+ {
+  "en": "poignant",
+  "pos": "形容詞",
+  "ja": "痛切な、胸を打つ",
+  "def": "Something poignant causes a strong feeling of sadness.",
+  "ex": "Among the most poignant exhibits are letters written by soldiers who never came home.",
+  "exJa": "最も胸を打つ展示品の中には、帰還できなかった兵士たちが書いた手紙がある。"
+ },
+ {
+  "en": "predilection",
+  "pos": "名詞",
+  "ja": "偏愛、特別な好み",
+  "def": "A predilection is a strong preference for something.",
+  "ex": "The emperor's predilection for lavish banquets drained the royal treasury.",
+  "exJa": "皇帝のぜいたくな宴会好きが、王室の財源を枯渇させた。"
+ },
+ {
+  "en": "promulgate",
+  "pos": "動詞",
+  "ja": "公布する、広める",
+  "def": "To promulgate a law or idea is to announce it officially or spread it.",
+  "ex": "The new constitution was promulgated amid widespread celebration.",
+  "exJa": "新憲法は広範な祝賀ムードの中で公布された。"
+ },
+ {
+  "en": "propitious",
+  "pos": "形容詞",
+  "ja": "好都合な、幸先のよい",
+  "def": "Propitious conditions are favorable and likely to lead to success.",
+  "ex": "With interest rates at historic lows, the time seemed propitious for expansion.",
+  "exJa": "金利が歴史的な低水準にあったので、事業拡大に好都合な時期に思われた。"
+ },
+ {
+  "en": "provenance",
+  "pos": "名詞",
+  "ja": "出所、来歴",
+  "def": "The provenance of something is its place of origin or history of ownership.",
+  "ex": "Doubts about the painting's provenance led the auction house to withdraw it from sale.",
+  "exJa": "その絵画の来歴に疑問が生じたため、競売会社は出品を取り下げた。"
+ },
+ {
+  "en": "clamp down on",
+  "pos": "熟語",
+  "ja": "厳しく取り締まる、締め付ける",
+  "def": "To clamp down on something is to act strongly to stop it.",
+  "ex": "The authorities have vowed to clamp down on illegal gambling.",
+  "exJa": "当局は違法賭博を厳しく取り締まると誓った。"
+ },
+ {
+  "en": "eke out",
+  "pos": "熟語",
+  "ja": "やりくりする、何とか稼ぐ",
+  "def": "To eke out a living is to earn just enough to survive.",
+  "ex": "Driven from their land, the families eked out a living by selling vegetables at the roadside.",
+  "exJa": "土地を追われた家族たちは、道端で野菜を売って何とか生計を立てた。"
+ },
+ {
+  "en": "ferret out",
+  "pos": "熟語",
+  "ja": "探り出す、突き止める",
+  "def": "To ferret out something is to discover it by searching carefully.",
+  "ex": "It took a team of auditors months to ferret out the hidden losses.",
+  "exJa": "監査チームが隠された損失を突き止めるのに何か月もかかった。"
+ },
+ {
+  "en": "fizzle out",
+  "pos": "熟語",
+  "ja": "立ち消えになる、尻すぼみになる",
+  "def": "To fizzle out is to end weakly after a promising start.",
+  "ex": "Lacking clear leadership, the protest movement soon fizzled out.",
+  "exJa": "明確な指導者を欠いたその抗議運動は、すぐに尻すぼみになった。"
+ },
+ {
+  "en": "fritter away",
+  "pos": "熟語",
+  "ja": "浪費する、無駄遣いする",
+  "def": "To fritter away money or time is to waste it on small things.",
+  "ex": "He frittered away his inheritance on gambling and expensive cars.",
+  "exJa": "彼は遺産をギャンブルと高級車に浪費した。"
+ },
+ {
+  "en": "hammer out",
+  "pos": "熟語",
+  "ja": "苦心してまとめる、打ち出す",
+  "def": "To hammer out an agreement is to reach it after long discussion.",
+  "ex": "Negotiators worked through the night to hammer out a ceasefire agreement.",
+  "exJa": "交渉担当者たちは徹夜で停戦合意をまとめ上げた。"
+ },
+ {
+  "en": "categorically",
+  "pos": "副詞",
+  "ja": "断固として、きっぱりと",
+  "def": "To say something categorically is to say it clearly and without doubt.",
+  "ex": "The minister categorically denied having received any payments from the company.",
+  "exJa": "大臣は、その会社から金銭を受け取ったことをきっぱりと否定した。"
+ },
+ {
+  "en": "begrudgingly",
+  "pos": "副詞",
+  "ja": "しぶしぶ、いやいやながら",
+  "def": "To do something begrudgingly is to do it unwillingly.",
+  "ex": "Even his fiercest critics begrudgingly admitted that the plan had worked.",
+  "exJa": "最も激しく批判していた人々でさえ、その計画がうまくいったことをしぶしぶ認めた。"
+ },
+ {
+  "en": "posthumously",
+  "pos": "副詞",
+  "ja": "死後に、没後に",
+  "def": "Something done posthumously happens after a person has died.",
+  "ex": "Published posthumously, her diaries revealed a side of her that no one had known.",
+  "exJa": "死後に出版された彼女の日記は、誰も知らなかった彼女の一面を明らかにした。"
+ },
+ {
+  "en": "prodigious",
+  "pos": "形容詞",
+  "ja": "途方もない、驚異的な",
+  "def": "Something prodigious is remarkably large or impressive.",
+  "ex": "A writer of prodigious energy, he published more than a hundred novels.",
+  "exJa": "途方もない精力を持つ作家だった彼は、100冊以上の小説を出版した。"
+ },
+ {
+  "en": "profligate",
+  "pos": "形容詞",
+  "ja": "浪費的な、放蕩な",
+  "def": "A profligate person spends money or resources wastefully.",
+  "ex": "Decades of profligate spending have left the city with debts it can never repay.",
+  "exJa": "何十年にもわたる浪費的な支出によって、市は決して返済できない借金を抱えた。"
+ },
+ {
+  "en": "prosaic",
+  "pos": "形容詞",
+  "ja": "平凡な、散文的な",
+  "def": "Something prosaic is ordinary and lacks imagination or excitement.",
+  "ex": "The truth behind the legend turned out to be far more prosaic than anyone had imagined.",
+  "exJa": "その伝説の裏にある真実は、誰が想像したよりもはるかに平凡なものだった。"
+ },
+ {
+  "en": "pugnacious",
+  "pos": "形容詞",
+  "ja": "けんかっ早い、攻撃的な",
+  "def": "A pugnacious person is eager to argue or fight.",
+  "ex": "Known for his pugnacious style, the interviewer rarely let politicians finish a sentence.",
+  "exJa": "攻撃的なスタイルで知られるその聞き手は、政治家に最後まで話させることはめったになかった。"
+ },
+ {
+  "en": "punitive",
+  "pos": "形容詞",
+  "ja": "懲罰的な、過酷な",
+  "def": "A punitive action is intended to punish.",
+  "ex": "The court awarded punitive damages, hoping to deter other companies from similar conduct.",
+  "exJa": "裁判所は、他社が同様の行為をしないよう抑止するため、懲罰的損害賠償を命じた。"
+ },
+ {
+  "en": "pusillanimous",
+  "pos": "形容詞",
+  "ja": "臆病な、意気地のない",
+  "def": "A pusillanimous person lacks courage.",
+  "ex": "Critics called the government's response pusillanimous, arguing that it had failed to stand up to aggression.",
+  "exJa": "批評家たちは、政府の対応は侵略に立ち向かえなかった臆病なものだと評した。"
+ },
+ {
+  "en": "quagmire",
+  "pos": "名詞",
+  "ja": "抜け出せない苦境、ぬかるみ",
+  "def": "A quagmire is a difficult situation from which escape is hard.",
+  "ex": "What was supposed to be a brief intervention turned into a military quagmire lasting a decade.",
+  "exJa": "短期間の介入のはずだったものが、10年続く軍事的な泥沼と化した。"
+ },
+ {
+  "en": "quandary",
+  "pos": "名詞",
+  "ja": "困惑、板挟み",
+  "def": "A quandary is a state of uncertainty about what to do.",
+  "ex": "Offered two attractive jobs at once, she found herself in a quandary.",
+  "exJa": "魅力的な仕事を同時に二つ提示され、彼女はどちらにすべきか困ってしまった。"
+ },
+ {
+  "en": "querulous",
+  "pos": "形容詞",
+  "ja": "不平がましい、愚痴っぽい",
+  "def": "A querulous person complains in an annoyed, whining way.",
+  "ex": "The querulous tone of his letters suggested a man deeply dissatisfied with his life.",
+  "exJa": "彼の手紙の愚痴っぽい口調は、人生に深く不満を抱く男の姿をうかがわせた。"
+ },
+ {
+  "en": "rancor",
+  "pos": "名詞",
+  "ja": "恨み、憎しみ",
+  "def": "Rancor is bitter and long-lasting resentment.",
+  "ex": "Years after the strike, the rancor between workers and management had still not faded.",
+  "exJa": "ストライキから何年たっても、労働者と経営陣の間の恨みはまだ消えていなかった。"
+ },
+ {
+  "en": "rapacious",
+  "pos": "形容詞",
+  "ja": "強欲な、略奪的な",
+  "def": "A rapacious person is greedy and takes things by force.",
+  "ex": "Rapacious landlords, taking advantage of the housing shortage, raised rents by forty percent.",
+  "exJa": "強欲な家主たちは住宅不足につけ込み、家賃を4割引き上げた。"
+ },
+ {
+  "en": "rebuke",
+  "pos": "動詞",
+  "ja": "叱責する、非難する",
+  "def": "To rebuke someone is to speak to them sharply because of their behavior.",
+  "ex": "The ambassador was publicly rebuked for remarks that offended the host government.",
+  "exJa": "大使は、受け入れ国政府の気分を害した発言について公然と叱責された。"
+ },
+ {
+  "en": "recant",
+  "pos": "動詞",
+  "ja": "撤回する、自説を翻す",
+  "def": "To recant is to say publicly that you no longer hold a belief.",
+  "ex": "Threatened with imprisonment, the scholar refused to recant his views.",
+  "exJa": "投獄すると脅されても、その学者は自説を撤回することを拒んだ。"
+ },
+ {
+  "en": "recidivism",
+  "pos": "名詞",
+  "ja": "再犯、常習的犯行",
+  "def": "Recidivism is the tendency of criminals to commit crimes again.",
+  "ex": "Education programs in prisons have been shown to reduce recidivism significantly.",
+  "exJa": "刑務所での教育プログラムは、再犯を大幅に減らすことが示されている。"
+ },
+ {
+  "en": "recluse",
+  "pos": "名詞",
+  "ja": "隠遁者、世捨て人",
+  "def": "A recluse lives alone and avoids other people.",
+  "ex": "Once a celebrated actress, she spent her final years as a recluse in the mountains.",
+  "exJa": "かつて称賛された女優だった彼女は、晩年を山中で隠遁者として過ごした。"
+ },
+ {
+  "en": "recondite",
+  "pos": "形容詞",
+  "ja": "深遠な、一般に知られていない",
+  "def": "Recondite subjects are little known and difficult to understand.",
+  "ex": "His lectures, full of recondite references to ancient texts, baffled most of his students.",
+  "exJa": "古代の文献への深遠な言及に満ちた彼の講義は、大半の学生を困惑させた。"
+ },
+ {
+  "en": "remission",
+  "pos": "名詞",
+  "ja": "寛解、軽減",
+  "def": "Remission is a period when a serious illness becomes less severe.",
+  "ex": "After two years of treatment, her cancer is now in remission.",
+  "exJa": "2年間の治療の後、彼女のがんは今は寛解している。"
+ },
+ {
+  "en": "reprehensible",
+  "pos": "形容詞",
+  "ja": "非難されるべき、不届きな",
+  "def": "Reprehensible behavior is very bad and deserves strong criticism.",
+  "ex": "Exploiting the grief of victims' families for political gain is morally reprehensible.",
+  "exJa": "政治的な利益のために被害者家族の悲しみを利用することは、道徳的に非難されるべきだ。"
+ },
+ {
+  "en": "repudiate",
+  "pos": "動詞",
+  "ja": "否認する、拒絶する",
+  "def": "To repudiate something is to refuse to accept or support it.",
+  "ex": "The party leader repudiated the extremist views expressed by one of its candidates.",
+  "exJa": "党首は、自党の候補者の一人が表明した過激な見解をはっきり拒絶した。"
+ },
+ {
+  "en": "respite",
+  "pos": "名詞",
+  "ja": "一時的な休息、猶予",
+  "def": "A respite is a short break from something difficult or unpleasant.",
+  "ex": "The rain brought a brief respite from the heat wave that had gripped the region.",
+  "exJa": "雨は、その地域を襲っていた熱波からつかの間の休息をもたらした。"
+ },
+ {
+  "en": "reticent",
+  "pos": "形容詞",
+  "ja": "口の重い、控えめな",
+  "def": "A reticent person does not readily share feelings or information.",
+  "ex": "Usually reticent about her private life, the actress spoke openly about her illness.",
+  "exJa": "普段は私生活について口の重いその女優が、自分の病気について率直に語った。"
+ },
+ {
+  "en": "retribution",
+  "pos": "名詞",
+  "ja": "報復、天罰",
+  "def": "Retribution is punishment given to someone for a wrong they did.",
+  "ex": "Fearing retribution, many witnesses refused to testify against the gang.",
+  "exJa": "報復を恐れて、多くの証人がその暴力団に不利な証言をすることを拒んだ。"
+ },
+ {
+  "en": "sacrosanct",
+  "pos": "形容詞",
+  "ja": "神聖な、侵してはならない",
+  "def": "Something sacrosanct is too important to be changed or criticized.",
+  "ex": "For decades, pensions were considered sacrosanct, but the budget crisis has changed that.",
+  "exJa": "何十年もの間、年金は聖域と見なされてきたが、予算危機がそれを変えた。"
+ },
+ {
+  "en": "sagacious",
+  "pos": "形容詞",
+  "ja": "賢明な、聡明な",
+  "def": "A sagacious person shows wisdom and good judgment.",
+  "ex": "The sagacious old judge could tell within minutes whether a witness was lying.",
+  "exJa": "その賢明な老判事は、証人が嘘をついているかどうかを数分で見抜くことができた。"
+ },
+ {
+  "en": "salient",
+  "pos": "形容詞",
+  "ja": "顕著な、重要な",
+  "def": "The salient points are the most important or noticeable ones.",
+  "ex": "The report summarizes the salient features of the proposed tax reform.",
+  "exJa": "その報告書は、提案された税制改革の主要な特徴をまとめている。"
+ },
+ {
+  "en": "sanctimonious",
+  "pos": "形容詞",
+  "ja": "聖人ぶった、偽善的な",
+  "def": "A sanctimonious person acts as if morally better than others.",
+  "ex": "Voters grew tired of the senator's sanctimonious lectures on family values.",
+  "exJa": "有権者は、家族の価値観についての上院議員の聖人ぶった説教にうんざりした。"
+ },
+ {
+  "en": "sardonic",
+  "pos": "形容詞",
+  "ja": "冷笑的な、皮肉な",
+  "def": "A sardonic remark is mocking in a cold, scornful way.",
+  "ex": "He greeted the news of his promotion with a sardonic smile, well aware that it came too late.",
+  "exJa": "彼は昇進の知らせを、遅すぎることを十分承知した上で冷笑的な笑みで迎えた。"
+ },
+ {
+  "en": "scathing",
+  "pos": "形容詞",
+  "ja": "痛烈な、容赦ない",
+  "def": "Scathing criticism is extremely harsh.",
+  "ex": "In a scathing editorial, the newspaper accused the mayor of betraying the city.",
+  "exJa": "その新聞は痛烈な社説で、市長が市を裏切ったと非難した。"
+ },
+ {
+  "en": "schism",
+  "pos": "名詞",
+  "ja": "分裂、分派",
+  "def": "A schism is a split within a group because of disagreement.",
+  "ex": "The debate over the treaty created a schism within the ruling party that never fully healed.",
+  "exJa": "条約をめぐる論争は与党内に分裂を生み、それは完全には修復されなかった。"
+ },
+ {
+  "en": "scourge",
+  "pos": "名詞",
+  "ja": "災難、大きな苦しみのもと",
+  "def": "A scourge is something that causes great suffering to many people.",
+  "ex": "Malaria, long the scourge of tropical regions, may soon be brought under control.",
+  "exJa": "長く熱帯地域を苦しめてきたマラリアは、まもなく制圧されるかもしれない。"
+ },
+ {
+  "en": "scrupulous",
+  "pos": "形容詞",
+  "ja": "きわめて誠実な、綿密な",
+  "def": "A scrupulous person is very careful to be honest and correct.",
+  "ex": "Scrupulous in her accounting, she could explain every cent the charity had spent.",
+  "exJa": "会計に几帳面な彼女は、慈善団体が使った1セント単位まで説明することができた。"
+ },
+ {
+  "en": "scurrilous",
+  "pos": "形容詞",
+  "ja": "口汚い、中傷的な",
+  "def": "Scurrilous remarks are rude and damage someone's reputation unfairly.",
+  "ex": "The pamphlet, full of scurrilous attacks on the bishop, was distributed anonymously.",
+  "exJa": "司教への口汚い中傷に満ちたそのパンフレットは、匿名で配布された。"
+ },
+ {
+  "en": "sinecure",
+  "pos": "名詞",
+  "ja": "閑職、名ばかりの職",
+  "def": "A sinecure is a paid position that requires little or no work.",
+  "ex": "Rewarded for his loyalty with a sinecure, the former aide rarely appeared at the office.",
+  "exJa": "忠誠の褒美として閑職を与えられた元側近は、めったに職場に姿を見せなかった。"
+ },
+ {
+  "en": "sordid",
+  "pos": "形容詞",
+  "ja": "卑しい、汚らしい",
+  "def": "Something sordid is immoral, dishonest, or dirty.",
+  "ex": "The trial exposed the sordid details of a scheme to bribe public officials.",
+  "exJa": "その裁判は、公務員に賄賂を贈る計画の卑劣な詳細を明らかにした。"
+ },
+ {
+  "en": "specious",
+  "pos": "形容詞",
+  "ja": "もっともらしい、まことしやかな",
+  "def": "A specious argument seems correct but is actually false.",
+  "ex": "The lawyer's specious reasoning, however clever, failed to convince the jury.",
+  "exJa": "弁護士のまことしやかな論法は、どれほど巧妙でも陪審員を納得させられなかった。"
+ },
+ {
+  "en": "spurious",
+  "pos": "形容詞",
+  "ja": "偽の、根拠のない",
+  "def": "Something spurious is false or based on false reasoning.",
+  "ex": "The study drew spurious conclusions from a sample of only twelve people.",
+  "exJa": "その研究は、わずか12人のサンプルから根拠のない結論を導き出した。"
+ },
+ {
+  "en": "squalor",
+  "pos": "名詞",
+  "ja": "不潔さ、悲惨な状態",
+  "def": "Squalor is the state of being extremely dirty and unpleasant.",
+  "ex": "Thousands of migrant workers live in squalor on the edge of the city.",
+  "exJa": "何千人もの出稼ぎ労働者が、都市の外れで不潔で悲惨な環境に暮らしている。"
+ },
+ {
+  "en": "stalemate",
+  "pos": "名詞",
+  "ja": "膠着状態、手詰まり",
+  "def": "A stalemate is a situation in which neither side can win.",
+  "ex": "The war settled into a bloody stalemate, with neither army able to advance.",
+  "exJa": "戦争は血みどろの膠着状態に陥り、どちらの軍も前進できなかった。"
+ },
+ {
+  "en": "strident",
+  "pos": "形容詞",
+  "ja": "耳障りな、強硬な",
+  "def": "Strident means loud and harsh, or expressing opinions very forcefully.",
+  "ex": "Strident voices on both sides have made reasonable debate almost impossible.",
+  "exJa": "双方の強硬な声のせいで、理性的な議論はほとんど不可能になっている。"
+ },
+ {
+  "en": "stymie",
+  "pos": "動詞",
+  "ja": "妨げる、行き詰まらせる",
+  "def": "To stymie someone is to prevent them from making progress.",
+  "ex": "The investigation was stymied by a lack of cooperation from local officials.",
+  "exJa": "捜査は地元当局の協力不足によって行き詰まった。"
+ },
+ {
+  "en": "subjugate",
+  "pos": "動詞",
+  "ja": "征服する、服従させる",
+  "def": "To subjugate people is to bring them under complete control.",
+  "ex": "For centuries the empire subjugated neighboring peoples, imposing its language and religion.",
+  "exJa": "何世紀にもわたり、その帝国は近隣の民族を服従させ、自らの言語と宗教を押し付けた。"
+ },
+ {
+  "en": "subterfuge",
+  "pos": "名詞",
+  "ja": "計略、言い逃れ",
+  "def": "Subterfuge is a trick or secret plan used to deceive people.",
+  "ex": "Unable to win openly, the rebels resorted to subterfuge to infiltrate the capital.",
+  "exJa": "公然と勝つことができず、反乱軍は首都に潜入するため計略に頼った。"
+ },
+ {
+  "en": "subvert",
+  "pos": "動詞",
+  "ja": "転覆させる、覆す",
+  "def": "To subvert something is to try to weaken or destroy it secretly.",
+  "ex": "The journalists were accused of attempting to subvert the state.",
+  "exJa": "その記者たちは国家の転覆を図ったとして告発された。"
+ },
+ {
+  "en": "supercilious",
+  "pos": "形容詞",
+  "ja": "人を見下した、尊大な",
+  "def": "A supercilious person behaves as if others are not worth their attention.",
+  "ex": "The supercilious waiter looked down his nose at anyone who ordered the cheapest wine.",
+  "exJa": "人を見下したウェイターは、最も安いワインを注文する客を誰であれ軽蔑の目で見た。"
+ },
+ {
+  "en": "superfluous",
+  "pos": "形容詞",
+  "ja": "余分な、不必要な",
+  "def": "Something superfluous is more than is needed.",
+  "ex": "Every superfluous word was cut, leaving a report of remarkable clarity.",
+  "exJa": "余分な言葉はすべて削られ、驚くほど明快な報告書が残った。"
+ },
+ {
+  "en": "supplant",
+  "pos": "動詞",
+  "ja": "取って代わる、押しのける",
+  "def": "To supplant something is to replace it.",
+  "ex": "Streaming services have largely supplanted traditional television among younger viewers.",
+  "exJa": "若い視聴者の間では、動画配信サービスが従来のテレビにほぼ取って代わった。"
+ },
+ {
+  "en": "sycophant",
+  "pos": "名詞",
+  "ja": "おべっか使い、ごますり",
+  "def": "A sycophant praises powerful people to gain advantage.",
+  "ex": "Surrounded by sycophants, the leader never heard the truth about his failing policies.",
+  "exJa": "おべっか使いに囲まれたその指導者は、自分の失敗している政策について真実を聞くことがなかった。"
+ },
+ {
+  "en": "tacit",
+  "pos": "形容詞",
+  "ja": "暗黙の、無言の",
+  "def": "Tacit agreement is understood without being stated.",
+  "ex": "There was a tacit understanding that the subject of money would never be raised.",
+  "exJa": "お金の話は決して持ち出さないという暗黙の了解があった。"
+ },
+ {
+  "en": "taciturn",
+  "pos": "形容詞",
+  "ja": "無口な、寡黙な",
+  "def": "A taciturn person says very little.",
+  "ex": "A taciturn man by nature, my grandfather expressed his love through actions rather than words.",
+  "exJa": "生まれつき寡黙だった祖父は、言葉よりも行動で愛情を示した。"
+ },
+ {
+  "en": "tantamount",
+  "pos": "形容詞",
+  "ja": "等しい、同然の",
+  "def": "If one thing is tantamount to another, it is almost the same.",
+  "ex": "To refuse the invitation would be tantamount to declaring war.",
+  "exJa": "その招待を断ることは、宣戦布告に等しいだろう。"
+ },
+ {
+  "en": "temerity",
+  "pos": "名詞",
+  "ja": "無謀さ、向こう見ず",
+  "def": "Temerity is excessive boldness that seems rude or foolish.",
+  "ex": "Few dared to question the director, but one young intern had the temerity to do so.",
+  "exJa": "監督に意見できる者はほとんどいなかったが、一人の若いインターンが大胆にもそうした。"
+ },
+ {
+  "en": "tenet",
+  "pos": "名詞",
+  "ja": "主義、教義",
+  "def": "A tenet is a principle or belief held by a group.",
+  "ex": "Freedom of the press is a fundamental tenet of any democracy.",
+  "exJa": "報道の自由は、あらゆる民主主義の基本原則である。"
+ },
+ {
+  "en": "terse",
+  "pos": "形容詞",
+  "ja": "そっけない、簡潔すぎる",
+  "def": "A terse reply is brief and sometimes unfriendly.",
+  "ex": "The company issued a terse statement, declining to comment further.",
+  "exJa": "その会社はそっけない声明を出し、それ以上のコメントを控えた。"
+ },
+ {
+  "en": "tirade",
+  "pos": "名詞",
+  "ja": "長々とした非難、怒りの演説",
+  "def": "A tirade is a long, angry speech criticizing someone.",
+  "ex": "The coach launched into a tirade against the referees during the post-match interview.",
+  "exJa": "コーチは試合後のインタビューで、審判に対して長々と怒りをぶちまけた。"
+ },
+ {
+  "en": "torpid",
+  "pos": "形容詞",
+  "ja": "不活発な、無気力な",
+  "def": "Something torpid is slow, inactive, and lacking energy.",
+  "ex": "The economy, torpid for years, has finally shown signs of recovery.",
+  "exJa": "何年も低迷していた経済が、ようやく回復の兆しを見せた。"
+ },
+ {
+  "en": "tortuous",
+  "pos": "形容詞",
+  "ja": "曲がりくねった、回りくどい",
+  "def": "Something tortuous is full of twists, or overly long and complicated.",
+  "ex": "After tortuous negotiations lasting three years, the two sides finally signed the deal.",
+  "exJa": "3年にわたる紆余曲折の交渉の末、両者はついに合意に署名した。"
+ },
+ {
+  "en": "travesty",
+  "pos": "名詞",
+  "ja": "ひどい歪曲、茶番",
+  "def": "A travesty is a ridiculous or shocking version of something.",
+  "ex": "Human rights groups called the trial a travesty of justice.",
+  "exJa": "人権団体はその裁判を正義をゆがめる茶番だと呼んだ。"
+ },
+ {
+  "en": "trenchant",
+  "pos": "形容詞",
+  "ja": "鋭い、痛烈な",
+  "def": "Trenchant criticism is strong, clear, and effective.",
+  "ex": "Her trenchant analysis of the housing market proved remarkably accurate.",
+  "exJa": "住宅市場に関する彼女の鋭い分析は、驚くほど正確だったことがわかった。"
+ },
+ {
+  "en": "trepidation",
+  "pos": "名詞",
+  "ja": "おののき、不安",
+  "def": "Trepidation is a feeling of fear about something that may happen.",
+  "ex": "It was with some trepidation that she opened the letter from the hospital.",
+  "exJa": "彼女はいくらかの不安を抱きながら、病院からの手紙を開けた。"
+ },
+ {
+  "en": "trite",
+  "pos": "形容詞",
+  "ja": "ありふれた、新鮮味のない",
+  "def": "A trite remark has been used so often that it lacks meaning.",
+  "ex": "Though the message may sound trite, it is no less true for that.",
+  "exJa": "そのメッセージはありふれたものに聞こえるかもしれないが、だからといって真実でなくなるわけではない。"
+ },
+ {
+  "en": "truculent",
+  "pos": "形容詞",
+  "ja": "反抗的な、攻撃的な",
+  "def": "A truculent person is quick to argue or fight.",
+  "ex": "The truculent teenager refused to answer any of the officer's questions.",
+  "exJa": "反抗的なその十代の若者は、警官の質問に一切答えようとしなかった。"
+ },
+ {
+  "en": "truncate",
+  "pos": "動詞",
+  "ja": "短縮する、切り詰める",
+  "def": "To truncate something is to make it shorter by cutting part of it.",
+  "ex": "His career, truncated by injury, lasted only four seasons.",
+  "exJa": "けがによって短く断ち切られた彼の選手生活は、わずか4シーズンで終わった。"
+ },
+ {
+  "en": "unctuous",
+  "pos": "形容詞",
+  "ja": "お世辞たらたらの、口先だけの",
+  "def": "An unctuous person is too eager to please in an insincere way.",
+  "ex": "The salesman's unctuous charm did little to hide his desperation to close the deal.",
+  "exJa": "その販売員のおべっかじみた愛想は、契約を取りたい必死さをほとんど隠せていなかった。"
+ },
+ {
+  "en": "untenable",
+  "pos": "形容詞",
+  "ja": "支持できない、維持できない",
+  "def": "An untenable position cannot be defended or continued.",
+  "ex": "Once the emails were leaked, the minister's position became untenable.",
+  "exJa": "メールが流出すると、大臣の立場は維持できなくなった。"
+ },
+ {
+  "en": "upbraid",
+  "pos": "動詞",
+  "ja": "叱りつける、とがめる",
+  "def": "To upbraid someone is to scold them severely.",
+  "ex": "The captain upbraided his crew for their carelessness during the storm.",
+  "exJa": "船長は嵐の間の不注意について乗組員を叱りつけた。"
+ },
+ {
+  "en": "vacillate",
+  "pos": "動詞",
+  "ja": "迷う、ぐらつく",
+  "def": "To vacillate is to keep changing your mind.",
+  "ex": "The longer the government vacillated, the more the crisis deepened.",
+  "exJa": "政府が決断をためらうほど、危機は深まった。"
+ },
+ {
+  "en": "vacuous",
+  "pos": "形容詞",
+  "ja": "空虚な、中身のない",
+  "def": "Something vacuous lacks intelligence, meaning, or purpose.",
+  "ex": "Television, he argued, had become a stream of vacuous entertainment.",
+  "exJa": "テレビは中身のない娯楽を垂れ流すものになったと、彼は論じた。"
+ },
+ {
+  "en": "venal",
+  "pos": "形容詞",
+  "ja": "金で動く、買収されやすい",
+  "def": "A venal person can easily be bribed.",
+  "ex": "Venal officials, paid off by smugglers, allowed tons of goods to cross the border unchecked.",
+  "exJa": "密輸業者に買収された役人たちは、何トンもの物資を検査なしで国境を通過させた。"
+ },
+ {
+  "en": "venerate",
+  "pos": "動詞",
+  "ja": "崇拝する、敬う",
+  "def": "To venerate someone is to respect them deeply.",
+  "ex": "Venerated as a saint in his homeland, he is barely known abroad.",
+  "exJa": "母国では聖人として崇められている彼も、海外ではほとんど知られていない。"
+ },
+ {
+  "en": "veneer",
+  "pos": "名詞",
+  "ja": "うわべ、見せかけ",
+  "def": "A veneer is a pleasant appearance that hides the true nature.",
+  "ex": "Beneath a veneer of politeness lay a deep hostility toward outsiders.",
+  "exJa": "礼儀正しいうわべの下には、よそ者への深い敵意が潜んでいた。"
+ },
+ {
+  "en": "verbose",
+  "pos": "形容詞",
+  "ja": "冗長な、口数の多い",
+  "def": "Verbose writing uses more words than are needed.",
+  "ex": "The original draft, verbose and repetitive, was cut by half before publication.",
+  "exJa": "冗長で繰り返しの多い初稿は、出版前に半分に削られた。"
+ },
+ {
+  "en": "vestige",
+  "pos": "名詞",
+  "ja": "名残、痕跡",
+  "def": "A vestige is a small remaining part of something that once existed.",
+  "ex": "Not a vestige of the ancient city remains above ground today.",
+  "exJa": "今日、その古代都市の名残は地上に何一つ残っていない。"
+ },
+ {
+  "en": "vicissitude",
+  "pos": "名詞",
+  "ja": "移り変わり、浮き沈み",
+  "def": "Vicissitudes are unexpected changes, often for the worse, in life.",
+  "ex": "Having endured the vicissitudes of war and exile, she returned home at last.",
+  "exJa": "戦争と亡命という浮き沈みに耐えた末、彼女はついに故郷へ戻った。"
+ },
+ {
+  "en": "vilify",
+  "pos": "動詞",
+  "ja": "悪者扱いする、誹謗する",
+  "def": "To vilify someone is to describe them as very bad.",
+  "ex": "Vilified by the press, the scientist was later proven to have been right all along.",
+  "exJa": "報道機関に悪者扱いされたその科学者は、後に終始正しかったことが証明された。"
+ },
+ {
+  "en": "virulent",
+  "pos": "形容詞",
+  "ja": "毒性の強い、悪意に満ちた",
+  "def": "Virulent means extremely harmful, or full of hatred.",
+  "ex": "A more virulent strain of the virus has spread rapidly across the region.",
+  "exJa": "より毒性の強いウイルスの変異株が、その地域全体に急速に広がっている。"
+ },
+ {
+  "en": "vitriolic",
+  "pos": "形容詞",
+  "ja": "毒のある、激しい敵意に満ちた",
+  "def": "Vitriolic language is cruel and full of hatred.",
+  "ex": "The campaign grew increasingly vitriolic as election day approached.",
+  "exJa": "投票日が近づくにつれ、選挙戦はますます敵意に満ちたものになった。"
+ },
+ {
+  "en": "vociferous",
+  "pos": "形容詞",
+  "ja": "声高な、やかましい",
+  "def": "A vociferous person expresses opinions loudly and forcefully.",
+  "ex": "Despite vociferous opposition from residents, the airport expansion went ahead.",
+  "exJa": "住民の声高な反対にもかかわらず、空港の拡張は進められた。"
+ },
+ {
+  "en": "voracious",
+  "pos": "形容詞",
+  "ja": "貪欲な、飽くことのない",
+  "def": "A voracious person wants a great amount of something.",
+  "ex": "A voracious reader since childhood, she now owns more than ten thousand books.",
+  "exJa": "子供の頃からの貪欲な読書家である彼女は、今では1万冊以上の本を所有している。"
+ },
+ {
+  "en": "wanton",
+  "pos": "形容詞",
+  "ja": "理不尽な、むやみな",
+  "def": "Wanton actions are cruel or destructive for no good reason.",
+  "ex": "The wanton destruction of historic sites has been condemned as a war crime.",
+  "exJa": "歴史的遺跡の理不尽な破壊は、戦争犯罪として非難されている。"
+ },
+ {
+  "en": "windfall",
+  "pos": "名詞",
+  "ja": "思わぬ収入、たなぼた",
+  "def": "A windfall is an unexpected amount of money.",
+  "ex": "Oil companies, enjoying a windfall from soaring prices, face calls for a special tax.",
+  "exJa": "価格高騰による思わぬ利益を得ている石油会社は、特別税の導入を求める声に直面している。"
+ },
+ {
+  "en": "zenith",
+  "pos": "名詞",
+  "ja": "頂点、絶頂",
+  "def": "The zenith of something is its highest or most successful point.",
+  "ex": "At the zenith of its power, the empire stretched from the sea to the desert.",
+  "exJa": "国力の絶頂期には、その帝国は海から砂漠まで広がっていた。"
+ },
+ {
+  "en": "lash out",
+  "pos": "熟語",
+  "ja": "食ってかかる、殴りかかる",
+  "def": "To lash out is to suddenly attack someone with words or blows.",
+  "ex": "Cornered by reporters, the senator lashed out at what he called a hostile media.",
+  "exJa": "記者たちに追い詰められた上院議員は、彼が敵対的と呼ぶメディアに食ってかかった。"
+ },
+ {
+  "en": "own up to",
+  "pos": "熟語",
+  "ja": "白状する、認める",
+  "def": "To own up to something is to admit you did something wrong.",
+  "ex": "Only after the evidence emerged did the company own up to its mistakes.",
+  "exJa": "証拠が出てきて初めて、その会社は自らの誤りを認めた。"
+ },
+ {
+  "en": "peter out",
+  "pos": "熟語",
+  "ja": "次第に消える、先細りになる",
+  "def": "To peter out is to gradually become smaller or weaker until it ends.",
+  "ex": "The path petered out halfway up the mountain, leaving the climbers to find their own way.",
+  "exJa": "山の中腹で道は次第に消え、登山者たちは自力で道を探すしかなかった。"
+ },
+ {
+  "en": "rake in",
+  "pos": "熟語",
+  "ja": "荒稼ぎする、大量にかき集める",
+  "def": "To rake in money is to earn a lot of it easily.",
+  "ex": "While workers' wages stagnated, executives raked in record bonuses.",
+  "exJa": "労働者の賃金が伸び悩む一方で、経営陣は過去最高のボーナスを荒稼ぎした。"
+ },
+ {
+  "en": "shell out",
+  "pos": "熟語",
+  "ja": "大金を払う、しぶしぶ支払う",
+  "def": "To shell out is to pay a lot of money, often unwillingly.",
+  "ex": "Fans shelled out hundreds of dollars for tickets, only to see the concert cancelled.",
+  "exJa": "ファンはチケットに何百ドルも払ったが、結局コンサートは中止になった。"
+ },
+ {
+  "en": "stamp out",
+  "pos": "熟語",
+  "ja": "撲滅する、踏み消す",
+  "def": "To stamp out something bad is to end it completely.",
+  "ex": "International efforts to stamp out the disease have saved millions of lives.",
+  "exJa": "その病気を撲滅しようとする国際的な取り組みは、何百万人もの命を救ってきた。"
+ },
+ {
+  "en": "water down",
+  "pos": "熟語",
+  "ja": "骨抜きにする、薄める",
+  "def": "To water down a plan is to make it weaker or less effective.",
+  "ex": "The bill, watered down by industry lobbying, did little to curb pollution.",
+  "exJa": "業界のロビー活動で骨抜きにされたその法案は、汚染の抑制にほとんど役立たなかった。"
+ },
+ {
+  "en": "usher in",
+  "pos": "熟語",
+  "ja": "到来を告げる、先駆けとなる",
+  "def": "To usher in something is to mark or cause the start of it.",
+  "ex": "The invention of the printing press ushered in an age of mass literacy.",
+  "exJa": "印刷機の発明は、大衆が読み書きできる時代の幕開けを告げた。"
+ },
+ {
+  "en": "abstruse",
+  "pos": "形容詞",
+  "ja": "難解な、深遠な",
+  "def": "Something abstruse is very difficult to understand.",
+  "ex": "Few readers could follow the philosopher's abstruse arguments, however elegantly they were expressed.",
+  "exJa": "その哲学者の難解な議論は、どれほど優雅に表現されていても、ついていける読者はほとんどいなかった。"
+ },
+ {
+  "en": "adumbrate",
+  "pos": "動詞",
+  "ja": "概略を示す、予示する",
+  "def": "To adumbrate something is to outline it or hint at what will come.",
+  "ex": "The minister's speech adumbrated a tougher policy on immigration, though no details were given.",
+  "exJa": "大臣の演説は、詳細こそ示されなかったものの、より厳しい移民政策を予示していた。"
+ },
+ {
+  "en": "anodyne",
+  "pos": "形容詞",
+  "ja": "当たり障りのない、無難な",
+  "def": "Something anodyne is bland and unlikely to offend or excite anyone.",
+  "ex": "Fearful of controversy, the company issued an anodyne statement that said almost nothing.",
+  "exJa": "論争を恐れたその会社は、ほとんど何も言っていない当たり障りのない声明を出した。"
+ },
+ {
+  "en": "apocryphal",
+  "pos": "形容詞",
+  "ja": "真偽の疑わしい、作り話の",
+  "def": "An apocryphal story is widely told but probably not true.",
+  "ex": "The tale of the young inventor's sudden inspiration, though often repeated, is almost certainly apocryphal.",
+  "exJa": "その若き発明家が突然ひらめいたという話は、よく語られるものの、ほぼ間違いなく作り話だ。"
+ },
+ {
+  "en": "approbation",
+  "pos": "名詞",
+  "ja": "是認、賞賛",
+  "def": "Approbation is approval or praise.",
+  "ex": "The plan won the approbation of experts but failed to convince the public.",
+  "exJa": "その計画は専門家の賞賛を得たが、一般市民を納得させることはできなかった。"
+ },
+ {
+  "en": "assiduous",
+  "pos": "形容詞",
+  "ja": "勤勉な、根気強い",
+  "def": "An assiduous person works hard and pays careful attention.",
+  "ex": "Through assiduous research in the archives, she uncovered letters that had been lost for a century.",
+  "exJa": "公文書館での根気強い調査を通じて、彼女は1世紀もの間失われていた手紙を発見した。"
+ },
+ {
+  "en": "bellicose",
+  "pos": "形容詞",
+  "ja": "好戦的な、戦争をあおるような",
+  "def": "A bellicose person or statement is eager to fight or start a war.",
+  "ex": "The dictator's bellicose rhetoric alarmed neighboring countries, which began to strengthen their defenses.",
+  "exJa": "独裁者の好戦的な言動は近隣諸国を警戒させ、各国は防衛力の強化に乗り出した。"
+ },
+ {
+  "en": "bowdlerize",
+  "pos": "動詞",
+  "ja": "不穏当な部分を削る、改ざんする",
+  "def": "To bowdlerize a text is to remove parts considered offensive.",
+  "ex": "Earlier editions of the novel were heavily bowdlerized, stripping it of much of its power.",
+  "exJa": "その小説の初期の版は大幅に削除が施され、作品の力の多くが失われていた。"
+ },
+ {
+  "en": "cavil",
+  "pos": "動詞",
+  "ja": "あら探しをする、けちをつける",
+  "def": "To cavil is to make petty objections about small matters.",
+  "ex": "Some critics caviled at minor errors, but most praised the book as a masterpiece.",
+  "exJa": "一部の批評家は細かな誤りにけちをつけたが、大半はその本を傑作と称賛した。"
+ },
+ {
+  "en": "chimera",
+  "pos": "名詞",
+  "ja": "幻想、妄想",
+  "def": "A chimera is a hope or idea that is impossible to achieve.",
+  "ex": "For many economists, lasting growth without inflation remains a chimera.",
+  "exJa": "多くの経済学者にとって、インフレなき持続的成長はいまだ幻想にすぎない。"
+ },
+ {
+  "en": "churlish",
+  "pos": "形容詞",
+  "ja": "無作法な、無愛想な",
+  "def": "A churlish person is rude and unfriendly.",
+  "ex": "It would be churlish to refuse such a generous offer of help.",
+  "exJa": "これほど寛大な援助の申し出を断るのは、無作法というものだろう。"
+ },
+ {
+  "en": "contrite",
+  "pos": "形容詞",
+  "ja": "深く反省した、悔恨の",
+  "def": "A contrite person feels sorry for having done something wrong.",
+  "ex": "Appearing contrite before the committee, the chief executive apologized to customers whose data had been stolen.",
+  "exJa": "委員会の前で深く反省した様子を見せた最高経営責任者は、データを盗まれた顧客に謝罪した。"
+ },
+ {
+  "en": "coterie",
+  "pos": "名詞",
+  "ja": "取り巻き、仲間内",
+  "def": "A coterie is a small, exclusive group of people with shared interests.",
+  "ex": "The president relied on a small coterie of advisers, ignoring warnings from outside his circle.",
+  "exJa": "大統領は少数の側近だけに頼り、仲間内以外からの警告を無視した。"
+ },
+ {
+  "en": "dissemble",
+  "pos": "動詞",
+  "ja": "本心を隠す、偽る",
+  "def": "To dissemble is to hide your true feelings or intentions.",
+  "ex": "Skilled at dissembling, the spy maintained a cheerful front even under intense interrogation.",
+  "exJa": "本心を隠すことに長けたそのスパイは、厳しい尋問の中でさえ陽気な態度を崩さなかった。"
+ },
+ {
+  "en": "effete",
+  "pos": "形容詞",
+  "ja": "活力を失った、軟弱な",
+  "def": "Something effete is weak and no longer effective.",
+  "ex": "Rebels denounced the aristocracy as effete and corrupt, unfit to govern a modern nation.",
+  "exJa": "反乱者たちは、貴族階級は軟弱で腐敗しており、近代国家を治める資格はないと非難した。"
+ },
+ {
+  "en": "encomium",
+  "pos": "名詞",
+  "ja": "賛辞、絶賛",
+  "def": "An encomium is a speech or text that praises someone highly.",
+  "ex": "Her memoir is less a biography of her mentor than an encomium to him.",
+  "exJa": "彼女の回顧録は、恩師の伝記というよりも、恩師への賛辞である。"
+ },
+ {
+  "en": "evanescent",
+  "pos": "形容詞",
+  "ja": "消えゆく、うつろいやすい",
+  "def": "Something evanescent quickly fades from sight or memory.",
+  "ex": "The painter tried to capture the evanescent beauty of morning light on water.",
+  "exJa": "その画家は、水面に映る朝の光のうつろいやすい美しさをとらえようとした。"
+ },
+ {
+  "en": "execrable",
+  "pos": "形容詞",
+  "ja": "ひどい、最悪の",
+  "def": "Something execrable is extremely bad or of very poor quality.",
+  "ex": "The food was execrable, yet the restaurant was fully booked every night.",
+  "exJa": "料理はひどいものだったが、その店は毎晩予約で満席だった。"
+ },
+ {
+  "en": "expiate",
+  "pos": "動詞",
+  "ja": "償う、罪をあがなう",
+  "def": "To expiate a wrong is to do something to make up for it.",
+  "ex": "He spent the rest of his life trying to expiate the guilt he felt for the accident.",
+  "exJa": "彼はその事故に対する罪悪感を償おうと、残りの人生を費やした。"
+ },
+ {
+  "en": "fatuous",
+  "pos": "形容詞",
+  "ja": "愚かな、間の抜けた",
+  "def": "A fatuous remark is silly and shows a lack of thought.",
+  "ex": "Faced with a national tragedy, the senator made a fatuous comment that provoked widespread anger.",
+  "exJa": "国家的な悲劇を前にして、その上院議員は愚かな発言をし、広く怒りを買った。"
+ },
+ {
+  "en": "fractious",
+  "pos": "形容詞",
+  "ja": "手に負えない、内輪もめの多い",
+  "def": "A fractious group is difficult to control and often quarrels.",
+  "ex": "Holding together such a fractious coalition required all of the prime minister's diplomatic skill.",
+  "exJa": "これほど内輪もめの多い連立政権をまとめるには、首相の外交手腕のすべてが必要だった。"
+ },
+ {
+  "en": "fulminate",
+  "pos": "動詞",
+  "ja": "猛烈に抗議する、怒号する",
+  "def": "To fulminate is to protest loudly and angrily.",
+  "ex": "Columnists fulminated against the tax increase, yet it passed with little resistance in parliament.",
+  "exJa": "コラムニストたちは増税に猛烈に抗議したが、議会ではほとんど抵抗なく可決された。"
+ },
+ {
+  "en": "imbroglio",
+  "pos": "名詞",
+  "ja": "紛糾、もつれ",
+  "def": "An imbroglio is a confusing and embarrassing situation.",
+  "ex": "The minister, caught up in a diplomatic imbroglio, cancelled his overseas trip.",
+  "exJa": "外交上の紛糾に巻き込まれた大臣は、海外訪問を取りやめた。"
+ },
+ {
+  "en": "importune",
+  "pos": "動詞",
+  "ja": "しつこくせがむ、執拗に頼む",
+  "def": "To importune someone is to ask them repeatedly and annoyingly.",
+  "ex": "Importuned by reporters at every turn, the actress finally agreed to an interview.",
+  "exJa": "行く先々で記者たちにしつこく求められ、その女優はついに取材に応じた。"
+ },
+ {
+  "en": "inchoate",
+  "pos": "形容詞",
+  "ja": "未完成の、まとまっていない",
+  "def": "Something inchoate has only just begun and is not yet fully formed.",
+  "ex": "Her ideas, still inchoate, would later develop into a groundbreaking theory.",
+  "exJa": "まだまとまっていなかった彼女の考えは、後に画期的な理論へと発展することになる。"
+ },
+ {
+  "en": "insouciant",
+  "pos": "形容詞",
+  "ja": "のんきな、気にかけない",
+  "def": "An insouciant person is relaxed and does not worry.",
+  "ex": "Investors seemed strangely insouciant about the risks, even as warning signs multiplied.",
+  "exJa": "警告の兆候が増えていたにもかかわらず、投資家たちは奇妙なほどリスクを気にかけていないようだった。"
+ },
+ {
+  "en": "invective",
+  "pos": "名詞",
+  "ja": "罵倒、毒舌",
+  "def": "Invective is harsh, insulting language used to attack someone.",
+  "ex": "The debate quickly descended into personal invective, with neither candidate discussing policy.",
+  "exJa": "討論はたちまち個人攻撃の罵り合いに堕し、どちらの候補者も政策を論じなかった。"
+ },
+ {
+  "en": "inveterate",
+  "pos": "形容詞",
+  "ja": "常習的な、根深い",
+  "def": "An inveterate habit is firmly established and unlikely to change.",
+  "ex": "An inveterate gambler, he lost the family fortune within a few years.",
+  "exJa": "根っからのばくち打ちだった彼は、数年で一家の財産を失った。"
+ },
+ {
+  "en": "jejune",
+  "pos": "形容詞",
+  "ja": "幼稚な、つまらない",
+  "def": "Something jejune is naive, simple, or dull.",
+  "ex": "His early poems, though promising, now strike readers as somewhat jejune.",
+  "exJa": "彼の初期の詩は、有望ではあったものの、今の読者にはいくぶん幼稚に感じられる。"
+ },
+ {
+  "en": "mawkish",
+  "pos": "形容詞",
+  "ja": "感傷的すぎる、お涙ちょうだいの",
+  "def": "Something mawkish is sentimental in a way that seems false or silly.",
+  "ex": "The film avoids the mawkish clichés that so often spoil stories about illness.",
+  "exJa": "その映画は、病気を扱った物語を台無しにしがちなお涙ちょうだいの決まり文句を避けている。"
+ },
+ {
+  "en": "moribund",
+  "pos": "形容詞",
+  "ja": "死にかけた、消滅しかけた",
+  "def": "Something moribund is close to death or no longer active.",
+  "ex": "Once the heart of the region's economy, the shipbuilding industry is now moribund.",
+  "exJa": "かつて地域経済の中心だった造船業は、今や消滅しかけている。"
+ },
+ {
+  "en": "obloquy",
+  "pos": "名詞",
+  "ja": "汚名、悪評",
+  "def": "Obloquy is strong public criticism or the disgrace it causes.",
+  "ex": "Having endured years of obloquy, the whistleblower was finally honored for his courage.",
+  "exJa": "何年もの汚名に耐えた内部告発者は、ついにその勇気を称えられた。"
+ },
+ {
+  "en": "obstreperous",
+  "pos": "形容詞",
+  "ja": "騒々しい、手に負えない",
+  "def": "An obstreperous person is noisy and hard to control.",
+  "ex": "The obstreperous crowd had to be removed from the gallery before the vote could proceed.",
+  "exJa": "採決を進めるためには、騒々しい群衆を傍聴席から退去させなければならなかった。"
+ },
+ {
+  "en": "parochial",
+  "pos": "形容詞",
+  "ja": "偏狭な、地方的な",
+  "def": "A parochial view is narrow and concerned only with local matters.",
+  "ex": "Lawmakers, preoccupied with parochial interests, failed to address the national crisis.",
+  "exJa": "地元の狭い利益にとらわれた議員たちは、国家的危機に対処できなかった。"
+ },
+ {
+  "en": "peccadillo",
+  "pos": "名詞",
+  "ja": "ちょっとした過ち、微罪",
+  "def": "A peccadillo is a small and unimportant mistake or sin.",
+  "ex": "Voters were willing to forgive his youthful peccadilloes, but not his recent lies.",
+  "exJa": "有権者は彼の若気の過ちは許すつもりだったが、最近の嘘は許さなかった。"
+ },
+ {
+  "en": "peremptory",
+  "pos": "形容詞",
+  "ja": "横柄な、有無を言わせぬ",
+  "def": "A peremptory order expects immediate obedience without discussion.",
+  "ex": "In a peremptory tone, the officer ordered the journalists to leave the area at once.",
+  "exJa": "警官は有無を言わせぬ口調で、記者たちに直ちにその場を立ち去るよう命じた。"
+ },
+ {
+  "en": "prevaricate",
+  "pos": "動詞",
+  "ja": "はぐらかす、ごまかす",
+  "def": "To prevaricate is to avoid giving a direct or honest answer.",
+  "ex": "Pressed on the timing of the tax cuts, the chancellor continued to prevaricate.",
+  "exJa": "減税の時期について追及されても、財務相ははぐらかし続けた。"
+ },
+ {
+  "en": "probity",
+  "pos": "名詞",
+  "ja": "誠実さ、高潔さ",
+  "def": "Probity is complete honesty and moral integrity.",
+  "ex": "A judge of unquestioned probity, she was trusted by both sides of the dispute.",
+  "exJa": "疑う余地のない高潔な判事である彼女は、紛争の双方から信頼されていた。"
+ },
+ {
+  "en": "prolix",
+  "pos": "形容詞",
+  "ja": "くどい、長たらしい",
+  "def": "Prolix writing is too long and uses too many words.",
+  "ex": "Were the report less prolix, more officials might actually have read it.",
+  "exJa": "報告書がもう少し簡潔であれば、より多くの役人が実際に読んでいたかもしれない。"
+ },
+ {
+  "en": "puerile",
+  "pos": "形容詞",
+  "ja": "子供じみた、ばかげた",
+  "def": "Puerile behavior is silly and childish.",
+  "ex": "The debate was marred by puerile insults that embarrassed both parties.",
+  "exJa": "その討論は、両党を困惑させる子供じみた侮辱によって台無しになった。"
+ },
+ {
+  "en": "recrimination",
+  "pos": "名詞",
+  "ja": "非難の応酬、責任のなすり合い",
+  "def": "Recrimination is accusing someone who has accused you.",
+  "ex": "The team's defeat was followed by bitter recriminations between the coach and the players.",
+  "exJa": "チームの敗北の後、監督と選手の間で激しい責任のなすり合いが起きた。"
+ },
+ {
+  "en": "redolent",
+  "pos": "形容詞",
+  "ja": "思い起こさせる、香りの強い",
+  "def": "Something redolent of something else strongly suggests or recalls it.",
+  "ex": "The old house, redolent of his childhood, filled him with a deep sense of loss.",
+  "exJa": "子供時代を思い起こさせる古い家は、彼を深い喪失感で満たした。"
+ },
+ {
+  "en": "risible",
+  "pos": "形容詞",
+  "ja": "ばかばかしい、笑止千万な",
+  "def": "Something risible is so foolish that it deserves to be laughed at.",
+  "ex": "The company's claim that the product was environmentally friendly was frankly risible.",
+  "exJa": "その製品が環境に優しいという会社の主張は、率直に言って笑止千万だった。"
+ },
+ {
+  "en": "sedulous",
+  "pos": "形容詞",
+  "ja": "せっせと励む、念入りな",
+  "def": "A sedulous person shows great care and steady effort.",
+  "ex": "By sedulous attention to detail, the restorers returned the fresco to its original glory.",
+  "exJa": "細部への念入りな配慮によって、修復師たちはそのフレスコ画を本来の輝きに戻した。"
+ },
+ {
+  "en": "traduce",
+  "pos": "動詞",
+  "ja": "そしる、名誉を傷つける",
+  "def": "To traduce someone is to say false things to damage their reputation.",
+  "ex": "Traduced by rivals who envied his success, the inventor died a bitter man.",
+  "exJa": "成功をねたむライバルたちに名誉を傷つけられたその発明家は、恨みを抱いたまま亡くなった。"
+ },
+ {
+  "en": "palm off",
+  "pos": "熟語",
+  "ja": "偽物をつかませる、売りつける",
+  "def": "To palm off something is to sell or give it by deceiving someone.",
+  "ex": "The dealer tried to palm off a forged painting as a genuine masterpiece.",
+  "exJa": "その画商は偽造された絵画を本物の傑作として売りつけようとした。"
+ },
+ {
+  "en": "tide over",
+  "pos": "熟語",
+  "ja": "乗り切らせる、急場をしのがせる",
+  "def": "To tide someone over is to help them through a difficult period.",
+  "ex": "A small loan from her parents tided her over until her first paycheck arrived.",
+  "exJa": "両親からの少額の借金で、彼女は初めての給料が入るまで急場をしのいだ。"
+ },
+ {
+  "en": "trump up",
+  "pos": "熟語",
+  "ja": "でっち上げる、捏造する",
+  "def": "To trump up a charge is to invent false evidence against someone.",
+  "ex": "The opposition leader was jailed on trumped-up charges of tax evasion.",
+  "exJa": "野党指導者は、でっち上げの脱税容疑で投獄された。"
+ },
+ {
+  "en": "cobble together",
+  "pos": "熟語",
+  "ja": "急ごしらえする、寄せ集めで作る",
+  "def": "To cobble together something is to make it quickly from whatever is available.",
+  "ex": "With little time to prepare, the government cobbled together a rescue package that satisfied no one.",
+  "exJa": "準備の時間がほとんどない中、政府は急ごしらえの救済策をまとめたが、誰も満足させられなかった。"
+ },
+ {
+  "en": "hark back to",
+  "pos": "熟語",
+  "ja": "さかのぼる、思い起こさせる",
+  "def": "To hark back to something is to recall or resemble an earlier time.",
+  "ex": "The architect's designs hark back to an era when buildings were made to last for centuries.",
+  "exJa": "その建築家の設計は、建物が何世紀も持つように造られていた時代を思い起こさせる。"
+ }
+]

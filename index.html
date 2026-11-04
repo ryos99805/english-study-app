@@ -654,6 +654,63 @@
   body.dark-mode .progress-wrap { background: #2f4a3c; }
   body.dark-mode .cal-cell { background: #23362c; }
   body.dark-mode .cal-legend { color: #8ba99a; }
+
+  /* ============================================================
+     聞き流しモード
+     ============================================================ */
+  .listen-entry { display: flex; align-items: center; justify-content: center; gap: 8px; }
+  .listen-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  .listen-top h2 { font-size: 19px; color: #2d6a4f; }
+  .listen-back { background: none; border: none; color: #2d6a4f; font-size: 14px; font-weight: 700; cursor: pointer; padding: 6px 0; }
+  .listen-note { font-size: 12px; color: #777; line-height: 1.6; margin-bottom: 14px; }
+  .listen-levels, .listen-speeds { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .listen-levels .mode-btn, .listen-speeds .mode-btn { padding: 7px 11px; }
+  .listen-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; margin-bottom: 16px; }
+  .part-btn {
+    border: 2px solid #c8e6c9; background: #fff; color: #2d6a4f; border-radius: 10px;
+    padding: 8px 4px; font-size: 13px; font-weight: 700; cursor: pointer; line-height: 1.35;
+  }
+  .part-btn small { display: block; font-size: 11px; font-weight: 500; color: #888; }
+  .part-btn.done small { color: #52b788; }
+  .part-btn.active { background: #2d6a4f; color: #fff; border-color: #2d6a4f; }
+  .part-btn.active small { color: #d8f3dc; }
+  .now-card {
+    background: #f8fffe; border: 1px solid #e0f2e9; border-radius: 14px;
+    padding: 18px 16px; margin-bottom: 14px; min-height: 210px;
+  }
+  .now-meta { font-size: 12px; color: #888; display: flex; justify-content: space-between; margin-bottom: 6px; }
+  .now-en { font-size: 30px; font-weight: 800; color: #1b4332; word-break: break-word; }
+  .now-pos { font-size: 12px; color: #fff; background: #52b788; border-radius: 99px; padding: 2px 8px; vertical-align: middle; margin-left: 6px; font-weight: 700; }
+  .now-ja { font-size: 18px; font-weight: 700; color: #2d6a4f; margin: 6px 0 12px; }
+  .now-def { font-size: 14px; color: #444; line-height: 1.55; margin-bottom: 10px; }
+  .now-ex { font-size: 14px; color: #1b4332; line-height: 1.55; border-left: 3px solid #52b788; padding-left: 10px; }
+  .now-exja { font-size: 12px; color: #777; margin-top: 4px; }
+  .listen-seek { width: 100%; accent-color: #2d6a4f; }
+  .listen-time { display: flex; justify-content: space-between; font-size: 12px; color: #888; margin-bottom: 12px; }
+  .listen-ctrl { display: flex; justify-content: center; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .ctrl-btn {
+    width: 52px; height: 52px; border-radius: 50%; border: none; background: #e0f2e9; color: #2d6a4f;
+    font-size: 15px; font-weight: 800; cursor: pointer;
+  }
+  .ctrl-btn.play { width: 72px; height: 72px; background: #2d6a4f; color: #fff; font-size: 16px; }
+  .ctrl-btn:disabled { opacity: 0.4; cursor: default; }
+  .listen-opt { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #444; margin-bottom: 8px; text-align: left; }
+  .listen-msg { font-size: 13px; color: #b5651d; margin-bottom: 10px; min-height: 1em; }
+  body.dark-mode .listen-top h2, body.dark-mode .listen-back { color: #8fd6b3; }
+  body.dark-mode .listen-note, body.dark-mode .listen-time, body.dark-mode .now-meta { color: #8ba99a; }
+  body.dark-mode .part-btn { background: #1e2f27; color: #a9c4b8; border-color: #2f4a3c; }
+  body.dark-mode .part-btn.active { background: #52b788; color: #0f1a15; border-color: #52b788; }
+  body.dark-mode .part-btn.active small { color: #0f1a15; }
+  body.dark-mode .now-card { background: #1a2a22; border-color: #2f4a3c; }
+  body.dark-mode .now-en { color: #e6f2ea; }
+  body.dark-mode .now-ja { color: #74c69d; }
+  body.dark-mode .now-def { color: #c9ddd2; }
+  body.dark-mode .now-ex { color: #dcefe4; }
+  body.dark-mode .now-exja { color: #8ba99a; }
+  body.dark-mode .ctrl-btn { background: #1e2f27; color: #74c69d; }
+  body.dark-mode .ctrl-btn.play { background: #52b788; color: #0f1a15; }
+  body.dark-mode .listen-opt { color: #c9ddd2; }
+  body.dark-mode .listen-seek { accent-color: #52b788; }
 </style>
 </head>
 <body>
@@ -732,6 +789,7 @@
     </div>
 
     <button class="btn btn-primary" onclick="startSession()">セッション開始（10問）</button>
+    <button class="btn btn-secondary listen-entry" onclick="openListen()">🎧 聞き流し（単語を連続で読み上げ）</button>
     <div class="data-io-row">
       <button class="btn btn-secondary" onclick="exportData()">進捗をエクスポート</button>
       <button class="btn btn-secondary" onclick="triggerImport()">進捗をインポート</button>
@@ -776,6 +834,48 @@
     <div class="wrong-list" id="res-wrong-list"></div>
     <button class="btn btn-primary" style="margin-top:20px;" onclick="startSession()">次のセッションへ進む</button>
     <button class="btn btn-secondary" onclick="showScreen('start')">タイトルに戻る</button>
+  </div>
+
+  <!-- 聞き流し画面 -->
+  <div id="screen-listen" class="screen card">
+    <div class="listen-top">
+      <button type="button" class="listen-back" onclick="closeListen()">← 戻る</button>
+      <h2>聞き流し</h2>
+      <span style="width:40px"></span>
+    </div>
+    <div class="listen-note">英単語 → 日本語の意味 → 英語での説明 → 例文 の順に読み上げます。画面を消しても再生は続きます。ロック画面からも一時停止や単語送りができます。</div>
+
+    <div class="section-title">級</div>
+    <div class="listen-levels" id="listen-levels"></div>
+
+    <div class="section-title">パート（50語ずつ）</div>
+    <div class="listen-parts" id="listen-parts"></div>
+
+    <div class="listen-msg" id="listen-msg"></div>
+
+    <div class="now-card" id="now-card">
+      <div class="now-meta"><span id="now-num"></span><span id="now-part"></span></div>
+      <div><span class="now-en" id="now-en">—</span><span class="now-pos" id="now-pos" style="display:none"></span></div>
+      <div class="now-ja" id="now-ja">パートを選んで再生してください</div>
+      <div class="now-def" id="now-def"></div>
+      <div class="now-ex" id="now-ex" style="display:none"></div>
+      <div class="now-exja" id="now-exja"></div>
+    </div>
+
+    <input type="range" class="listen-seek" id="listen-seek" min="0" max="100" step="0.1" value="0" oninput="onListenSeek(this.value)">
+    <div class="listen-time"><span id="listen-cur">0:00</span><span id="listen-dur">0:00</span></div>
+
+    <div class="listen-ctrl">
+      <button type="button" class="ctrl-btn" id="btn-prev-word" onclick="jumpWord(-1)" aria-label="前の単語">◀◀</button>
+      <button type="button" class="ctrl-btn play" id="btn-play" onclick="togglePlay()" aria-label="再生">▶</button>
+      <button type="button" class="ctrl-btn" id="btn-next-word" onclick="jumpWord(1)" aria-label="次の単語">▶▶</button>
+    </div>
+
+    <div class="section-title">速さ</div>
+    <div class="listen-speeds" id="listen-speeds"></div>
+
+    <label class="listen-opt"><input type="checkbox" id="listen-auto" onchange="onListenAutoChange(this.checked)"> パートが終わったら次のパートへ進む</label>
+    <audio id="listen-audio" preload="metadata"></audio>
   </div>
 
 </div>
@@ -1737,7 +1837,9 @@ function loadState() {
     lastStudyDate: null,
     studyDates: {},          // 学習カレンダー用：{ "YYYY-MM-DD": セッション回数 }
     theme: "auto",           // "auto" | "dark" | "light"
-    soundEnabled: true
+    soundEnabled: true,
+    // 聞き流し：最後に聞いた場所・速さ・聞き終えたパート
+    listen: { level: null, chunk: 0, time: 0, speed: 1, auto: true, done: {} }
   };
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -1753,6 +1855,9 @@ function loadState() {
         merged.studyDates = {};
         if (merged.lastStudyDate) merged.studyDates[merged.lastStudyDate] = 1;
       }
+      // 聞き流し設定は項目単位で補う（旧データ・一部欠けたデータでも壊れないように）
+      merged.listen = Object.assign({}, defaults.listen, parsed.listen || {});
+      if (!merged.listen.done || typeof merged.listen.done !== 'object') merged.listen.done = {};
       return merged;
     }
   } catch(e) {}
@@ -2622,9 +2727,289 @@ if ('serviceWorker' in navigator) {
 }
 
 // ============================================================
+// 聞き流しモード
+//   音声は tools/build_listening_audio.py で作った MP3（50語ごと）を再生する。
+//   MP3なので画面を消しても再生が続く。listening/{級}.json に各単語の開始秒が入っている。
+// ============================================================
+const LISTEN_SPEEDS = [0.8, 1, 1.2, 1.5];
+const listenCache = {};          // 級 → 目次データ
+let listen = { level: null, data: null, chunk: 0, wordIdx: -1, pendingTime: 0 };
+
+function listenAudio() { return document.getElementById('listen-audio'); }
+
+function fmtTime(sec) {
+  sec = Math.max(0, Math.floor(sec || 0));
+  return Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+}
+
+function saveListenPos() {
+  const a = listenAudio();
+  state.listen.level = listen.level;
+  state.listen.chunk = listen.chunk;
+  state.listen.time = a.currentTime || 0;
+  saveState(state);
+}
+
+async function loadListenData(level) {
+  if (listenCache[level]) return listenCache[level];
+  const res = await fetch('listening/' + level + '.json');
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  const data = await res.json();
+  listenCache[level] = data;
+  return data;
+}
+
+function openListen() {
+  if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  showScreen('listen');
+  const lv = state.listen.level != null ? state.listen.level : String(state.practiceLevel);
+  renderListenSpeeds();
+  document.getElementById('listen-auto').checked = !!state.listen.auto;
+  if (listen.level === lv && listen.data) { renderListenLevels(); renderListenParts(); return; }
+  const resume = (state.listen.level === lv);
+  selectListenLevel(lv, resume ? state.listen.chunk : 0, resume ? state.listen.time : 0);
+}
+
+function closeListen() {
+  const a = listenAudio();
+  if (!a.paused) a.pause();
+  showScreen('start');
+}
+
+function renderListenLevels() {
+  const wrap = document.getElementById('listen-levels');
+  wrap.innerHTML = '';
+  LEVEL_ORDER.forEach(lv => {
+    const key = String(lv);
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mode-btn' + (key === listen.level ? ' active' : '');
+    b.textContent = SHORT_LEVEL_NAMES[lv];
+    b.onclick = () => { if (key !== listen.level) selectListenLevel(key, 0, 0); };
+    wrap.appendChild(b);
+  });
+}
+
+function renderListenSpeeds() {
+  const wrap = document.getElementById('listen-speeds');
+  wrap.innerHTML = '';
+  LISTEN_SPEEDS.forEach(sp => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'mode-btn' + (sp === state.listen.speed ? ' active' : '');
+    b.textContent = sp + '倍';
+    b.onclick = () => {
+      state.listen.speed = sp;
+      listenAudio().playbackRate = sp;
+      saveState(state);
+      renderListenSpeeds();
+    };
+    wrap.appendChild(b);
+  });
+}
+
+function renderListenParts() {
+  const wrap = document.getElementById('listen-parts');
+  wrap.innerHTML = '';
+  if (!listen.data) return;
+  listen.data.chunks.forEach((c, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    const done = !!state.listen.done[listen.level + '_' + i];
+    b.className = 'part-btn' + (i === listen.chunk ? ' active' : '') + (done ? ' done' : '');
+    b.innerHTML = c.from + '〜' + c.to + '<small>' + (done ? '聞いた ✓' : Math.round(c.dur / 60) + '分') + '</small>';
+    b.onclick = () => { loadListenChunk(i, 0, true); };
+    wrap.appendChild(b);
+  });
+}
+
+async function selectListenLevel(level, chunk, time) {
+  const a = listenAudio();
+  if (!a.paused) a.pause();
+  listen.level = level;
+  listen.data = null;
+  renderListenLevels();
+  renderListenParts();
+  const msg = document.getElementById('listen-msg');
+  msg.textContent = '読み込み中…';
+  try {
+    const data = await loadListenData(level);
+    if (listen.level !== level) return;   // 読み込み中に別の級が選ばれた
+    listen.data = data;
+    msg.textContent = '';
+    const ci = Math.min(chunk || 0, data.chunks.length - 1);
+    loadListenChunk(ci, time || 0, false);
+  } catch (e) {
+    msg.textContent = 'この級の音声を読み込めませんでした（インターネット接続を確認してください）';
+  }
+}
+
+function loadListenChunk(ci, time, autoplay) {
+  const a = listenAudio();
+  const c = listen.data.chunks[ci];
+  listen.chunk = ci;
+  listen.wordIdx = -1;
+  listen.pendingTime = time || 0;
+  a.src = 'listening/' + c.file;
+  a.playbackRate = state.listen.speed;
+  document.getElementById('listen-dur').textContent = fmtTime(c.dur);
+  renderListenParts();
+  updateNowWord(true);
+  saveListenPos();
+  if (autoplay) playListen();
+}
+
+function playListen() {
+  const a = listenAudio();
+  const p = a.play();
+  if (p && p.catch) p.catch(() => {
+    document.getElementById('listen-msg').textContent = '再生できませんでした。もう一度 ▶ を押してください';
+  });
+}
+
+function togglePlay() {
+  const a = listenAudio();
+  if (!listen.data) return;
+  if (a.paused) playListen(); else a.pause();
+}
+
+// 現在の再生位置にある単語の番号（全体通し番号）
+function currentWordIndex() {
+  const words = listen.data.words;
+  const t = listenAudio().currentTime;
+  let found = -1;
+  for (let i = 0; i < words.length; i++) {
+    if (words[i].c !== listen.chunk) { if (found >= 0) break; continue; }
+    if (words[i].t <= t + 0.05) found = i; else break;
+  }
+  if (found < 0) found = words.findIndex(w => w.c === listen.chunk);
+  return found;
+}
+
+function jumpWord(dir) {
+  if (!listen.data) return;
+  const words = listen.data.words;
+  const a = listenAudio();
+  let i = currentWordIndex();
+  // 「前へ」は単語の途中なら頭出し、頭付近ならひとつ前へ
+  if (dir < 0 && i >= 0 && a.currentTime - words[i].t > 1.5) dir = 0;
+  const target = i + dir;
+  if (target < 0 || target >= words.length) return;
+  const w = words[target];
+  if (w.c !== listen.chunk) {
+    loadListenChunk(w.c, w.t, !a.paused);
+  } else {
+    a.currentTime = w.t;
+    updateNowWord(true);
+  }
+}
+
+function updateNowWord(force) {
+  if (!listen.data) return;
+  const i = currentWordIndex();
+  if (!force && i === listen.wordIdx) return;
+  listen.wordIdx = i;
+  const w = listen.data.words[i];
+  const c = listen.data.chunks[listen.chunk];
+  if (!w) return;
+  document.getElementById('now-num').textContent = (i + 1) + ' / ' + listen.data.words.length + '語';
+  document.getElementById('now-part').textContent = SHORT_LEVEL_NAMES[parseLevelValue(listen.level)] + ' パート' + (listen.chunk + 1);
+  document.getElementById('now-en').textContent = w.en;
+  const pos = document.getElementById('now-pos');
+  pos.textContent = w.pos || '';
+  pos.style.display = w.pos ? '' : 'none';
+  document.getElementById('now-ja').textContent = w.ja;
+  document.getElementById('now-def').textContent = w.def;
+  const ex = document.getElementById('now-ex');
+  ex.textContent = w.ex || '';
+  ex.style.display = w.ex ? '' : 'none';
+  document.getElementById('now-exja').textContent = w.exJa || '';
+  // ロック画面・通知に今の単語を表示
+  if ('mediaSession' in navigator && window.MediaMetadata) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: w.en + ' — ' + w.ja,
+        artist: '英検' + SHORT_LEVEL_NAMES[parseLevelValue(listen.level)] + ' 聞き流し',
+        album: 'パート' + (listen.chunk + 1) + '（' + c.from + '〜' + c.to + '語）',
+        artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }]
+      });
+    } catch (e) {}
+  }
+}
+
+function onListenSeek(v) {
+  const a = listenAudio();
+  if (!a.duration) return;
+  a.currentTime = a.duration * v / 100;
+  updateNowWord(true);
+}
+
+function onListenAutoChange(on) {
+  state.listen.auto = on;
+  saveState(state);
+}
+
+function setupListenAudio() {
+  const a = listenAudio();
+  let lastSave = 0;
+  a.addEventListener('loadedmetadata', () => {
+    if (listen.pendingTime) { a.currentTime = Math.min(listen.pendingTime, a.duration - 1); listen.pendingTime = 0; }
+    a.playbackRate = state.listen.speed;
+    updateNowWord(true);
+  });
+  a.addEventListener('timeupdate', () => {
+    if (a.duration) {
+      document.getElementById('listen-seek').value = (a.currentTime / a.duration * 100).toFixed(1);
+      document.getElementById('listen-cur').textContent = fmtTime(a.currentTime);
+    }
+    updateNowWord(false);
+    const now = Date.now();
+    if (now - lastSave > 5000) { lastSave = now; saveListenPos(); }
+  });
+  a.addEventListener('play', () => {
+    document.getElementById('btn-play').textContent = '❚❚';
+    document.getElementById('listen-msg').textContent = '';
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'playing';
+  });
+  a.addEventListener('pause', () => {
+    document.getElementById('btn-play').textContent = '▶';
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'paused';
+    saveListenPos();
+  });
+  a.addEventListener('ended', () => {
+    state.listen.done[listen.level + '_' + listen.chunk] = true;
+    saveState(state);
+    const next = listen.chunk + 1;
+    if (state.listen.auto && next < listen.data.chunks.length) {
+      loadListenChunk(next, 0, true);
+    } else {
+      renderListenParts();
+      saveListenPos();
+    }
+  });
+  a.addEventListener('error', () => {
+    if (!a.getAttribute('src')) return;
+    document.getElementById('listen-msg').textContent = '音声を読み込めませんでした（インターネット接続を確認してください）';
+  });
+  if ('mediaSession' in navigator) {
+    const ms = navigator.mediaSession;
+    const handlers = {
+      play: () => playListen(),
+      pause: () => a.pause(),
+      previoustrack: () => jumpWord(-1),
+      nexttrack: () => jumpWord(1),
+      seekbackward: () => jumpWord(-1),
+      seekforward: () => jumpWord(1)
+    };
+    Object.keys(handlers).forEach(k => { try { ms.setActionHandler(k, handlers[k]); } catch (e) {} });
+  }
+}
+
+// ============================================================
 // 初期化
 // ============================================================
 if (!('speechSynthesis' in window)) document.body.classList.add('no-speech');
+setupListenAudio();
 applyTheme();
 updateStartStats();
 showScreen('start');
